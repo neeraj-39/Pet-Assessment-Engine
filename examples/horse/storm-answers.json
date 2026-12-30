@@ -1,0 +1,50 @@
+{
+ "species": "Horse",
+ "owner_name": "Sample owner",
+ "concerns": [
+  "Strong belly pain, repeated or violent rolling, or any colic sign for 15 minutes"
+ ],
+ "salt": "Yes",
+ "balancer": "Yes",
+ "water": "Always available",
+ "appetite": "Normal",
+ "vet_rest": "No",
+ "conditions": [
+  "None"
+ ],
+ "vac_tetanus": "Up to date",
+ "vac_eeewee": "Up to date",
+ "vac_wnv": "Up to date",
+ "vac_rabies": "Up to date",
+ "vac_other": [
+  "Influenza"
+ ],
+ "vaccine_records": "Available",
+ "coggins": "Within 12 months",
+ "behaviors": [
+  "None"
+ ],
+ "behavior_change": "No",
+ "coat_skin": [
+  "Healthy"
+ ],
+ "eyes": [
+  "Healthy"
+ ],
+ "fly_control": "Yes",
+ "shelter": "Yes, always",
+ "pet_name": "Storm",
+ "horse_type": "Horse",
+ "breed": "Paint Horse",
+ "age": {
+  "years": 6,
+  "months": 0
+ },
+ "sex": "Gelding",
+ "weight_method": "Weight tape",
+ "weight": {
+  "value": 1080,
+  "unit": "lb"
+ },
+ "concerns_other": "He keeps pawing and rolling and hasn't passed manure since last night"
+}

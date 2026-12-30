@@ -1,0 +1,75 @@
+{
+ "species": "Dog",
+ "pet_name": "Coco",
+ "owner_name": "Sample owner",
+ "breed_type": "Purebred",
+ "breed": "Chihuahua",
+ "age": {
+  "years": 0,
+  "months": 4
+ },
+ "sex": "Female",
+ "weight": {
+  "value": 3,
+  "unit": "lb"
+ },
+ "concerns": [
+  "None"
+ ],
+ "diet_type": [
+  "Kibble"
+ ],
+ "food_quantity": 0.5,
+ "food_units": "cups/day",
+ "appetite": "Normal",
+ "activity_level": "High",
+ "bcs_ribs": "Ribs easily felt under a thin layer",
+ "bcs_waist": "Waist easy to see",
+ "bcs_tuck": "Belly tucks up",
+ "complete_balanced": "Yes",
+ "treats": "One or two",
+ "activity_minutes": 40,
+ "conditions": [
+  "None"
+ ],
+ "vac_dapp": "Up to date",
+ "vac_rabies": "Not sure",
+ "vac_lepto": "Not sure",
+ "vac_lifestyle": [
+  "None / not sure"
+ ],
+ "lifestyle": [
+  "Indoor only"
+ ],
+ "hours_alone": 4,
+ "alone_behaviors": [
+  "Barks a lot"
+ ],
+ "crate_trained": "Yes",
+ "training_level": "Some",
+ "flea_tick": "Yes",
+ "heartworm": "Yes",
+ "hw_months_missed": 0,
+ "dental_health": "Clean",
+ "coat_skin": [
+  "Good"
+ ],
+ "ears": [
+  "Healthy / Clean"
+ ],
+ "eyes": [
+  "Healthy / Clean"
+ ],
+ "spay_neuter": "Not Spayed / Neutered",
+ "coat_type": "Short",
+ "coat_brushing": 1,
+ "nails": "Up to date",
+ "ear_shape": "Upright",
+ "ear_checks": "Weekly",
+ "dental_routine": [
+  "Dental chews"
+ ],
+ "last_vet_visit": "Within 6 months",
+ "food_brand": "Blue Buffalo",
+ "food_product": "Life Protection Formula Chicken & Brown Rice Puppy"
+}

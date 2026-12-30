@@ -1,0 +1,59 @@
+{
+ "species": "Fish",
+ "owner_name": "Sample owner",
+ "pet_name": "Ruby",
+ "breed": "Betta",
+ "age": {
+  "years": 1,
+  "months": 0
+ },
+ "housing": "Tank at home",
+ "tank_gallons": 6,
+ "tank_age": "Over 6 months",
+ "fish_count": 1,
+ "fish_inches": 2.5,
+ "concerns": [
+  "None"
+ ],
+ "temp_f": 79,
+ "last_test": "Within a week",
+ "ammonia": "0",
+ "nitrite": "0",
+ "nitrate": "Under 20",
+ "ph": 7.2,
+ "foods": [
+  "Pellets",
+  "Frozen or freeze-dried food"
+ ],
+ "variety": "Yes, several kinds",
+ "feeds": "Once a day",
+ "leftovers": "Yes",
+ "food_age": "Under 2 months",
+ "appetite": "Normal",
+ "body_condition": "Ideal",
+ "vet_rest": "No",
+ "filter": "Yes, running all day and night",
+ "heater": "Yes",
+ "change_every": "Every week",
+ "change_share": "10-25%",
+ "conditioner": "Always",
+ "quarantine": "I never add fish",
+ "new_fish": "No",
+ "deaths": "No",
+ "conditions": [
+  "None"
+ ],
+ "otc_antibiotics": "No",
+ "fish_vet": "No",
+ "company": "Lives alone",
+ "hiding": "Yes, plenty",
+ "light": "On by day, off at night",
+ "sun": "No",
+ "behaviors": [
+  "None"
+ ],
+ "gloves": "Sometimes",
+ "household": [
+  "None of these"
+ ]
+}

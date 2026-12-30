@@ -1,0 +1,75 @@
+{
+  "species": "Hamster",
+  "pet_name": "Peaches",
+  "owner_name": "Sample owner",
+  "breed": "Syrian, long-haired (teddy bear)",
+  "age": {
+    "years": 1,
+    "months": 8
+  },
+  "sex": "Male",
+  "spay_neuter": "Not Spayed / Neutered",
+  "weight_unit": "grams",
+  "weight_value": 185,
+  "concerns": [
+    "None"
+  ],
+  "foods": [
+    "Seed mix",
+    "Nuts or sunflower seeds",
+    "Sugary treats"
+  ],
+  "food_amount": "More, or the bowl is always full",
+  "treats": "Every day",
+  "water": "Always available",
+  "appetite": "Normal",
+  "teeth": "Normal",
+  "body_condition": "Obese",
+  "cage_length": 16,
+  "cage_width": 10,
+  "floor": "Wire",
+  "wheel": "Wire or mesh",
+  "ball": "Longer, or not watched",
+  "vet_rest": "No",
+  "conditions": [
+    "None"
+  ],
+  "past_conditions": [
+    "None"
+  ],
+  "surgeries": [
+    "None"
+  ],
+  "allergies": [
+    "None"
+  ],
+  "last_vet_visit": "Never / not sure",
+  "weighing": "Rarely or never",
+  "enclosure": "Wire-sided cage with a solid base",
+  "living": "Indoors only",
+  "room_temp": "Yes",
+  "other_pets": [
+    "No other animals"
+  ],
+  "wildlife": "Rarely or never",
+  "household": [
+    "None of these"
+  ],
+  "company": "Yes, and they don't fight",
+  "behaviors": [
+    "Chews the cage bars"
+  ],
+  "hiding_place": "No",
+  "burrow": "A thin layer",
+  "chews": "No",
+  "bedding": "Fluffy cotton-type nesting",
+  "spot_clean": "Weekly or less",
+  "full_clean": "Less often",
+  "nails": "Overgrown or not sure",
+  "skin": [
+    "Good"
+  ],
+  "eyes": [
+    "Healthy / clean"
+  ]
+}

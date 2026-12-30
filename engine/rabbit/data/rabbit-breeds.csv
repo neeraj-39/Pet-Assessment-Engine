@@ -1,0 +1,19 @@
+breed,size,coat,adult_weight_lb,weight_source,watch_for,review_status
+Holland Lop,Small,Short,3-4,RB16,"Lop ears can trap wax; round face, so watch the teeth",top_weight_checked
+Mini Lop,Medium,Short,4.5-6.5,RB16,Lop ears can trap wax,top_weight_checked
+English Lop,Large,Short,9-11,,Long ears tear and trap wax,draft_unverified
+French Lop,Giant,Short,11-15,,Heavy body: watch for sore heels,draft_unverified
+Netherland Dwarf,Small,Short,2-2.5,RB16,"Round face, so watch the teeth",top_weight_checked
+Lionhead,Small,Long,2.5-3.75,RB16,Woolly mane mats and needs daily brushing,top_weight_checked
+Mini Rex,Small,Short,3-4.5,RB16,Thin fur on the feet: watch for sore heels,top_weight_checked
+Rex,Medium,Short,7.5-10.5,RB16,Thin fur on the feet: watch for sore heels,top_weight_checked
+Dutch,Small,Short,3.5-5.5,RB16,,top_weight_checked
+Himalayan,Small,Short,2.5-4.5,RB16,,top_weight_checked
+Polish,Small,Short,2.5-3.5,RB16,"Round face, so watch the teeth",top_weight_checked
+Jersey Wooly,Small,Long,2.5-3.5,RB16,Woolly coat mats and needs daily brushing,top_weight_checked
+English Angora,Medium,Long,5-7.5,RB16,Wool mats and is swallowed: daily brushing,top_weight_checked
+Harlequin,Medium,Short,6.5-9.5,RB16,,top_weight_checked
+New Zealand,Large,Short,9-12,RB16,,top_weight_checked
+Californian,Large,Short,8-10.5,RB16,,top_weight_checked
+Flemish Giant,Giant,Short,13-20,,Heavy body: watch for sore heels and arthritis,draft_unverified
+Mixed or unknown,Medium,Short,,,,draft_unverified

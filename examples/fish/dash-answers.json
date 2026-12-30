@@ -1,0 +1,19 @@
+{
+ "species": "Fish",
+ "owner_name": "Sample owner",
+ "pet_name": "Dash",
+ "breed": "Neon tetra",
+ "age": {
+  "years": 1,
+  "months": 0
+ },
+ "housing": "Tank at home",
+ "tank_gallons": 20,
+ "tank_age": "Over 6 months",
+ "fish_count": 8,
+ "fish_inches": 10,
+ "concerns": [
+  "Gasping at the surface, or breathing very fast"
+ ],
+ "concerns_other": "I did a big water change and forgot the conditioner"
+}

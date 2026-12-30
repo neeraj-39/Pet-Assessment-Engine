@@ -1,0 +1,68 @@
+{
+ "species": "Dog",
+ "pet_name": "Rosie",
+ "breed_type": "Mixed / unknown",
+ "size_class": "Large (51-90 lb)",
+ "age": {
+  "years": 9,
+  "months": 2
+ },
+ "sex": "Female",
+ "weight": {
+  "value": 38,
+  "unit": "kg"
+ },
+ "concerns": [
+  "Vomiting again and again, or for over 24 hours",
+  "Diarrhea"
+ ],
+ "diet_type": [
+  "Home Cooked"
+ ],
+ "food_quantity": 1500,
+ "food_units": "kcal/day",
+ "appetite": "Decreased",
+ "activity_level": "Low",
+ "body_condition": "Obese",
+ "complete_balanced": "No",
+ "treats": "More than five",
+ "conditions": [
+  "Joint/arthritis",
+  "Kidney"
+ ],
+ "medications": [
+  "Carprofen"
+ ],
+ "vac_dapp": "Overdue",
+ "heartworm": "No",
+ "flea_tick": "No",
+ "spay_neuter": "Not Spayed / Neutered",
+ "pregnant": "Pregnant or might be",
+ "hours_alone": 10,
+ "alone_behaviors": [
+  "Howls/drools/scratches doors",
+  "Fear or aggression"
+ ],
+ "crate_trained": "No",
+ "training_level": "None",
+ "lifestyle": [
+  "Shelter/rescue origin"
+ ],
+ "coat_type": "Medium",
+ "coat_brushing": 0,
+ "nails": "Overdue/unsure",
+ "ear_shape": "Floppy",
+ "ear_checks": "Never",
+ "dental_routine": [
+  "None"
+ ],
+ "dental_health": "Bleeding Gums",
+ "ears": [
+  "Bad Odor"
+ ],
+ "coat_skin": [
+  "Itching / Scratching",
+  "Fleas / Parasites"
+ ],
+ "last_vet_visit": "Over 2 years ago"
+}

@@ -1,0 +1,83 @@
+{
+ "species": "Cat",
+ "pet_name": "Luna",
+ "owner_name": "Sample owner",
+ "breed": "Domestic Shorthair",
+ "age": {
+  "years": 2,
+  "months": 0
+ },
+ "sex": "Female",
+ "weight": {
+  "value": 9,
+  "unit": "lb"
+ },
+ "eating": "Yes",
+ "concerns": [
+  "None"
+ ],
+ "diet_type": [
+  "Dry Food",
+  "Wet Food"
+ ],
+ "feeding_method": "Both: measured wet food and dry food left out",
+ "food_quantity": 0.75,
+ "food_units": "cups/day",
+ "food_brand": "Hill's Science Diet",
+ "food_product": "Adult Indoor",
+ "second_food": "Yes",
+ "food2_quantity": 1,
+ "food2_units": "cans/day",
+ "food2_brand": "Fancy Feast",
+ "food2_product": "Classic Pate Chicken Feast",
+ "appetite": "Normal",
+ "activity_level": "High",
+ "complete_balanced": "Yes",
+ "treats": "One or two",
+ "activity_minutes": 45,
+ "conditions": [
+  "None"
+ ],
+ "vac_fvrcp": "Up to date",
+ "vac_rabies": "Up to date",
+ "vac_felv": "Not given",
+ "retrovirus_status": "Never tested or not sure",
+ "lifestyle": [
+  "Indoor only"
+ ],
+ "living": "Indoors only",
+ "cats_in_home": 1,
+ "litter_boxes": 1,
+ "hours_alone": 8,
+ "cat_behaviors": [
+  "Scratch the furniture",
+  "Have night-time zoomies or wake you early"
+ ],
+ "training_level": "Some",
+ "carrier_trained": "Yes",
+ "flea_tick": "Yes",
+ "heartworm": "No",
+ "dental_health": "Minor Buildup",
+ "coat_skin": [
+  "Good"
+ ],
+ "ears": [
+  "Healthy / Clean"
+ ],
+ "eyes": [
+  "Healthy / Clean"
+ ],
+ "spay_neuter": "Not Spayed / Neutered",
+ "coat_type": "Short",
+ "coat_brushing": 0,
+ "nails": "Overdue/unsure",
+ "ear_checks": "Occasionally",
+ "dental_routine": [
+  "None"
+ ],
+ "last_vet_visit": "1-2 years ago",
+ "pregnant": [
+  "Pregnant or might be"
+ ],
+ "dewormed": "Yes"
+}

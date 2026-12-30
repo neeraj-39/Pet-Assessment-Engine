@@ -1,0 +1,85 @@
+{
+ "species": "Dog",
+ "pet_name": "Ayden",
+ "breed_type": "Purebred",
+ "breed": "German Shepherd Dog",
+ "age": {
+  "years": 13,
+  "months": 6
+ },
+ "sex": "Male",
+ "weight": {
+  "value": 88,
+  "unit": "lb"
+ },
+ "concerns": [
+  "None"
+ ],
+ "diet_type": [
+  "Kibble"
+ ],
+ "food_quantity": 2,
+ "food_units": "cups/day",
+ "food_brand": "Blue Buffalo",
+ "food_product": "Large Breed Chicken Rice",
+ "appetite": "Normal",
+ "activity_level": "Low",
+ "body_condition": "Overweight",
+ "complete_balanced": "Yes",
+ "treats": "One or two",
+ "activity_minutes": 20,
+ "conditions": [
+  "Allergies/skin",
+  "Joint/arthritis"
+ ],
+ "condition_notes": "Some skin allergies cause unknown",
+ "medications": [
+  "Apoqual 32mg",
+  "Nuemvli 14g",
+  "Truprofen 10mg"
+ ],
+ "supplements": [
+  "Fish oil 6 capsules",
+  "Glucosomine 2 tabs/day"
+ ],
+ "vaccine_records": "Adding them now",
+ "vac_dapp": "Overdue",
+ "vac_rabies": "Overdue",
+ "vac_lepto": "Overdue",
+ "vac_lifestyle": [
+  "None / not sure"
+ ],
+ "lifestyle": [
+  "Indoor only"
+ ],
+ "living": "Indoors only",
+ "hours_alone": 2,
+ "alone_behaviors": [
+  "None"
+ ],
+ "crate_trained": "Not needed",
+ "training_level": "Some",
+ "flea_tick": "No",
+ "heartworm": "No",
+ "dental_health": "Minor Buildup",
+ "coat_skin": [
+  "Itching / Scratching"
+ ],
+ "ears": [
+  "Not Applicable/Unknown"
+ ],
+ "eyes": [
+  "Watery Eyes"
+ ],
+ "spay_neuter": "Spayed / Neutered",
+ "coat_type": "Long or double",
+ "coat_brushing": 1,
+ "nails": "Overdue/unsure",
+ "ear_shape": "Floppy",
+ "ear_checks": "Occasionally",
+ "dental_routine": [
+  "Water additive"
+ ],
+ "joint_plan": "Yes",
+ "last_vet_visit": "Within 6 months"
+}

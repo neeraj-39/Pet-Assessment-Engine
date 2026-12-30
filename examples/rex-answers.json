@@ -1,0 +1,76 @@
+{
+ "species": "Dog",
+ "pet_name": "Rex",
+ "owner_name": "Sample owner",
+ "breed_type": "Mixed / unknown",
+ "age": {
+  "years": 2,
+  "months": 0
+ },
+ "sex": "Male",
+ "weight": {
+  "value": 34,
+  "unit": "lb"
+ },
+ "concerns": [
+  "None"
+ ],
+ "diet_type": [
+  "Kibble"
+ ],
+ "food_quantity": 2,
+ "food_units": "cups/day",
+ "appetite": "Normal",
+ "activity_level": "High",
+ "bcs_ribs": "Ribs easily felt with no fat, hip bones starting to show",
+ "bcs_waist": "Very clear waist",
+ "bcs_tuck": "Belly tucks up very sharply",
+ "complete_balanced": "Yes",
+ "treats": "One or two",
+ "activity_minutes": 45,
+ "conditions": [
+  "None"
+ ],
+ "vac_dapp": "Overdue",
+ "vac_rabies": "Not sure",
+ "vac_lepto": "Not sure",
+ "vac_lifestyle": [
+  "Bordetella"
+ ],
+ "lifestyle": [
+  "Shelter/rescue origin",
+  "Dog parks"
+ ],
+ "hours_alone": 9,
+ "alone_behaviors": [
+  "Howls/drools/scratches doors",
+  "House-training accidents"
+ ],
+ "crate_trained": "No",
+ "training_level": "None",
+ "flea_tick": "No",
+ "heartworm": "No",
+ "hw_months_missed": 2,
+ "dental_health": "Clean",
+ "coat_skin": [
+  "Itching / Scratching"
+ ],
+ "ears": [
+  "Bad Odor"
+ ],
+ "eyes": [
+  "Healthy / Clean"
+ ],
+ "spay_neuter": "Spayed / Neutered",
+ "coat_type": "Curly (poodle-type)",
+ "coat_brushing": 1,
+ "nails": "Overdue/unsure",
+ "ear_shape": "Floppy",
+ "ear_checks": "Never",
+ "dental_routine": [
+  "Dental chews"
+ ],
+ "last_vet_visit": "Never / not sure",
+ "size_class": "Medium (20-50 lb)",
+ "vaccine_records": "Unknown"
+}

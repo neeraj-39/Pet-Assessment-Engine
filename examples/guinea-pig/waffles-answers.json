@@ -1,0 +1,80 @@
+{
+  "species": "Guinea pig",
+  "owner_name": "Sample owner",
+  "concerns": [
+    "None"
+  ],
+  "hay": "Some, but it runs out",
+  "alfalfa": "No",
+  "vitamin_c": [
+    "Drops in the water",
+    "Only the pellets"
+  ],
+  "pellet_units": "Bowl always full",
+  "pellet_type": "Mix with seeds, nuts or dried fruit",
+  "greens": "A few times a week",
+  "treats": "Most days",
+  "water": "Always available",
+  "appetite": "Normal",
+  "cage_length": 30,
+  "cage_width": 18,
+  "pigs": 1,
+  "floor": "Wire",
+  "floor_time": "Rarely or never",
+  "vet_rest": "No",
+  "conditions": [
+    "None"
+  ],
+  "past_conditions": [
+    "None"
+  ],
+  "last_vet_visit": "Over 2 years ago",
+  "weighing": "Rarely or never",
+  "living": "Indoors only",
+  "room_temp": "Yes",
+  "company": "Lives alone",
+  "behaviors": [
+    "Chews the bars"
+  ],
+  "hiding_place": "Yes",
+  "bedding": "Pine or cedar",
+  "spot_clean": "A few times a week",
+  "full_clean": "Every 2 weeks",
+  "brushing": 2,
+  "nails": "Overdue or not sure",
+  "foot_check": "Rarely or never",
+  "skin": [
+    "Red or sore feet",
+    "Rough coat"
+  ],
+  "eyes": [
+    "Healthy / clean"
+  ],
+  "pet_name": "Waffles",
+  "breed": "Peruvian",
+  "age": {
+    "years": 5,
+    "months": 0
+  },
+  "sex": "Male",
+  "spay_neuter": "Not Spayed / Neutered",
+  "weight_unit": "pounds",
+  "weight_value": 3.1,
+  "body_condition": "Overweight",
+  "teeth": "Normal",
+  "droppings": "Normal",
+  "enclosure": "Cage with a solid base and wire sides",
+  "surgeries": [
+    "None"
+  ],
+  "allergies": [
+    "None"
+  ],
+  "other_pets": [
+    "No other animals"
+  ],
+  "wildlife": "Rarely or never",
+  "household": [
+    "None of these"
+  ]
+}

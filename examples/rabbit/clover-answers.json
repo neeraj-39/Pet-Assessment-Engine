@@ -1,0 +1,75 @@
+{
+  "species": "Rabbit",
+  "owner_name": "Sample owner",
+  "concerns": [
+    "None"
+  ],
+  "hay": "Always available",
+  "hay_type": "Grass hay (timothy, orchard, meadow)",
+  "pellet_type": "Plain, timothy-based",
+  "greens": "Every day",
+  "treats": "None or rare",
+  "water": "Always available",
+  "appetite": "Normal",
+  "vet_rest": "No",
+  "conditions": [
+    "None"
+  ],
+  "past_conditions": [
+    "None"
+  ],
+  "vac_rhd": "Up to date",
+  "living": "Indoors only",
+  "droppings": "Normal",
+  "behaviors": [
+    "None"
+  ],
+  "hiding_place": "Yes",
+  "litter_type": "Paper or hay",
+  "litter_cleaning": "Every day",
+  "nails": "Trimmed in the last 2 months",
+  "bottom_check": "Every day",
+  "skin": [
+    "Good"
+  ],
+  "ears": [
+    "Healthy / clean"
+  ],
+  "eyes": [
+    "Healthy / clean"
+  ],
+  "floor": "Solid with soft cover",
+  "pet_name": "Clover",
+  "breed": "Holland Lop",
+  "age": {
+    "years": 3,
+    "months": 0
+  },
+  "sex": "Female",
+  "spay_neuter": "Spayed / Neutered",
+  "weight_unit": "pounds",
+  "weight_value": 3.8,
+  "pellet_units": "tablespoons a day",
+  "pellet_quantity": 3,
+  "body_condition": "Ideal",
+  "housing": "Large pen",
+  "company": "Bonded rabbit friend",
+  "brushing": 1,
+  "last_vet_visit": "6-12 months ago",
+  "teeth": "Normal",
+  "surgeries": [
+    "Spay or neuter"
+  ],
+  "allergies": [
+    "None"
+  ],
+  "flea_prevention": "No",
+  "other_pets": [
+    "No other animals"
+  ],
+  "wildlife": "Rarely or never",
+  "household": [
+    "None of these"
+  ],
+  "run_space": "Yes, all day"
+}

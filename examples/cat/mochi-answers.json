@@ -1,0 +1,83 @@
+{
+ "species": "Cat",
+ "pet_name": "Mochi",
+ "owner_name": "Sample owner",
+ "breed": "Domestic Shorthair",
+ "age": {
+  "years": 0,
+  "months": 5
+ },
+ "sex": "Male",
+ "weight": {
+  "value": 4.4,
+  "unit": "lb"
+ },
+ "eating": "Yes",
+ "concerns": [
+  "None"
+ ],
+ "diet_type": [
+  "Dry Food",
+  "Wet Food"
+ ],
+ "feeding_method": "Measured meals",
+ "food_quantity": 0.5,
+ "food_units": "cups/day",
+ "food_brand": "Hill's Science Diet",
+ "food_product": "Adult Indoor",
+ "second_food": "No",
+ "food2_quantity": 1,
+ "food2_units": "cans/day",
+ "food2_brand": "Fancy Feast",
+ "food2_product": "Classic Pate Chicken Feast",
+ "appetite": "Normal",
+ "activity_level": "High",
+ "bcs_ribs": "Ribs easily felt under a thin layer",
+ "bcs_waist": "Waist easy to see, in proportion",
+ "bcs_tuck": "Small fat pad, belly in proportion",
+ "complete_balanced": "Yes",
+ "treats": "None",
+ "activity_minutes": 45,
+ "conditions": [
+  "None"
+ ],
+ "vac_fvrcp": "Up to date",
+ "vac_rabies": "Not sure",
+ "vac_felv": "Up to date",
+ "retrovirus_status": "Tested negative",
+ "lifestyle": [
+  "Indoor only"
+ ],
+ "living": "Indoors only",
+ "cats_in_home": 1,
+ "litter_boxes": 2,
+ "hours_alone": 8,
+ "cat_behaviors": [
+  "None"
+ ],
+ "training_level": "Some",
+ "carrier_trained": "Yes",
+ "flea_tick": "Yes",
+ "heartworm": "Yes",
+ "dental_health": "Clean",
+ "coat_skin": [
+  "Good"
+ ],
+ "ears": [
+  "Healthy / Clean"
+ ],
+ "eyes": [
+  "Healthy / Clean"
+ ],
+ "spay_neuter": "Not Spayed / Neutered",
+ "coat_type": "Short",
+ "coat_brushing": 1,
+ "nails": "Up to date",
+ "ear_checks": "Weekly",
+ "dental_routine": [
+  "None"
+ ],
+ "last_vet_visit": "Within 6 months",
+ "hw_months_missed": 0,
+ "dewormed": "Yes"
+}

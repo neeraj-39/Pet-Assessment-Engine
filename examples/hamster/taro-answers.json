@@ -1,0 +1,73 @@
+{
+  "species": "Hamster",
+  "pet_name": "Taro",
+  "owner_name": "Sample owner",
+  "breed": "Roborovski dwarf",
+  "age": {
+    "years": 0,
+    "months": 2
+  },
+  "sex": "Not known",
+  "weight_unit": "grams",
+  "weight_value": 18,
+  "concerns": [
+    "Diarrhea (wet tail)"
+  ],
+  "foods": [
+    "Seed mix",
+    "Species-specific complete food"
+  ],
+  "food_amount": "About 1 teaspoon or less",
+  "treats": "A little, a few times a week",
+  "water": "Always available",
+  "appetite": "Normal",
+  "teeth": "Normal",
+  "body_condition": "Ideal",
+  "cage_length": 20,
+  "cage_width": 12,
+  "floor": "Solid",
+  "wheel": "Solid, but small",
+  "ball": "Never used",
+  "vet_rest": "No",
+  "conditions": [
+    "None"
+  ],
+  "past_conditions": [
+    "None"
+  ],
+  "surgeries": [
+    "None"
+  ],
+  "allergies": [
+    "None"
+  ],
+  "last_vet_visit": "Never / not sure",
+  "weighing": "Rarely or never",
+  "enclosure": "Tank or bin with a mesh lid",
+  "living": "Indoors only",
+  "room_temp": "Yes",
+  "other_pets": [
+    "No other animals"
+  ],
+  "wildlife": "Rarely or never",
+  "household": [
+    "Children under 5"
+  ],
+  "company": "No, lives alone",
+  "behaviors": [
+    "None"
+  ],
+  "hiding_place": "Yes",
+  "burrow": "A thin layer",
+  "chews": "Yes",
+  "bedding": "Paper bedding",
+  "spot_clean": "Every day",
+  "full_clean": "Every week",
+  "nails": "Fine",
+  "skin": [
+    "Wet or dirty bottom"
+  ],
+  "eyes": [
+    "Healthy / clean"
+  ]
+}

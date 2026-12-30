@@ -1,0 +1,76 @@
+{
+  "species": "Rabbit",
+  "owner_name": "Sample owner",
+  "concerns": [
+    "None"
+  ],
+  "hay": "Always available",
+  "hay_type": "Grass hay (timothy, orchard, meadow)",
+  "pellet_type": "Plain, timothy-based",
+  "greens": "Every day",
+  "treats": "None or rare",
+  "water": "Always available",
+  "appetite": "Normal",
+  "vet_rest": "No",
+  "conditions": [
+    "None"
+  ],
+  "past_conditions": [
+    "None"
+  ],
+  "vac_rhd": "Up to date",
+  "living": "Indoors only",
+  "droppings": "Normal",
+  "behaviors": [
+    "None"
+  ],
+  "hiding_place": "Yes",
+  "litter_type": "Paper or hay",
+  "litter_cleaning": "Every day",
+  "nails": "Trimmed in the last 2 months",
+  "bottom_check": "Every day",
+  "skin": [
+    "Good"
+  ],
+  "ears": [
+    "Healthy / clean"
+  ],
+  "eyes": [
+    "Healthy / clean"
+  ],
+  "floor": "Solid with soft cover",
+  "pet_name": "Juniper",
+  "breed": "Dutch",
+  "age": {
+    "years": 1,
+    "months": 6
+  },
+  "sex": "Female",
+  "spay_neuter": "Not Spayed / Neutered",
+  "breeding_status": "Pregnant or might be",
+  "weight_unit": "pounds",
+  "weight_value": 5.2,
+  "pellet_units": "cups a day",
+  "pellet_quantity": 0.5,
+  "body_condition": "Ideal",
+  "housing": "Large pen",
+  "company": "Other rabbits, kept apart",
+  "brushing": 2,
+  "last_vet_visit": "Within 6 months",
+  "teeth": "Normal",
+  "surgeries": [
+    "None"
+  ],
+  "allergies": [
+    "None"
+  ],
+  "flea_prevention": "No",
+  "other_pets": [
+    "No other animals"
+  ],
+  "wildlife": "Rarely or never",
+  "household": [
+    "None of these"
+  ],
+  "run_space": "Yes, all day"
+}

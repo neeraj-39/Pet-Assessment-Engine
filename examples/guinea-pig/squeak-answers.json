@@ -1,0 +1,18 @@
+{
+  "species": "Guinea pig",
+  "pet_name": "Squeak",
+  "owner_name": "Sample owner",
+  "breed": "Mixed or unknown",
+  "age": {
+    "years": 3,
+    "months": 0
+  },
+  "sex": "Male",
+  "spay_neuter": "Not Spayed / Neutered",
+  "weight_unit": "grams",
+  "weight_value": 940,
+  "concerns": [
+    "Not peeing at all, or trying to pee with little or nothing coming out"
+  ],
+  "concerns_other": "He squeaks and has not peed today"
+}

@@ -1,0 +1,78 @@
+{
+  "species": "Guinea pig",
+  "owner_name": "Sample owner",
+  "concerns": [
+    "None"
+  ],
+  "hay": "Always available",
+  "alfalfa": "Yes",
+  "vitamin_c": [
+    "Bell pepper or other vitamin C vegetables every day"
+  ],
+  "pellet_units": "Bowl always full",
+  "pellet_type": "Plain guinea pig pellets",
+  "greens": "Every day",
+  "treats": "A small piece a few times a week",
+  "water": "Always available",
+  "appetite": "Normal",
+  "cage_length": 36,
+  "cage_width": 30,
+  "pigs": 1,
+  "floor": "Solid with soft bedding",
+  "floor_time": "A few times a week",
+  "vet_rest": "No",
+  "conditions": [
+    "None"
+  ],
+  "past_conditions": [
+    "None"
+  ],
+  "last_vet_visit": "Within 6 months",
+  "weighing": "Weekly",
+  "living": "Indoors only",
+  "room_temp": "Yes",
+  "company": "Lives alone",
+  "behaviors": [
+    "None"
+  ],
+  "hiding_place": "Yes",
+  "bedding": "Paper bedding or fleece",
+  "spot_clean": "Every day",
+  "full_clean": "Every week",
+  "brushing": 1,
+  "nails": "Trimmed in the last 2 months",
+  "foot_check": "Weekly or more",
+  "skin": [
+    "Good"
+  ],
+  "eyes": [
+    "Healthy / clean"
+  ],
+  "pet_name": "Biscotti",
+  "breed": "Abyssinian",
+  "age": {
+    "years": 0,
+    "months": 3
+  },
+  "sex": "Male",
+  "spay_neuter": "Not Spayed / Neutered",
+  "weight_unit": "grams",
+  "weight_value": 480,
+  "body_condition": "Ideal",
+  "teeth": "Normal",
+  "droppings": "Normal",
+  "enclosure": "Open pen or panel cage",
+  "surgeries": [
+    "None"
+  ],
+  "allergies": [
+    "None"
+  ],
+  "other_pets": [
+    "No other animals"
+  ],
+  "wildlife": "Rarely or never",
+  "household": [
+    "None of these"
+  ]
+}

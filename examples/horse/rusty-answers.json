@@ -1,0 +1,90 @@
+{
+ "species": "Horse",
+ "owner_name": "Sample owner",
+ "concerns": [
+  "None"
+ ],
+ "salt": "Yes",
+ "balancer": "Yes",
+ "water": "Always available",
+ "appetite": "Normal",
+ "vet_rest": "No",
+ "conditions": [
+  "PPID (Cushing's)",
+  "Arthritis or lameness"
+ ],
+ "vac_tetanus": "Up to date",
+ "vac_eeewee": "Up to date",
+ "vac_wnv": "Up to date",
+ "vac_rabies": "Up to date",
+ "vac_other": [
+  "Influenza"
+ ],
+ "vaccine_records": "Available",
+ "coggins": "Within 12 months",
+ "behaviors": [
+  "None"
+ ],
+ "behavior_change": "No",
+ "coat_skin": [
+  "Healthy"
+ ],
+ "eyes": [
+  "Healthy"
+ ],
+ "fly_control": "Yes",
+ "shelter": "Yes, always",
+ "pet_name": "Rusty",
+ "horse_type": "Horse",
+ "breed": "Morgan",
+ "age": {
+  "years": 24,
+  "months": 0
+ },
+ "sex": "Gelding",
+ "height_hands": 14.3,
+ "weight_method": "I can measure girth and length",
+ "girth_in": 70,
+ "length_in": 62,
+ "forage_types": [
+  "Mixed grass and alfalfa hay"
+ ],
+ "hay_units": "Free choice (always there)",
+ "grain_units": "lb a day",
+ "grain_quantity": 4,
+ "grain_meals": 2,
+ "feed_brand": "Sample brand",
+ "feed_product": "Senior feed",
+ "body_condition": "Thin",
+ "neck_crest": "None",
+ "turnout_hours": 14,
+ "turnout_space": "Dry lot",
+ "work_level": "Rest or retired",
+ "work_days": 0,
+ "medications": [
+  "Pergolide"
+ ],
+ "fec": "Over 12 months ago",
+ "deworming": "Once or twice a year",
+ "acth_test": "Within 12 months",
+ "insulin_test": "Never / not sure",
+ "lifestyle": [
+  "Lives at home"
+ ],
+ "company": "Shares a field or paddock",
+ "farrier_weeks": 7,
+ "shoes": "Barefoot",
+ "hoof_picking": 7,
+ "dental_exam": "1-2 years ago",
+ "grooming": 4,
+ "slow_shedding": "Yes",
+ "last_vet_visit": "1-2 years ago",
+ "surgeries": [
+  "Dental work (floating, wolf teeth)"
+ ],
+ "allergies": [
+  "Insect bites"
+ ],
+ "allergy_confirmed": "No, only suspected",
+ "wildlife": "Rarely or never"
+}

@@ -1,0 +1,79 @@
+{
+ "species": "Bird",
+ "owner_name": "Sample owner",
+ "concerns": [
+  "None"
+ ],
+ "pellet_share": "About half",
+ "veg": "Every day",
+ "people_food": "Small healthy bites",
+ "calcium": "Yes",
+ "water": "Changed every day",
+ "appetite": "Normal",
+ "wing_room": "Yes, with room to spare",
+ "out_hours": 2,
+ "wings": "Full flight",
+ "vet_rest": "No",
+ "nonstick": "No",
+ "cage_place": "Family room",
+ "smoke": "No",
+ "conditions": [
+  "None"
+ ],
+ "last_vet_visit": "Within 6 months",
+ "weighing": "Weekly",
+ "weight_change": "Steady",
+ "new_bird": "Yes, in a separate room",
+ "chip": "No",
+ "company": "Lives with a bird friend",
+ "behaviors": [
+  "None"
+ ],
+ "toys": "Several, swapped every week or two",
+ "sleep_hours": 11,
+ "liner": "Every day",
+ "liner_type": "Newspaper or plain paper",
+ "dishes": "Every day",
+ "scrub": "Monthly or more",
+ "bath": "Most days",
+ "perches": "Several widths, some natural wood",
+ "nails": "Fine",
+ "beak": "Smooth and even",
+ "feathers": [
+  "Healthy"
+ ],
+ "weight_unit": "grams",
+ "pet_name": "Sunny",
+ "breed": "Budgie (parakeet)",
+ "age": {
+  "years": 0,
+  "months": 5
+ },
+ "sex": "Not known",
+ "breeding_status": "No",
+ "weight_value": 32,
+ "body_condition": "Ideal",
+ "foods": [
+  "Seeds",
+  "Pellets",
+  "Fresh vegetables"
+ ],
+ "surgeries": [
+  "None"
+ ],
+ "allergies": [
+  "None"
+ ],
+ "lays_eggs": "Not sure",
+ "other_pets": [
+  "Birds"
+ ],
+ "pet_contact": "Kept apart",
+ "wildlife": "Rarely or never",
+ "household": [
+  "Children under 5"
+ ],
+ "eyes": [
+  "Normal"
+ ]
+}

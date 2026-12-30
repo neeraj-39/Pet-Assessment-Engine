@@ -1,0 +1,75 @@
+{
+ "species": "Dog",
+ "pet_name": "Pugsley",
+ "owner_name": "Sample owner",
+ "breed_type": "Purebred",
+ "breed": "Pug",
+ "age": {
+  "years": 11,
+  "months": 0
+ },
+ "sex": "Male",
+ "weight": {
+  "value": 24,
+  "unit": "lb"
+ },
+ "concerns": [
+  "None"
+ ],
+ "diet_type": [
+  "Prescription"
+ ],
+ "food_quantity": 1,
+ "food_units": "cups/day",
+ "appetite": "Normal",
+ "activity_level": "Low",
+ "bcs_ribs": "Ribs felt only with firm pressure, or not at all",
+ "bcs_waist": "No waist, broad back",
+ "bcs_tuck": "No belly tuck",
+ "complete_balanced": "Yes",
+ "treats": "One or two",
+ "activity_minutes": 15,
+ "conditions": [
+  "None"
+ ],
+ "vac_dapp": "Up to date",
+ "vac_rabies": "Up to date",
+ "vac_lepto": "Up to date",
+ "vac_lifestyle": [
+  "Bordetella"
+ ],
+ "lifestyle": [
+  "Indoor only",
+  "Lives with other pets"
+ ],
+ "hours_alone": 3,
+ "alone_behaviors": [
+  "None"
+ ],
+ "crate_trained": "Not needed",
+ "training_level": "Basic obedience",
+ "flea_tick": "Yes",
+ "heartworm": "Yes",
+ "hw_months_missed": 0,
+ "dental_health": "Significant Buildup",
+ "coat_skin": [
+  "Good"
+ ],
+ "ears": [
+  "Healthy / Clean"
+ ],
+ "eyes": [
+  "Tear staining"
+ ],
+ "spay_neuter": "Spayed / Neutered",
+ "coat_type": "Short",
+ "coat_brushing": 1,
+ "nails": "Overdue/unsure",
+ "ear_shape": "Floppy",
+ "ear_checks": "Weekly",
+ "dental_routine": [
+  "None"
+ ],
+ "last_vet_visit": "1-2 years ago",
+ "rx_diet_type": "Weight management"
+}

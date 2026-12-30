@@ -1,0 +1,18 @@
+{
+  "species": "Rabbit",
+  "pet_name": "Ash",
+  "owner_name": "Sample owner",
+  "breed": "Mini Rex",
+  "age": {
+    "years": 4,
+    "months": 0
+  },
+  "sex": "Male",
+  "spay_neuter": "Spayed / Neutered",
+  "weight_unit": "pounds",
+  "weight_value": 4,
+  "concerns": [
+    "Not eating hay or usual food"
+  ],
+  "concerns_other": "He is sitting hunched in the corner"
+}

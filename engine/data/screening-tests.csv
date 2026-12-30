@@ -1,0 +1,3 @@
+species,test,detects,recommend_when,owner_text_key,sources,status
+dog,IDEXX SNAP 4Dx Plus (or equivalent in-clinic screen),Heartworm antigen; antibodies to Lyme (Borrelia); Anaplasma; Ehrlichia,Every dog 7 months and older once a year; priority before restarting or starting heartworm prevention; tick exposure (trails; hunting; ticks or fleas seen),dog_4dx,R24;R03,active
+cat,IDEXX SNAP Feline Triple (or equivalent in-clinic screen),FeLV antigen; FIV antibody; heartworm antigen,All cats (new cat or kitten at adoption; sick cat; before first FeLV vaccine; after possible exposure such as fights or outdoor access); heartworm spot only from 7 months; FIV-positive kitten under 6 months retested every 60 days,cat_triple,R25;R26,cat phase (not active)

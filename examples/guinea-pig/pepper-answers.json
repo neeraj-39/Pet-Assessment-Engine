@@ -1,0 +1,80 @@
+{
+  "species": "Guinea pig",
+  "owner_name": "Sample owner",
+  "concerns": [
+    "None"
+  ],
+  "hay": "Always available",
+  "alfalfa": "No",
+  "vitamin_c": [
+    "Bell pepper or other vitamin C vegetables every day"
+  ],
+  "pellet_units": "tablespoons a day",
+  "pellet_quantity": 2,
+  "pellet_type": "Plain guinea pig pellets",
+  "greens": "Every day",
+  "treats": "A small piece a few times a week",
+  "water": "Always available",
+  "appetite": "Normal",
+  "cage_length": 48,
+  "cage_width": 30,
+  "pigs": 2,
+  "floor": "Solid with soft bedding",
+  "floor_time": "Every day",
+  "vet_rest": "No",
+  "conditions": [
+    "None"
+  ],
+  "past_conditions": [
+    "None"
+  ],
+  "last_vet_visit": "6-12 months ago",
+  "weighing": "Monthly",
+  "living": "Indoors only",
+  "room_temp": "Yes",
+  "company": "Same-sex pair or group",
+  "behaviors": [
+    "None"
+  ],
+  "hiding_place": "Yes",
+  "bedding": "Paper bedding or fleece",
+  "spot_clean": "Every day",
+  "full_clean": "Every week",
+  "brushing": 1,
+  "nails": "Trimmed in the last 2 months",
+  "foot_check": "Weekly or more",
+  "skin": [
+    "Good"
+  ],
+  "eyes": [
+    "Healthy / clean"
+  ],
+  "pet_name": "Pepper",
+  "breed": "American",
+  "age": {
+    "years": 2,
+    "months": 0
+  },
+  "sex": "Female",
+  "spay_neuter": "Not Spayed / Neutered",
+  "breeding_status": "No",
+  "weight_unit": "grams",
+  "weight_value": 860,
+  "body_condition": "Ideal",
+  "teeth": "Normal",
+  "droppings": "Normal",
+  "enclosure": "Open pen or panel cage",
+  "surgeries": [
+    "None"
+  ],
+  "allergies": [
+    "None"
+  ],
+  "other_pets": [
+    "No other animals"
+  ],
+  "wildlife": "Rarely or never",
+  "household": [
+    "None of these"
+  ]
+}

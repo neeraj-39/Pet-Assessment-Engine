@@ -1,0 +1,121 @@
+breed,lifespan_min_yr,lifespan_max_yr,senior_age_yr,puppy_max_months,growth_class,avg_adult_kg,min_adult_lb,max_adult_lb,weight_source,note,engine_breed,akc_group,flat_face,mdr1
+Affenpinscher,12,15,10,10,Toy,3.9,7,10,AKC,,,Toy,yes,unknown
+Afghan Hound,12,18,11.5,12,Medium,24.9,50,60,AKC,,,Hound,no,unknown
+Akita,10,14,9,24,Giant,45.4,70,130,AKC,,Akita,,,
+Alaskan Malamute,10,14,9,15,Large,36.3,75,85,AKC,,,Working,no,unknown
+American Bulldog,10,12,8.5,15,Large,34,75,75,AKC,,,Working,no,unknown
+American Cocker Spaniel,10,14,9,12,Medium,11.3,20,30,AKC,,Cocker Spaniel (American),,,
+American Eskimo Dog,13,15,10.5,10,Small,9.3,6,35,AKC,"Covers toy, miniature and standard sizes. Standard size (25–35 lb): 12 months.",,Non-Sporting,no,unknown
+American Pit Bull Terrier,12,14,10,12,Medium,20.4,30,60,UKC,Not in the AKC chart; UKC standard weights used.,Staffordshire/Pit Bull-type Terrier,,,
+American Staffordshire Terrier,12,16,10.5,12,Medium,24.9,40,70,AKC,,,Terrier,no,unknown
+Australian Cattle Dog,12,16,10.5,12,Medium,19.3,35,50,AKC,,,Herding,no,unknown
+Australian Shepherd,12,15,10,12,Medium,23.8,40,65,AKC,,Australian Shepherd,,,
+Australian Terrier,11,15,10,10,Small,7.9,15,20,AKC,,,Terrier,no,unknown
+Basenji,13,14,10,12,Medium,10.4,22,24,AKC,,,Hound,no,unknown
+Basset Hound,12,13,9.5,12,Medium,23.8,40,65,AKC,,Basset Hound,,,
+Beagle,10,15,9.5,12,Medium,10.2,15,30,VCA,AKC chart entry (15–13 lb) looks like a typo; VCA figures used.,Beagle,,,
+Belgian Malinois,14,16,11.5,15,Large,27.2,40,80,AKC,,Belgian Malinois,,,
+Bernese Mountain Dog,7,10,6.5,15,Large,42,70,115,AKC,,Bernese Mountain Dog,,,
+Bichon Frise,14,15,11,10,Small,6.8,12,18,AKC,,Bichon Frise,,,
+Bloodhound,10,12,8.5,15,Large,43.1,80,110,AKC,,Bloodhound,,,
+Border Collie,12,15,10,12,Medium,19.3,30,55,AKC,,Border Collie,,,
+Border Terrier,12,15,10,10,Small,6.1,11.5,15.5,AKC,,,Terrier,no,unknown
+Boston Terrier,11,13,9,10,Small,8.4,12,25,AKC,,Boston Terrier,,,
+Boxer,10,12,8.5,15,Large,29.5,50,80,Hill's,AKC chart entry (15–80 lb) looks like a typo; Hill's figures used.,Boxer,,,
+Brittany,12,14,10,12,Medium,15.9,30,40,AKC,,,Sporting,no,unknown
+Brussels Griffon,12,15,10,10,Small,4.1,8,10,AKC,,,Toy,yes,unknown
+Bull Terrier,12,13,9.5,15,Large,27.2,50,70,AKC,,,Terrier,no,unknown
+Bullmastiff,7,9,6,24,Giant,52.2,100,130,AKC,,,Working,mild,unknown
+Cairn Terrier,13,15,10.5,10,Small,6.1,13,14,AKC,,,Terrier,no,unknown
+Cane Corso,9,12,8,24,Giant,45,88.2,110.2,FCI,AKC gives no weight; FCI standard (40–50 kg) used. Sits exactly on the 45 kg giant cut-off.,Cane Corso,,,
+Cardigan Welsh Corgi,12,15,10,12,Medium,14.3,25,38,AKC,,,Herding,no,unknown
+Cavalier King Charles Spaniel,12,15,10,10,Small,7,13,18,AKC,,Cavalier King Charles Spaniel,,,
+Chesapeake Bay Retriever,10,13,8.5,15,Large,30.6,55,80,AKC,,,Sporting,no,unknown
+Chihuahua,14,16,11.5,10,Toy,2.7,6,6,AKC,,Chihuahua,,,
+Chinese Crested,13,18,11.5,10,Small,4.5,8,12,AKC,,,Toy,no,unknown
+Chinese Shar-Pei,8,12,7.5,12,Medium,23.8,45,60,AKC,,,Non-Sporting,mild,unknown
+Chow Chow,8,12,7.5,15,Large,26.1,45,70,AKC,,,Non-Sporting,no,unknown
+Collie,12,14,10,15,Large,28.3,50,75,AKC,,Collie (Rough/Smooth),,,
+Coton de Tulear,15,19,13,10,Small,5.2,8,15,AKC,,,Non-Sporting,no,unknown
+Dachshund,12,16,10.5,10,Small,9.8,11,32,AKC,Covers miniature and standard sizes. Heavier standard dogs: 12 months.,Dachshund,,,
+Dalmatian,11,13,9,15,Large,26.1,45,70,AKC,,,Non-Sporting,no,unknown
+Doberman Pinscher,10,12,8.5,15,Large,36.3,60,100,AKC,,Doberman Pinscher,,,
+Dogue de Bordeaux,5,8,5,24,Giant,47.4,99,110,AKC,,,Working,yes,unknown
+English Bulldog,8,10,7,12,Medium,20.4,40,50,AKC,,Bulldog (English),,,
+English Cocker Spaniel,12,14,10,12,Medium,13.6,26,34,AKC,,,Sporting,no,unknown
+English Setter,12,15,10,15,Large,28.3,45,80,AKC,,,Sporting,no,unknown
+English Springer Spaniel,12,14,10,12,Medium,20.4,40,50,AKC,,English Springer Spaniel,,,
+English Toy Spaniel,10,12,8.5,10,Small,5,8,14,AKC,,,Toy,yes,unknown
+Flat-Coated Retriever,8,10,7,15,Large,29.5,60,70,AKC,,,Sporting,no,unknown
+French Bulldog,10,12,8.5,12,Medium,12.7,28,28,AKC,,French Bulldog,,,
+German Shepherd,7,10,6.5,15,Large,31.8,50,90,AKC,,German Shepherd Dog,,,
+German Shorthaired Pointer,10,12,8.5,15,Large,26.1,45,70,AKC,,German Shorthaired Pointer,,,
+German Wirehaired Pointer,14,16,11.5,15,Large,27.2,50,70,AKC,,,Sporting,no,unknown
+Giant Schnauzer,12,15,10,15,Large,34,55,95,AKC,,,Working,no,unknown
+Golden Retriever,10,12,8.5,15,Large,29.5,55,75,AKC,,Golden Retriever,,,
+Gordon Setter,12,13,9.5,15,Large,28.3,45,80,AKC,,,Sporting,no,unknown
+Great Dane,7,10,6.5,24,Giant,64.6,110,175,AKC,,Great Dane,,,
+Great Pyrenees,10,12,8.5,15,Large,42,85,100,AKC,,Great Pyrenees,,,
+Greyhound,10,13,8.5,15,Large,29.5,60,70,AKC,,Greyhound,,,
+Havanese,14,16,11.5,10,Small,4.5,7,13,AKC,,Havanese,,,
+Irish Setter,12,15,10,15,Large,29.5,60,70,AKC,,,Sporting,no,unknown
+Irish Terrier,13,15,10.5,12,Medium,11.8,25,27,AKC,,,Terrier,no,unknown
+Irish Wolfhound,6,8,5.5,24,Giant,51,105,120,AKC,,,Hound,no,unknown
+Italian Greyhound,14,15,11,10,Small,4.8,7,14,AKC,,,Toy,no,unknown
+Jack Russell Terrier,13,16,11,10,Small,5.9,9,17,AKC,AKC Russell Terrier and Parson Russell Terrier ranges combined.,Jack Russell Terrier,,,
+Japanese Chin,10,12,8.5,10,Small,4.1,7,11,AKC,,,Toy,yes,unknown
+Keeshond,12,15,10,12,Medium,18.1,35,45,AKC,,,Non-Sporting,no,unknown
+Labrador Retriever,11,13,9,15,Large,30.6,55,80,AKC,,Labrador Retriever,,,
+Lakeland Terrier,12,15,10,10,Small,7.7,17,17,AKC,AKC gives 17 lb for males; females slightly smaller.,,Terrier,no,unknown
+Leonberger,7,10,6.5,24,Giant,59,90,170,AKC,,,Working,no,unknown
+Lhasa Apso,12,15,10,10,Small,6.8,12,18,AKC,,,Non-Sporting,mild,unknown
+Maltese,12,15,10,10,Toy,3.2,7,7,AKC,,Maltese,,,
+Manchester Terrier,15,17,12,10,Small,7.7,12,22,AKC,Standard variety weights used.,,Toy,no,unknown
+Mastiff,6,10,6,24,Giant,79.4,120,230,AKC,,Mastiff,,,
+Miniature American Shepherd,12,13,9.5,12,Medium,13.6,20,40,AKC,,,Herding,no,yes
+Miniature Bull Terrier,11,13,9,12,Medium,10.4,18,28,AKC,,,Terrier,no,unknown
+Miniature Pinscher,12,16,10.5,10,Small,4.1,8,10,AKC,,,Toy,no,unknown
+Miniature Poodle,12,15,10,10,Small,5.7,10,15,AKC,,Poodle (Miniature),,,
+Miniature Schnauzer,12,15,10,10,Small,7,11,20,AKC,,Miniature Schnauzer,,,
+Neapolitan Mastiff,7,9,6,24,Giant,59,110,150,AKC,,,Working,mild,unknown
+Newfoundland,9,10,7,24,Giant,56.7,100,150,AKC,,Newfoundland,,,
+Norfolk Terrier,12,16,10.5,10,Small,5.2,11,12,AKC,,,Terrier,no,unknown
+Norwegian Elkhound,12,15,10,12,Medium,23.4,48,55,AKC,,,Hound,no,unknown
+Norwich Terrier,12,15,10,10,Small,5.4,12,12,AKC,,,Terrier,no,unknown
+Old English Sheepdog,10,12,8.5,15,Large,36.3,60,100,AKC,,,Herding,no,partial
+Papillon,14,16,11.5,10,Toy,3.4,5,10,AKC,,,Toy,no,unknown
+Pekingese,12,14,10,10,Small,6.4,14,14,AKC,,,Toy,yes,unknown
+Pembroke Welsh Corgi,12,13,9.5,12,Medium,13.2,28,30,AKC,,Pembroke Welsh Corgi,,,
+Pomeranian,12,16,10.5,10,Toy,2.3,3,7,AKC,,Pomeranian,,,
+Portuguese Water Dog,11,13,9,12,Medium,21.5,35,60,AKC,,,Working,no,unknown
+Pug,13,15,10.5,10,Small,7.3,14,18,AKC,,Pug,,,
+Rat Terrier,12,18,11.5,10,Small,7.9,10,25,AKC,,,Terrier,no,unknown
+Rhodesian Ridgeback,10,12,8.5,15,Large,35.2,70,85,AKC,,Rhodesian Ridgeback,,,
+Rottweiler,9,10,7,24,Giant,48.8,80,135,AKC,,Rottweiler,,,
+Saint Bernard,8,10,7,24,Giant,68,120,180,AKC,,Saint Bernard,,,
+Saluki,10,17,10,12,Medium,23.8,40,65,AKC,,,Hound,no,unknown
+Samoyed,12,14,10,12,Medium,22.7,35,65,AKC,,Samoyed,,,
+Schipperke,12,14,10,10,Small,5.9,10,16,AKC,,,Non-Sporting,no,unknown
+Scottish Deerhound,8,11,7,15,Large,42,75,110,AKC,,,Hound,no,unknown
+Scottish Terrier,12,15,10,10,Small,9.1,18,22,AKC,,,Terrier,no,unknown
+Shetland Sheepdog,12,14,10,10,Small,9.1,15,25,AKC,,Shetland Sheepdog,,,
+Shiba Inu,13,16,11,10,Small,9.1,17,23,AKC,,,Non-Sporting,no,unknown
+Shih Tzu,10,18,10.5,10,Small,5.7,9,16,AKC,,Shih Tzu,,,
+Siberian Husky,12,14,10,12,Medium,21.5,35,60,AKC,,Siberian Husky,,,
+Silky Terrier,13,15,10.5,10,Small,4.5,10,10,AKC,,,Toy,no,unknown
+Smooth Fox Terrier,12,15,10,10,Small,7.5,15,18,AKC,,,Terrier,no,unknown
+Soft-Coated Wheaten Terrier,12,14,10,12,Medium,15.9,30,40,AKC,,,Terrier,no,unknown
+Staffordshire Bull Terrier,12,14,10,12,Medium,14.1,24,38,AKC,,,Terrier,no,unknown
+Standard Poodle,12,15,10,12,Medium,24.9,40,70,AKC,,Poodle (Standard),,,
+Standard Schnauzer,13,16,11,12,Medium,18.1,30,50,AKC,,,Working,no,unknown
+Tibetan Mastiff,10,12,8.5,24,Giant,49.9,70,150,AKC,,,Working,no,unknown
+Tibetan Spaniel,12,15,10,10,Small,5.4,9,15,AKC,,,Non-Sporting,no,unknown
+Tibetan Terrier,15,16,11.5,12,Medium,10.9,18,30,AKC,,,Non-Sporting,no,unknown
+Toy Poodle,14,18,12,10,Toy,2.3,4,6,AKC,,Poodle (Toy),,,
+Vizsla,12,14,10,12,Medium,23.6,44,60,AKC,,Vizsla,,,
+Weimaraner,10,13,8.5,15,Large,32.9,55,90,AKC,,Weimaraner,,,
+Welsh Springer Spaniel,12,15,10,12,Medium,20.4,35,55,AKC,,,Sporting,no,unknown
+West Highland White Terrier,13,15,10.5,10,Small,7.9,15,20,AKC,,,Terrier,no,unknown
+Whippet,12,15,10,12,Medium,14.7,25,40,AKC,,Whippet,,,
+Wire Fox Terrier,12,15,10,10,Small,7.5,15,18,AKC,,,Terrier,no,unknown
+Yorkshire Terrier,11,15,10,10,Toy,3.2,7,7,AKC,Lifespan was blank in the source table; 11–15 filled in from published breed guides. Please confirm.,Yorkshire Terrier,,,

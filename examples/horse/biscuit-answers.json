@@ -1,0 +1,80 @@
+{
+ "species": "Horse",
+ "owner_name": "Sample owner",
+ "concerns": [
+  "None"
+ ],
+ "salt": "Yes",
+ "balancer": "No",
+ "water": "Always available",
+ "appetite": "Always hungry",
+ "vet_rest": "No",
+ "conditions": [
+  "Laminitis (ever)"
+ ],
+ "vac_tetanus": "Up to date",
+ "vac_eeewee": "Up to date",
+ "vac_wnv": "Up to date",
+ "vac_rabies": "Up to date",
+ "vac_other": [
+  "None"
+ ],
+ "vaccine_records": "Available",
+ "coggins": "Within 12 months",
+ "behaviors": [
+  "None"
+ ],
+ "behavior_change": "No",
+ "coat_skin": [
+  "Healthy"
+ ],
+ "eyes": [
+  "Healthy"
+ ],
+ "fly_control": "Yes",
+ "shelter": "Yes, always",
+ "pet_name": "Biscuit",
+ "horse_type": "Pony",
+ "breed": "Welsh Pony",
+ "age": {
+  "years": 12,
+  "months": 0
+ },
+ "sex": "Gelding",
+ "height_hands": 12.2,
+ "weight_method": "Weight tape",
+ "weight": {
+  "value": 720,
+  "unit": "lb"
+ },
+ "forage_types": [
+  "Grass hay",
+  "Pasture"
+ ],
+ "hay_units": "flakes a day",
+ "hay_quantity": 2,
+ "pasture_hours": 12,
+ "pasture_type": "Lush",
+ "muzzle": "No",
+ "grain_units": "None fed",
+ "body_condition": "Obese",
+ "neck_crest": "Thick and firm",
+ "turnout_hours": 12,
+ "turnout_space": "Pasture",
+ "work_level": "Rest or retired",
+ "work_days": 0,
+ "laminitis_plan": "No",
+ "fec": "Never / not sure",
+ "deworming": "Once or twice a year",
+ "insulin_test": "Never / not sure",
+ "lifestyle": [
+  "Lives at home"
+ ],
+ "company": "Shares a field or paddock",
+ "farrier_weeks": 10,
+ "shoes": "Barefoot",
+ "hoof_picking": 3,
+ "dental_exam": "6-12 months ago",
+ "grooming": 2,
+ "last_vet_visit": "6-12 months ago"
+}

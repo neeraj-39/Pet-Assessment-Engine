@@ -1,0 +1,46 @@
+Akita
+Australian Shepherd
+Basset Hound
+Beagle
+Belgian Malinois
+Bernese Mountain Dog
+Bichon Frise
+Bloodhound
+Border Collie
+Boston Terrier
+Boxer
+Bulldog
+Cane Corso
+Cavalier King Charles Spaniel
+Chihuahua
+Cocker Spaniel
+Collie
+Dachshund
+Doberman Pinscher
+English Springer Spaniel
+French Bulldog
+German Shepherd Dog
+German Shorthaired Pointer
+Golden Retriever
+Great Dane
+Havanese
+Jack Russell Terrier
+Labrador Retriever
+Maltese
+Mastiff
+Miniature Schnauzer
+Newfoundland
+Pembroke Welsh Corgi
+Pit Bull Terrier
+Pomeranian
+Poodle
+Pug
+Rottweiler
+Saint Bernard
+Shetland Sheepdog
+Shih Tzu
+Siberian Husky
+Vizsla
+Weimaraner
+Whippet
+Yorkshire Terrier

@@ -1,0 +1,18 @@
+{
+  "species": "Hamster",
+  "pet_name": "Domino",
+  "owner_name": "Sample owner",
+  "breed": "Syrian (golden)",
+  "age": {
+    "years": 1,
+    "months": 0
+  },
+  "sex": "Male",
+  "spay_neuter": "Not Spayed / Neutered",
+  "weight_unit": "grams",
+  "weight_value": 115,
+  "concerns": [
+    "Something pink sticking out of the bottom"
+  ],
+  "concerns_other": "He had runny droppings since yesterday"
+}

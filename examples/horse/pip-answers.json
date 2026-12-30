@@ -1,0 +1,72 @@
+{
+ "species": "Horse",
+ "owner_name": "Sample owner",
+ "concerns": [
+  "None"
+ ],
+ "salt": "Yes",
+ "balancer": "Yes",
+ "water": "Always available",
+ "appetite": "Normal",
+ "vet_rest": "No",
+ "conditions": [
+  "None"
+ ],
+ "vac_tetanus": "Up to date",
+ "vac_eeewee": "Up to date",
+ "vac_wnv": "Up to date",
+ "vac_rabies": "Up to date",
+ "vac_other": [
+  "None"
+ ],
+ "vaccine_records": "Available",
+ "coggins": "Within 12 months",
+ "behaviors": [
+  "None"
+ ],
+ "behavior_change": "No",
+ "coat_skin": [
+  "Healthy"
+ ],
+ "eyes": [
+  "Healthy"
+ ],
+ "fly_control": "Yes",
+ "shelter": "Yes, always",
+ "pet_name": "Pip",
+ "horse_type": "Horse",
+ "breed": "Thoroughbred",
+ "age": {
+  "years": 0,
+  "months": 4
+ },
+ "sex": "Stallion",
+ "weight_method": "Weight tape",
+ "weight": {
+  "value": 370,
+  "unit": "lb"
+ },
+ "forage_types": [
+  "Grass hay",
+  "Pasture"
+ ],
+ "hay_units": "Free choice (always there)",
+ "pasture_hours": 14,
+ "pasture_type": "Average",
+ "muzzle": "No",
+ "grain_units": "None fed",
+ "body_condition": "Ideal",
+ "turnout_hours": 14,
+ "turnout_space": "Pasture",
+ "deworming": "Once or twice a year",
+ "lifestyle": [
+  "Lives at home"
+ ],
+ "company": "Shares a field or paddock",
+ "farrier_weeks": 5,
+ "shoes": "Barefoot",
+ "hoof_picking": 4,
+ "dental_exam": "Within 6 months",
+ "grooming": 3,
+ "last_vet_visit": "Within 6 months"
+}

@@ -1,0 +1,18 @@
+{
+ "species": "Bird",
+ "pet_name": "Mango",
+ "owner_name": "Sample owner",
+ "breed": "Sun conure",
+ "age": {
+  "years": 6,
+  "months": 0
+ },
+ "sex": "Not known",
+ "breeding_status": "No",
+ "weight_unit": "grams",
+ "weight_value": 112,
+ "concerns": [
+  "Breathed in fumes: nonstick pan, smoke, gas or spray"
+ ],
+ "concerns_other": "The pan boiled dry and the tail is bobbing"
+}

@@ -1,0 +1,58 @@
+{
+ "species": "Fish",
+ "owner_name": "Sample owner",
+ "pet_name": "Pickles",
+ "breed": "Goldfish",
+ "age": {
+  "years": 0,
+  "months": 6
+ },
+ "housing": "Bowl or small desktop tank",
+ "tank_gallons": 5,
+ "tank_age": "Under 6 weeks",
+ "fish_count": 2,
+ "fish_inches": 6,
+ "concerns": [
+  "None"
+ ],
+ "temp_f": 70,
+ "last_test": "Within a week",
+ "ammonia": "Above 0, under 2",
+ "nitrite": "Don't know",
+ "nitrate": "Don't know",
+ "ph": 7.4,
+ "foods": [
+  "Flakes"
+ ],
+ "variety": "Always the same food",
+ "feeds": "2 or 3 times a day",
+ "leftovers": "Often some left",
+ "food_age": "Not sure",
+ "appetite": "Normal",
+ "body_condition": "Ideal",
+ "vet_rest": "No",
+ "filter": "No filter",
+ "heater": "No",
+ "change_every": "Every month",
+ "change_share": "All of it",
+ "conditioner": "Sometimes",
+ "quarantine": "No",
+ "new_fish": "Yes, straight into this tank",
+ "deaths": "One",
+ "conditions": [
+  "None"
+ ],
+ "otc_antibiotics": "No",
+ "fish_vet": "No",
+ "company": "Only its own kind",
+ "hiding": "No",
+ "light": "On by day, off at night",
+ "sun": "Yes",
+ "behaviors": [
+  "None"
+ ],
+ "gloves": "Never",
+ "household": [
+  "Children under 5"
+ ]
+}

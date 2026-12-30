@@ -1,0 +1,61 @@
+{
+ "species": "Fish",
+ "owner_name": "Sample owner",
+ "pet_name": "Indigo",
+ "breed": "Tang (blue, yellow and others)",
+ "age": {
+  "years": 2,
+  "months": 0
+ },
+ "housing": "Tank at home",
+ "tank_gallons": 40,
+ "tank_age": "6 weeks to 6 months",
+ "fish_count": 5,
+ "fish_inches": 17,
+ "concerns": [
+  "White spots, like grains of salt",
+  "Rubbing or scratching on things"
+ ],
+ "temp_f": 83,
+ "last_test": "Over a month ago",
+ "ammonia": "0",
+ "nitrite": "Don't know",
+ "nitrate": "70 or more",
+ "ph": 8.0,
+ "gravity": 1.028,
+ "foods": [
+  "Flakes"
+ ],
+ "variety": "Always the same food",
+ "feeds": "Once a day",
+ "leftovers": "Yes",
+ "food_age": "Over 2 months",
+ "appetite": "Eating less",
+ "body_condition": "Thin",
+ "vet_rest": "No",
+ "filter": "Yes, running all day and night",
+ "heater": "Yes",
+ "change_every": "Less often than monthly",
+ "change_share": "26-50%",
+ "conditioner": "Always",
+ "quarantine": "No",
+ "new_fish": "Yes, straight into this tank",
+ "deaths": "One",
+ "conditions": [
+  "Ich (white spot)"
+ ],
+ "otc_antibiotics": "Yes",
+ "fish_vet": "No",
+ "company": "Several kinds together",
+ "hiding": "A few",
+ "light": "On by day, off at night",
+ "sun": "No",
+ "behaviors": [
+  "Chased or nipped by other fish"
+ ],
+ "zoanthids": "Not sure",
+ "gloves": "Never",
+ "household": [
+  "Someone with a weakened immune system"
+ ]
+}

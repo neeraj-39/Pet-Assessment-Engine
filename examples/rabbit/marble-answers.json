@@ -1,0 +1,75 @@
+{
+  "species": "Rabbit",
+  "owner_name": "Sample owner",
+  "concerns": [
+    "None"
+  ],
+  "hay": "Some, but it runs out",
+  "hay_type": "Grass hay (timothy, orchard, meadow)",
+  "pellet_type": "Mix with seeds, corn or dried fruit",
+  "greens": "A few times a week",
+  "treats": "Sweet or starchy treats most days",
+  "water": "Always available",
+  "appetite": "Normal",
+  "vet_rest": "No",
+  "conditions": [
+    "None"
+  ],
+  "past_conditions": [
+    "None"
+  ],
+  "vac_rhd": "Never given",
+  "living": "Indoors only",
+  "droppings": "Soft and stuck to the bottom",
+  "behaviors": [
+    "None"
+  ],
+  "hiding_place": "Yes",
+  "litter_type": "Wood shavings",
+  "litter_cleaning": "A few times a week",
+  "nails": "Overdue or not sure",
+  "bottom_check": "Rarely or never",
+  "skin": [
+    "Sore or bare heels"
+  ],
+  "ears": [
+    "Healthy / clean"
+  ],
+  "eyes": [
+    "Healthy / clean"
+  ],
+  "floor": "Hard and smooth",
+  "pet_name": "Marble",
+  "breed": "Rex",
+  "age": {
+    "years": 6,
+    "months": 0
+  },
+  "sex": "Female",
+  "spay_neuter": "Not Spayed / Neutered",
+  "breeding_status": "No",
+  "weight_unit": "pounds",
+  "weight_value": 11.5,
+  "pellet_units": "Bowl always full",
+  "body_condition": "Obese",
+  "housing": "Cage most of the day",
+  "company": "No other rabbit",
+  "brushing": 1,
+  "last_vet_visit": "Over 2 years ago",
+  "teeth": "Normal",
+  "surgeries": [
+    "None"
+  ],
+  "allergies": [
+    "None"
+  ],
+  "flea_prevention": "No",
+  "other_pets": [
+    "No other animals"
+  ],
+  "wildlife": "Rarely or never",
+  "household": [
+    "None of these"
+  ],
+  "run_space": "Rarely or never"
+}

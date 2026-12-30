@@ -1,0 +1,79 @@
+{
+ "species": "Dog",
+ "pet_name": "Daisy",
+ "owner_name": "Sample owner",
+ "breed_type": "Purebred",
+ "breed": "Beagle",
+ "age": {
+  "years": 3,
+  "months": 0
+ },
+ "sex": "Female",
+ "weight": {
+  "value": 26,
+  "unit": "lb"
+ },
+ "concerns": [
+  "None"
+ ],
+ "diet_type": [
+  "Kibble"
+ ],
+ "food_quantity": 2,
+ "food_units": "cups/day",
+ "appetite": "Normal",
+ "activity_level": "High",
+ "body_condition": "Ideal",
+ "complete_balanced": "Yes",
+ "treats": "One or two",
+ "activity_minutes": 75,
+ "conditions": [
+  "None"
+ ],
+ "vac_dapp": "Up to date",
+ "vac_rabies": "Up to date",
+ "vac_lepto": "Up to date",
+ "vac_lifestyle": [
+  "Bordetella"
+ ],
+ "lifestyle": [
+  "Dog parks",
+  "Hiking/trails",
+  "Swimming/water"
+ ],
+ "hours_alone": 6,
+ "alone_behaviors": [
+  "Chews/destroys things"
+ ],
+ "crate_trained": "No",
+ "training_level": "Basic obedience",
+ "flea_tick": "Yes",
+ "heartworm": "Yes",
+ "hw_months_missed": 2,
+ "dental_health": "Clean",
+ "coat_skin": [
+  "Good"
+ ],
+ "ears": [
+  "Healthy / Clean"
+ ],
+ "eyes": [
+  "Healthy / Clean"
+ ],
+ "spay_neuter": "Not Spayed / Neutered",
+ "coat_type": "Short",
+ "coat_brushing": 1,
+ "nails": "Overdue/unsure",
+ "ear_shape": "Floppy",
+ "ear_checks": "Weekly",
+ "dental_routine": [
+  "Dental chews"
+ ],
+ "joint_plan": "No",
+ "last_vet_visit": "6-12 months ago",
+ "food_brand": "Blue Buffalo",
+ "food_product": "Life Protection Formula Chicken & Brown Rice Large Breed Adult",
+ "pregnant": [
+  "Nursing puppies"
+ ]
+}

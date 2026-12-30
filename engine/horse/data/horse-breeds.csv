@@ -1,0 +1,36 @@
+breed,group,horse_type,height_hands,adult_weight_lb,easy_keeper,key_predispositions,gene_tests,sources,review_status
+Quarter Horse,Stock,Horse,14.1-16,950-1300,yes,Inherited muscle and skin conditions covered by the five-panel test; weight gain,"GBED, HERDA, HYPP, MH and PSSM1 (the five-panel test)",E22;E21;E17,draft_unverified
+Paint Horse,Stock,Horse,14.2-16,950-1300,no,Inherited muscle and skin conditions covered by the five-panel test,"GBED, HERDA, HYPP, MH and PSSM1 (the five-panel test)",E22;E21,draft_unverified
+Appaloosa,Stock,Horse,14.1-16,950-1250,no,Equine recurrent uveitis (a painful eye disease); night blindness (CSNB),CSNB and ERU risk tests; the five-panel test if closely related to Quarter Horses,E21,draft_unverified
+Thoroughbred,Light,Horse,15.2-17,1000-1250,no,Warmblood fragile foal syndrome carriers; more prone to cribbing than other breeds,WFFS (before breeding),E21;E23,draft_unverified
+Arabian,Light,Horse,14.1-15.1,800-1000,no,Inherited foal and nerve conditions,"SCID, CA, LFS and OAAM1 (before breeding)",E21,draft_unverified
+Warmblood (any),Warmblood,Horse,15.2-17.2,1100-1450,no,Warmblood fragile foal syndrome carriers; weight gain,WFFS (before breeding),E21;E17,draft_unverified
+Hanoverian,Warmblood,Horse,15.3-17.2,1100-1450,no,Warmblood fragile foal syndrome carriers; weight gain,WFFS (before breeding),E21;E17,draft_unverified
+Dutch Warmblood,Warmblood,Horse,15.3-17.2,1100-1450,no,Warmblood fragile foal syndrome carriers; weight gain,WFFS (before breeding),E21;E17,draft_unverified
+Trakehner,Warmblood,Horse,15.3-17.2,1100-1450,no,Warmblood fragile foal syndrome carriers; weight gain,WFFS (before breeding),E21;E17,draft_unverified
+Oldenburg,Warmblood,Horse,15.3-17.2,1100-1450,no,Warmblood fragile foal syndrome carriers; weight gain,WFFS (before breeding),E21;E17,draft_unverified
+Standardbred,Light,Horse,14.1-17,800-1100,no,No breed-specific risk confirmed in our sources yet,Ask your vet or breed registry,,draft_unverified
+Morgan,Light,Horse,14.1-15.2,900-1100,no,No breed-specific risk confirmed in our sources yet,Ask your vet or breed registry,,draft_unverified
+Tennessee Walking Horse,Gaited,Horse,14.3-17,900-1200,yes,Weight gain; night blindness (CSNB2),CSNB2 (before breeding),E17;E21,draft_unverified
+Rocky Mountain Horse,Gaited,Horse,14-16,850-1100,yes,Weight gain and insulin problems,Ask your vet or breed registry,E17,draft_unverified
+Missouri Fox Trotter,Gaited,Horse,14-16,900-1200,no,No breed-specific risk confirmed in our sources yet,Ask your vet or breed registry,,draft_unverified
+American Saddlebred,Gaited,Horse,15-17,1000-1200,no,No breed-specific risk confirmed in our sources yet,Ask your vet or breed registry,,draft_unverified
+Paso Fino,Gaited,Horse,13-15.2,700-1100,no,No breed-specific risk confirmed in our sources yet,Ask your vet or breed registry,,draft_unverified
+Mustang,Light,Horse,13-15,700-1000,no,No breed-specific risk confirmed in our sources yet,Ask your vet or breed registry,,draft_unverified
+Andalusian,Baroque,Horse,15-16.2,900-1200,no,No breed-specific risk confirmed in our sources yet,Ask your vet or breed registry,,draft_unverified
+Friesian,Baroque,Horse,14.3-17,1100-1450,no,Inherited hydrocephalus and dwarfism in foals,Hydrocephalus and dwarfism (before breeding),E21,draft_unverified
+Marwari,Light,Horse,14-16,750-1000,no,No breed-specific risk confirmed in our sources yet,Ask your vet or breed registry,,draft_unverified
+Kathiawari,Light,Horse,14-15,650-900,no,No breed-specific risk confirmed in our sources yet,Ask your vet or breed registry,,draft_unverified
+Belgian,Draft,Draft horse,16-18,1600-2200,yes,Junctional epidermolysis bullosa (a skin disorder of newborn foals); PSSM1 (a muscle disorder); eye cancer; weight gain,"JEB, PSSM1 and ocular SCC risk",E21;E17,draft_unverified
+Percheron,Draft,Draft horse,16-18,1700-2300,yes,Some draft breeds carry PSSM1 (a muscle disorder); weight gain,PSSM1: ask your vet if it applies,E21;E17,draft_unverified
+Clydesdale,Draft,Draft horse,16-18,1600-2200,yes,Some draft breeds carry PSSM1 (a muscle disorder); weight gain,PSSM1: ask your vet if it applies,E21;E17,draft_unverified
+Shire,Draft,Draft horse,16.2-18,1700-2400,yes,Some draft breeds carry PSSM1 (a muscle disorder); weight gain,PSSM1: ask your vet if it applies,E21;E17,draft_unverified
+Gypsy Vanner,Cob,Horse,13-15.2,1000-1500,yes,Weight gain and insulin problems (cob types),Ask your vet or breed registry,E17,draft_unverified
+Haflinger,Pony type,Pony,13.2-15,800-1200,yes,Weight gain and insulin-related laminitis,Ask your vet or breed registry,E17,draft_unverified
+Welsh Pony,Pony,Pony,11-14.2,450-850,yes,Weight gain and insulin-related laminitis,Ask your vet or breed registry,E17,draft_unverified
+Shetland Pony,Pony,Pony,7-11.2,300-450,yes,Weight gain and insulin-related laminitis,Ask your vet or breed registry,E17,draft_unverified
+Connemara Pony,Pony,Pony,12.2-14.2,600-900,yes,Weight gain and insulin-related laminitis; hoof wall separation disease,HWSD,E17;E21,draft_unverified
+Fell Pony,Pony,Pony,13-14,650-900,yes,Weight gain and insulin-related laminitis; foal immunodeficiency syndrome,FIS (before breeding),E17;E21,draft_unverified
+Pony of the Americas,Pony,Pony,11.2-14,500-900,yes,Weight gain and insulin-related laminitis,Ask your vet or breed registry,E17,draft_unverified
+Miniature Horse,Miniature,Miniature horse,6-9.2,150-350,yes,Weight gain and insulin-related laminitis,Ask your vet or breed registry,E17,draft_unverified
+Mixed or unknown,Mixed,Horse,,,no,Mixed or unknown breeding has no single risk list,Ask your vet whether any gene test is useful,,draft_unverified

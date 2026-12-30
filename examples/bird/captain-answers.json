@@ -1,0 +1,77 @@
+{
+ "species": "Bird",
+ "owner_name": "Sample owner",
+ "concerns": [
+  "None"
+ ],
+ "pellet_share": "Little or none",
+ "veg": "Rarely or never",
+ "people_food": "Salty, sugary or fatty food",
+ "calcium": "No",
+ "water": "Changed every day",
+ "appetite": "Normal",
+ "wing_room": "Only just",
+ "out_hours": 1,
+ "wings": "Trimmed at home",
+ "vet_rest": "No",
+ "nonstick": "Yes",
+ "cage_place": "Kitchen or next to it",
+ "smoke": "No",
+ "conditions": [
+  "Vitamin A deficiency"
+ ],
+ "last_vet_visit": "Never / not sure",
+ "weighing": "Rarely or never",
+ "weight_change": "Not known",
+ "new_bird": "No",
+ "chip": "No",
+ "company": "No other bird, and often home alone",
+ "behaviors": [
+  "Plucks or chews feathers",
+  "Screams for long periods"
+ ],
+ "toys": "The same few toys",
+ "sleep_hours": 8,
+ "liner": "A few times a week",
+ "liner_type": "Newspaper or plain paper",
+ "dishes": "Less than daily",
+ "scrub": "Monthly or more",
+ "bath": "Rarely or never",
+ "perches": "Sandpaper-covered",
+ "nails": "Overgrown or not sure",
+ "beak": "Overgrown, flaky or crooked",
+ "feathers": [
+  "Plucked or chewed"
+ ],
+ "weight_unit": "grams",
+ "pet_name": "Captain",
+ "breed": "Amazon parrot",
+ "age": {
+  "years": 28,
+  "months": 0
+ },
+ "sex": "Male",
+ "weight_value": 610,
+ "body_condition": "Obese",
+ "foods": [
+  "Seeds",
+  "Table food"
+ ],
+ "surgeries": [
+  "Wing injury"
+ ],
+ "allergies": [
+  "None"
+ ],
+ "other_pets": [
+  "Dogs"
+ ],
+ "pet_contact": "Direct contact",
+ "wildlife": "Rarely or never",
+ "household": [
+  "Adults over 65"
+ ],
+ "eyes": [
+  "Normal"
+ ]
+}

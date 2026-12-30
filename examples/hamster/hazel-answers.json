@@ -1,0 +1,75 @@
+{
+  "species": "Hamster",
+  "pet_name": "Hazel",
+  "owner_name": "Sample owner",
+  "breed": "Russian dwarf (winter white)",
+  "age": {
+    "years": 0,
+    "months": 6
+  },
+  "sex": "Female",
+  "spay_neuter": "Not Spayed / Neutered",
+  "breeding_status": "Pregnant or might be",
+  "weight_unit": "grams",
+  "weight_value": 46,
+  "concerns": [
+    "None"
+  ],
+  "foods": [
+    "Lab blocks or pellets",
+    "Fresh vegetables"
+  ],
+  "food_amount": "About 1 teaspoon or less",
+  "treats": "A little, a few times a week",
+  "water": "Always available",
+  "appetite": "Normal",
+  "teeth": "Normal",
+  "body_condition": "Ideal",
+  "cage_length": 40,
+  "cage_width": 20,
+  "floor": "Solid",
+  "wheel": "Solid, and big enough to run with a straight back",
+  "ball": "Never used",
+  "vet_rest": "No",
+  "conditions": [
+    "None"
+  ],
+  "past_conditions": [
+    "None"
+  ],
+  "surgeries": [
+    "None"
+  ],
+  "allergies": [
+    "None"
+  ],
+  "last_vet_visit": "Within 6 months",
+  "weighing": "Weekly",
+  "enclosure": "Tank or bin with a mesh lid",
+  "living": "Indoors only",
+  "room_temp": "Yes",
+  "other_pets": [
+    "No other animals"
+  ],
+  "wildlife": "Rarely or never",
+  "household": [
+    "None of these"
+  ],
+  "company": "No, lives alone",
+  "behaviors": [
+    "None"
+  ],
+  "hiding_place": "Yes",
+  "burrow": "Several inches, enough to dig tunnels",
+  "chews": "Yes",
+  "bedding": "Paper bedding",
+  "spot_clean": "Every day",
+  "full_clean": "Every week",
+  "nails": "Fine",
+  "skin": [
+    "Good"
+  ],
+  "eyes": [
+    "Healthy / clean"
+  ]
+}

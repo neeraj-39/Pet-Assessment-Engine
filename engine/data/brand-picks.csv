@@ -1,0 +1,14 @@
+brand,recipe,type,sizes,stage,kcal_per_cup,kcal_per_kg,budget,source,looked_up
+Hill's Science Diet,Adult Small & Mini Chicken & Brown Rice,Dry,small,adult,357,3699,Mid,https://www.hillsvet.com/products/dog-food/sd-canine-adult-small-breed-dry,2026-12-20
+Hill's Science Diet,Adult Chicken & Barley,Dry,medium,adult,363,3657,Mid,https://www.hillspet.ca/dog-food/sd-canine-adult-dry,2026-12-20
+Hill's Science Diet,Adult Large Breed Chicken & Barley,Dry,large;giant,adult,363,3657,Mid,https://www.hillspet.ca/dog-food/sd-canine-adult-large-breed-dry,2026-12-20
+Royal Canin,Size Health Nutrition Small Adult,Dry,small,adult,359,3744,Mid-high,https://www.royalcanin.com/us/dogs/products/retail-products/small-adult-3001,2026-12-20
+Royal Canin,Size Health Nutrition Medium Adult,Dry,medium,adult,340,3616,Mid-high,https://www.royalcanin.com/us/dogs/products/retail-products/medium-adult-3004,2026-12-20
+Royal Canin,Size Health Nutrition Large Adult,Dry,large;giant,adult,360,3755,Mid-high,https://www.royalcanin.com/us/dogs/products/retail-products/large-adult-3007,2026-12-20
+Blue Buffalo,Life Protection Formula Chicken & Brown Rice - Adult,Dry,small;medium,adult,379,3633,Mid,https://www.petsmart.com/5323234.html,2026-12-18
+Blue Buffalo,Life Protection Formula Chicken & Brown Rice - Large Breed Adult,Dry,large;giant,adult,355,3538,Mid,https://www.petsmart.com/dog/food/dry-food/blue-buffalo-life-protection-formula-large-breed-chicken-and-brown-rice-adult-dry-dog-food-5382936.html,2026-12-18
+Blue Buffalo,Life Protection Formula Chicken & Brown Rice - Healthy Weight Adult,Dry,small;medium;large;giant,adult_overweight,322,3264,Mid,https://shop.lowesfoods.com/products/blue-buffalo-blue-life-protection-formula-chicken-brown-rice-adult-dog-food-15-lb-/9268,2026-12-18
+Hill's Science Diet,Puppy (match small or large breed to expected adult size),Dry,small;medium;large;giant,puppy,,,Mid,https://www.hillspet.com/dog-food/science-diet-puppy-large-breed-dry,2026-12-20
+Royal Canin,Size Health Nutrition Puppy (match Small / Medium / Large to expected adult size),Dry,small;medium;large;giant,puppy,,,Mid-high,https://www.royalcanin.com/us/dogs/products/retail-products/large-puppy-dry-dog-food,2026-12-20
+Blue Buffalo,Life Protection Formula Chicken & Brown Rice - Puppy,Dry,small;medium,puppy,401,3717,Mid,https://shop.lowesfoods.com/products/blue-buffalo-life-protection-formula-chicken-brown-rice-puppy-food-5-lb/3670532,2026-12-18
+The Farmer's Dog,"Fresh recipes (turkey, chicken, beef, pork), pre-portioned",Fresh,small;medium;large;giant,adult;puppy;adult_overweight,,,High,https://www.thefarmersdog.com/howitworks,2026-12-20

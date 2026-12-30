@@ -1,0 +1,81 @@
+{
+ "species": "Horse",
+ "owner_name": "Sample owner",
+ "concerns": [
+  "None"
+ ],
+ "salt": "Yes",
+ "balancer": "Yes",
+ "water": "Always available",
+ "appetite": "Normal",
+ "vet_rest": "No",
+ "conditions": [
+  "None"
+ ],
+ "vac_tetanus": "Up to date",
+ "vac_eeewee": "Up to date",
+ "vac_wnv": "Up to date",
+ "vac_rabies": "Up to date",
+ "vac_other": [
+  "EHV (rhino)",
+  "Influenza"
+ ],
+ "vaccine_records": "Available",
+ "coggins": "Within 12 months",
+ "behaviors": [
+  "None"
+ ],
+ "behavior_change": "No",
+ "coat_skin": [
+  "Healthy"
+ ],
+ "eyes": [
+  "Healthy"
+ ],
+ "fly_control": "Yes",
+ "shelter": "Yes, always",
+ "pet_name": "Willow",
+ "horse_type": "Horse",
+ "breed": "Warmblood (any)",
+ "age": {
+  "years": 8,
+  "months": 0
+ },
+ "sex": "Mare",
+ "mare_status": "In foal or might be",
+ "months_in_foal": 8,
+ "height_hands": 16.1,
+ "weight_method": "Scale",
+ "weight": {
+  "value": 1320,
+  "unit": "lb"
+ },
+ "forage_types": [
+  "Grass hay",
+  "Pasture"
+ ],
+ "hay_units": "Free choice (always there)",
+ "pasture_hours": 10,
+ "pasture_type": "Average",
+ "muzzle": "No",
+ "grain_units": "None fed",
+ "body_condition": "Overweight",
+ "neck_crest": "Slight",
+ "turnout_hours": 12,
+ "turnout_space": "Pasture",
+ "work_level": "Breeding only",
+ "work_days": 0,
+ "fec": "Within 12 months",
+ "fec_result": "Low",
+ "deworming": "Guided by egg counts",
+ "lifestyle": [
+  "Boarded with other horses"
+ ],
+ "company": "Shares a field or paddock",
+ "farrier_weeks": 6,
+ "shoes": "Barefoot",
+ "hoof_picking": 2,
+ "dental_exam": "6-12 months ago",
+ "grooming": 3,
+ "last_vet_visit": "Within 6 months"
+}

@@ -1,0 +1,86 @@
+{
+ "species": "Cat",
+ "pet_name": "Oliver",
+ "owner_name": "Sample owner",
+ "breed": "Domestic Longhair",
+ "age": {
+  "years": 15,
+  "months": 0
+ },
+ "sex": "Male",
+ "weight": {
+  "value": 9.5,
+  "unit": "lb"
+ },
+ "eating": "Yes",
+ "concerns": [
+  "None"
+ ],
+ "diet_type": [
+  "Prescription",
+  "Wet Food"
+ ],
+ "feeding_method": "Measured meals",
+ "food_quantity": 170,
+ "food_units": "kcal/day",
+ "food_brand": null,
+ "food_product": null,
+ "second_food": "No",
+ "food2_quantity": 1,
+ "food2_units": "cans/day",
+ "food2_brand": "Fancy Feast",
+ "food2_product": "Classic Pate Chicken Feast",
+ "appetite": "Normal",
+ "activity_level": "Low",
+ "bcs_ribs": "Ribs easily felt under a thin layer",
+ "bcs_waist": "Very clear waist behind the ribs",
+ "bcs_tuck": "Slight belly tuck, little or no fat pad",
+ "complete_balanced": "Yes",
+ "treats": "One or two",
+ "activity_minutes": 10,
+ "conditions": [
+  "Kidney",
+  "Arthritis/joint"
+ ],
+ "vac_fvrcp": "Up to date",
+ "vac_rabies": "Up to date",
+ "vac_felv": "Not given",
+ "retrovirus_status": "Tested negative",
+ "lifestyle": [
+  "Indoor only"
+ ],
+ "living": "Indoors only",
+ "cats_in_home": 1,
+ "litter_boxes": 2,
+ "hours_alone": 8,
+ "cat_behaviors": [
+  "None"
+ ],
+ "training_level": "Some",
+ "carrier_trained": "Yes",
+ "flea_tick": "Yes",
+ "heartworm": "Yes",
+ "dental_health": "Significant Buildup",
+ "coat_skin": [
+  "Good"
+ ],
+ "ears": [
+  "Healthy / Clean"
+ ],
+ "eyes": [
+  "Healthy / Clean"
+ ],
+ "spay_neuter": "Spayed / Neutered",
+ "coat_type": "Long",
+ "coat_brushing": 3,
+ "nails": "Up to date",
+ "ear_checks": "Weekly",
+ "dental_routine": [
+  "Dental treats or dental food"
+ ],
+ "last_vet_visit": "6-12 months ago",
+ "rx_diet_type": "Kidney (renal)",
+ "hw_months_missed": 0,
+ "joint_plan": "No",
+ "dewormed": "Yes"
+}

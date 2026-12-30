@@ -1,0 +1,61 @@
+{
+ "species": "Fish",
+ "owner_name": "Sample owner",
+ "pet_name": "Coral",
+ "breed": "Clownfish",
+ "age": {
+  "years": 4,
+  "months": 0
+ },
+ "housing": "Tank at home",
+ "tank_gallons": 55,
+ "tank_age": "Over 6 months",
+ "fish_count": 3,
+ "fish_inches": 11,
+ "concerns": [
+  "None"
+ ],
+ "temp_f": 78,
+ "last_test": "Within a week",
+ "ammonia": "0",
+ "nitrite": "0",
+ "nitrate": "Under 20",
+ "ph": 8.2,
+ "gravity": 1.024,
+ "foods": [
+  "Pellets",
+  "Frozen or freeze-dried food"
+ ],
+ "variety": "Yes, several kinds",
+ "feeds": "2 or 3 times a day",
+ "leftovers": "Yes",
+ "food_age": "Under 2 months",
+ "appetite": "Normal",
+ "body_condition": "Ideal",
+ "vet_rest": "No",
+ "filter": "Yes, running all day and night",
+ "heater": "Yes",
+ "change_every": "Every 2 weeks",
+ "change_share": "10-25%",
+ "conditioner": "Always",
+ "quarantine": "Yes, 30 days or more",
+ "new_fish": "No",
+ "deaths": "No",
+ "conditions": [
+  "None"
+ ],
+ "otc_antibiotics": "No",
+ "fish_vet": "Yes",
+ "company": "Several kinds together",
+ "hiding": "Yes, plenty",
+ "light": "On by day, off at night",
+ "sun": "No",
+ "behaviors": [
+  "None"
+ ],
+ "zoanthids": "Yes",
+ "gloves": "Always",
+ "household": [
+  "None of these"
+ ]
+}

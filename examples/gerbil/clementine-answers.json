@@ -1,0 +1,77 @@
+{
+ "species": "Gerbil",
+ "pet_name": "Clementine",
+ "owner_name": "Sample owner",
+ "breed": "Mongolian gerbil",
+ "age": {
+  "years": 2,
+  "months": 1
+ },
+ "sex": "Female",
+ "spay_neuter": "Not Spayed / Neutered",
+ "weight_unit": "grams",
+ "weight_value": 104,
+ "concerns": [
+  "Sore, red or bald nose or face"
+ ],
+ "foods": [
+  "Seeds only",
+  "Sugary treats"
+ ],
+ "food_amount": "More, or the bowl is always full",
+ "treats": "Every day",
+ "water": "Always available",
+ "appetite": "Normal",
+ "teeth": "Normal",
+ "body_condition": "Obese",
+ "tank_gallons": 30,
+ "group_size": 1,
+ "floor": "Solid",
+ "wheel": "No wheel",
+ "vet_rest": "No",
+ "conditions": [
+  "Sore nose"
+ ],
+ "past_conditions": [
+  "None"
+ ],
+ "surgeries": [
+  "None"
+ ],
+ "allergies": [
+  "None"
+ ],
+ "last_vet_visit": "Over 2 years ago",
+ "weighing": "Weekly",
+ "enclosure": "Tank with a mesh lid",
+ "living": "Indoors only",
+ "room_temp": "Yes",
+ "other_pets": [
+  "No other animals"
+ ],
+ "wildlife": "Rarely or never",
+ "household": [
+  "None of these"
+ ],
+ "company": "No, lives alone",
+ "alone_why": "No",
+ "behaviors": [
+  "Chews the bars"
+ ],
+ "hiding_place": "Yes",
+ "humidity": "50% or more",
+ "burrow": "About a third of the tank or more",
+ "chews": "Yes",
+ "bedding": "Pine or cedar",
+ "sand_bath": "Never",
+ "spot_clean": "A few times a week",
+ "full_clean": "Every 1-3 weeks",
+ "pick_up": "Scoop with both hands",
+ "nails": "Fine",
+ "skin": [
+  "Good"
+ ],
+ "eyes": [
+  "Healthy / clean"
+ ]
+}

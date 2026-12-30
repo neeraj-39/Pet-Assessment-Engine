@@ -1,0 +1,79 @@
+{
+ "species": "Ferret",
+ "pet_name": "Noodle",
+ "owner_name": "Sample owner",
+ "age": {
+  "years": 0,
+  "months": 7
+ },
+ "sex": "Male",
+ "spay_neuter": "Spayed / Neutered",
+ "weight_unit": "pounds",
+ "weight_value": 2.1,
+ "concerns": [
+  "None"
+ ],
+ "foods": [
+  "Dry cat or kitten food",
+  "Fruit, sweets or dairy"
+ ],
+ "food_always": "Yes",
+ "treats": "A little, a few times a week",
+ "water": "Always available",
+ "appetite": "Normal",
+ "teeth": "Normal",
+ "body_condition": "Ideal",
+ "cage_length": 36,
+ "cage_width": 36,
+ "cage_height": 48,
+ "out_hours": 1,
+ "vet_rest": "No",
+ "conditions": [
+  "None"
+ ],
+ "past_conditions": [
+  "None"
+ ],
+ "surgeries": [
+  "None"
+ ],
+ "allergies": [
+  "None"
+ ],
+ "vac_rabies": "Overdue",
+ "vac_distemper": "Never given",
+ "heartworm": "No",
+ "last_vet_visit": "Never / not sure",
+ "weighing": "Rarely or never",
+ "enclosure": "Wire cage with several levels",
+ "living": "Indoors only",
+ "room_temp": "Yes",
+ "other_pets": [
+  "No other animals"
+ ],
+ "wildlife": "Rarely or never",
+ "household": [
+  "Children under 5"
+ ],
+ "company": "No, lives alone",
+ "behaviors": [
+  "Chews or swallows rubber, foam or fabric",
+  "Bites hard"
+ ],
+ "hiding_place": "Yes",
+ "proofed": "Partly",
+ "floor": "Solid or padded",
+ "litter": "Paper or pelleted",
+ "bedding_washed": "Every week",
+ "litter_clean": "Every day",
+ "ears": [
+  "Healthy / clean"
+ ],
+ "nails": "Fine",
+ "skin": [
+  "Good"
+ ],
+ "eyes": [
+  "Healthy / clean"
+ ]
+}

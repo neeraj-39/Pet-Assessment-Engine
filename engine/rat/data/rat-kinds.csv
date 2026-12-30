@@ -1,0 +1,4 @@
+breed,peer,lifespan_yr,lifespan_source,adult_weight,weight_source,watch_for,watch_source,review_status
+"Fancy rat, standard or dumbo",rat,1.5-3,RT10,350-650 g (12-23 oz),RT10,lung disease and lumps are the main risks,RT07,draft_unverified
+"Fancy rat, hairless",hairless rat,1.5-3,RT10,350-650 g (12-23 oz),RT10,gets cold and scratched easily,RT22,draft_unverified
+Not sure,rat,1.5-3,RT10,,,,,draft_unverified

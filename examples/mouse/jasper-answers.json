@@ -1,0 +1,73 @@
+{
+ "species": "Mouse",
+ "pet_name": "Jasper",
+ "owner_name": "Sample owner",
+ "breed": "Fancy mouse",
+ "age": {
+  "years": 0,
+  "months": 3
+ },
+ "sex": "Male",
+ "spay_neuter": "Not Spayed / Neutered",
+ "weight_unit": "grams",
+ "weight_value": 30,
+ "concerns": [
+  "None"
+ ],
+ "foods": [
+  "Seed mix"
+ ],
+ "food_amount": "About 3-5 g for each mouse",
+ "treats": "A little, a few times a week",
+ "water": "Always available",
+ "appetite": "Normal",
+ "teeth": "Normal",
+ "body_condition": "Ideal",
+ "cage_length": 16,
+ "cage_width": 12,
+ "group_size": 2,
+ "floor": "Solid",
+ "wheel": "Wire or mesh",
+ "vet_rest": "No",
+ "conditions": [
+  "None"
+ ],
+ "past_conditions": [
+  "None"
+ ],
+ "surgeries": [
+  "None"
+ ],
+ "allergies": [
+  "None"
+ ],
+ "last_vet_visit": "Never / not sure",
+ "weighing": "Rarely or never",
+ "enclosure": "Tank or bin with a mesh lid",
+ "living": "Indoors only",
+ "room_temp": "Yes",
+ "other_pets": [
+  "No other animals"
+ ],
+ "wildlife": "Rarely or never",
+ "household": [
+  "None of these"
+ ],
+ "company": "Yes, males together",
+ "behaviors": [
+  "Fights"
+ ],
+ "hiding_place": "Yes",
+ "bedding": "Paper bedding",
+ "nesting": "Yes",
+ "chews": "Yes",
+ "spot_clean": "Every day",
+ "full_clean": "Every 2 weeks",
+ "nails": "Fine",
+ "skin": [
+  "Good"
+ ],
+ "eyes": [
+  "Healthy / clean"
+ ]
+}

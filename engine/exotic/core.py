@@ -1,6 +1,6 @@
-"""Shared plumbing for the rabbit, guinea pig, hamster, bird and fish engines. No clinical content lives here.
+"""Shared plumbing for the rabbit, guinea pig, hamster, ferret, gerbil, rat, mouse, chinchilla, bird, fish and reptile engines. No clinical content lives here.
 
-Each species package (engine/rabbit, engine/guinea_pig, engine/hamster, engine/bird, engine/fish) holds its own questions, urgency signs, points, rules, sections, data and sources.
+Each species package (engine/rabbit, engine/guinea_pig, engine/hamster, engine/ferret, engine/gerbil, engine/rat, engine/mouse, engine/chinchilla, engine/bird, engine/fish, engine/reptile) holds its own questions, urgency signs, points, rules, sections, data and sources.
 This module only runs them: typed-emergency matching, scoring maths, cards with sources, and report assembly.
 """
 import csv, datetime, os, re

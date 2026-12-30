@@ -1,0 +1,75 @@
+{
+ "species": "Reptile",
+ "owner_name": "Aishwarya",
+ "pet_name": "Draco",
+ "reptile_group": "Lizard",
+ "breed": "Bearded dragon",
+ "age": {
+  "years": 2,
+  "months": 0
+ },
+ "sex": "Female",
+ "eggs": "No",
+ "length_in": 18,
+ "weight_unit": "grams",
+ "weight_value": 420,
+ "concerns": [
+  "Stuck shed on the toes or tail tip"
+ ],
+ "foods": [
+  "Live insects",
+  "Leafy greens and vegetables"
+ ],
+ "insects": [
+  "Crickets",
+  "Mealworms or superworms"
+ ],
+ "greens": "A few times a week",
+ "gutload": "Not sure what this means",
+ "calcium": "Once or twice a week",
+ "multivitamin": "Rarely or never",
+ "water": "Clean bowl every day",
+ "appetite": "Normal",
+ "weight_change": "Steady",
+ "body_condition": "Overweight",
+ "brumation": "No",
+ "enclosure": "About 3 feet long (often sold as 40 gallons)",
+ "thermometer": "Stick-on strip or dial",
+ "warm_f": 92,
+ "cool_f": 78,
+ "humidity": 35,
+ "heat": "Basking lamp on a thermostat or timer",
+ "heat_guard": "No, it's out of reach or guarded",
+ "uvb": "UVB tube or bulb",
+ "uvb_age": "Over a year",
+ "uvb_glass": "Yes",
+ "vet_rest": "No",
+ "last_vet_visit": "1-2 years ago",
+ "fecal": "Never or not sure",
+ "origin": "Bred in captivity (breeder, store or rescue)",
+ "new_reptile": "No",
+ "weighing": "Rarely or never",
+ "conditions": [
+  "None"
+ ],
+ "surgeries": [
+  "None"
+ ],
+ "housing_with": "Lives alone",
+ "hides": "Only one",
+ "humid_hide": "No",
+ "climb": "A few",
+ "light": "Yes, on in the day and off at night",
+ "behaviors": [
+  "Rubs its nose or runs at the glass"
+ ],
+ "substrate": "Sand",
+ "spot_clean": "Every few days",
+ "deep_clean": "Monthly or more",
+ "shed": "Some skin stuck (toes or tail tip)",
+ "handwash": "Sometimes",
+ "cleaned_where": "Laundry sink, tub or outdoors",
+ "household": [
+  "Children under 5"
+ ]
+}

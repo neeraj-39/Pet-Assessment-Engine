@@ -1,0 +1,75 @@
+{
+ "species": "Gerbil",
+ "pet_name": "Tumble",
+ "owner_name": "Sample owner",
+ "breed": "Mongolian gerbil",
+ "age": {
+  "years": 0,
+  "months": 3
+ },
+ "sex": "Male",
+ "spay_neuter": "Not Spayed / Neutered",
+ "weight_unit": "grams",
+ "weight_value": 62,
+ "concerns": [
+  "Short seizure (fit) that stops in a few minutes, with full recovery"
+ ],
+ "foods": [
+  "Seed and pellet mix"
+ ],
+ "food_amount": "About 5-8 g for each gerbil",
+ "treats": "A little, a few times a week",
+ "water": "Always available",
+ "appetite": "Normal",
+ "teeth": "Normal",
+ "body_condition": "Ideal",
+ "tank_gallons": 15,
+ "group_size": 2,
+ "floor": "Solid",
+ "wheel": "Slatted, wire or mesh",
+ "vet_rest": "No",
+ "conditions": [
+  "None"
+ ],
+ "past_conditions": [
+  "None"
+ ],
+ "surgeries": [
+  "None"
+ ],
+ "allergies": [
+  "None"
+ ],
+ "last_vet_visit": "Never / not sure",
+ "weighing": "Rarely or never",
+ "enclosure": "Tank with a mesh lid",
+ "living": "Indoors only",
+ "room_temp": "Yes",
+ "other_pets": [
+  "No other animals"
+ ],
+ "wildlife": "Rarely or never",
+ "household": [
+  "Children under 5"
+ ],
+ "company": "Yes, and they get along",
+ "behaviors": [
+  "None"
+ ],
+ "hiding_place": "Yes",
+ "humidity": "Under 50%",
+ "burrow": "A thin layer",
+ "chews": "Yes",
+ "bedding": "Paper bedding",
+ "sand_bath": "Every week or more",
+ "spot_clean": "Every day",
+ "full_clean": "Every 1-3 weeks",
+ "pick_up": "By the tail",
+ "nails": "Fine",
+ "skin": [
+  "Good"
+ ],
+ "eyes": [
+  "Healthy / clean"
+ ]
+}

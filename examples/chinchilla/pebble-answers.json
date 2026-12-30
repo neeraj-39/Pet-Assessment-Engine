@@ -1,0 +1,79 @@
+{
+ "species": "Chinchilla",
+ "pet_name": "Pebble",
+ "owner_name": "Sample owner",
+ "breed": "Pet chinchilla (long-tailed)",
+ "age": {
+  "years": 3,
+  "months": 0
+ },
+ "sex": "Male",
+ "spay_neuter": "Not Spayed / Neutered",
+ "weight_unit": "grams",
+ "weight_value": 540,
+ "concerns": [
+  "None"
+ ],
+ "hay": "Always available",
+ "hay_type": "Grass hay (timothy, orchard, meadow)",
+ "pellets": "1-2 tablespoons",
+ "pellet_type": "Plain chinchilla pellets",
+ "greens": "Every day",
+ "treats": "None or rare",
+ "water": "Always available",
+ "appetite": "Normal",
+ "teeth": "Normal",
+ "body_condition": "Ideal",
+ "cage_type": "Large, with several levels",
+ "floor": "Solid floor or solid shelves",
+ "wheel": "Solid, 15 inches or more",
+ "ball": "Never used",
+ "out_minutes": 60,
+ "vet_rest": "No",
+ "conditions": [
+  "None"
+ ],
+ "past_conditions": [
+  "None"
+ ],
+ "surgeries": [
+  "None"
+ ],
+ "allergies": [
+  "None"
+ ],
+ "last_vet_visit": "Within 6 months",
+ "weighing": "Weekly",
+ "enclosure": "Multi-level wire cage",
+ "living": "Indoors only",
+ "room_temp": "Yes",
+ "other_pets": [
+  "No other animals"
+ ],
+ "wildlife": "Rarely or never",
+ "household": [
+  "None of these"
+ ],
+ "company": "Yes, and they get along",
+ "behaviors": [
+  "None"
+ ],
+ "hiding_place": "Yes",
+ "dust_bath": "2-3 times a week or more",
+ "droppings": "Normal",
+ "chews": "Yes",
+ "bedding": "Paper bedding",
+ "spot_clean": "Every day",
+ "full_clean": "Every week",
+ "hair_ring": "In the last 3 months",
+ "ears": [
+  "Healthy / clean"
+ ],
+ "nails": "Fine",
+ "skin": [
+  "Good"
+ ],
+ "eyes": [
+  "Healthy / clean"
+ ]
+}

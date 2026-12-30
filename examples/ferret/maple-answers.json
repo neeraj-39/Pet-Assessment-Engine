@@ -1,0 +1,81 @@
+{
+ "species": "Ferret",
+ "pet_name": "Maple",
+ "owner_name": "Sample owner",
+ "age": {
+  "years": 6,
+  "months": 6
+ },
+ "sex": "Female",
+ "spay_neuter": "Spayed / Neutered",
+ "weight_unit": "pounds",
+ "weight_value": 2.9,
+ "concerns": [
+  "None"
+ ],
+ "foods": [
+  "Dry ferret food",
+  "Raw or whole prey"
+ ],
+ "food_always": "Yes",
+ "treats": "Every day",
+ "water": "Always available",
+ "appetite": "Normal",
+ "teeth": "Normal",
+ "body_condition": "Overweight",
+ "cage_length": 36,
+ "cage_width": 36,
+ "cage_height": 48,
+ "out_hours": 1.5,
+ "vet_rest": "No",
+ "conditions": [
+  "Low blood sugar (insulinoma)"
+ ],
+ "past_conditions": [
+  "None"
+ ],
+ "surgeries": [
+  "None"
+ ],
+ "allergies": [
+  "None"
+ ],
+ "medications": [
+  "Prednisolone from our vet"
+ ],
+ "vac_rabies": "Up to date",
+ "vac_distemper": "Up to date",
+ "heartworm": "Yes, all year",
+ "last_vet_visit": "1-2 years ago",
+ "weighing": "Monthly",
+ "enclosure": "Wire cage with several levels",
+ "living": "Indoors only",
+ "room_temp": "Gets hotter",
+ "other_pets": [
+  "No other animals"
+ ],
+ "wildlife": "Rarely or never",
+ "household": [
+  "None of these"
+ ],
+ "company": "Yes, and they get along",
+ "behaviors": [
+  "None"
+ ],
+ "hiding_place": "Yes",
+ "proofed": "Yes",
+ "floor": "Solid or padded",
+ "litter": "Paper or pelleted",
+ "bedding_washed": "Every week",
+ "litter_clean": "A few times a week",
+ "ears": [
+  "Dark or crumbly wax"
+ ],
+ "nails": "Overgrown or not sure",
+ "skin": [
+  "Hair loss"
+ ],
+ "eyes": [
+  "Healthy / clean"
+ ]
+}

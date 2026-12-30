@@ -1,0 +1,78 @@
+{
+ "species": "Chinchilla",
+ "pet_name": "Duchess",
+ "owner_name": "Sample owner",
+ "breed": "Pet chinchilla (long-tailed)",
+ "age": {
+  "years": 11,
+  "months": 0
+ },
+ "sex": "Female",
+ "spay_neuter": "Spayed / Neutered",
+ "weight_unit": "grams",
+ "weight_value": 790,
+ "concerns": [
+  "None"
+ ],
+ "hay": "Always available",
+ "hay_type": "Grass hay (timothy, orchard, meadow)",
+ "pellets": "More, or the bowl is always full",
+ "pellet_type": "Plain chinchilla pellets",
+ "greens": "Every day",
+ "treats": "Every day",
+ "water": "Always available",
+ "appetite": "Normal",
+ "teeth": "Drooling or wet chin",
+ "body_condition": "Overweight",
+ "cage_type": "Large, with several levels",
+ "floor": "Wire only",
+ "wheel": "Solid, 15 inches or more",
+ "ball": "Never used",
+ "out_minutes": 0,
+ "vet_rest": "No",
+ "conditions": [
+  "Dental disease"
+ ],
+ "past_conditions": [
+  "None"
+ ],
+ "surgeries": [
+  "None"
+ ],
+ "allergies": [
+  "None"
+ ],
+ "last_vet_visit": "1-2 years ago",
+ "weighing": "Weekly",
+ "enclosure": "Multi-level wire cage",
+ "living": "Indoors only",
+ "room_temp": "Gets hotter",
+ "other_pets": [
+  "No other animals"
+ ],
+ "wildlife": "Rarely or never",
+ "household": [
+  "None of these"
+ ],
+ "company": "Yes, and they get along",
+ "behaviors": [
+  "Chews its own or another's fur"
+ ],
+ "hiding_place": "No",
+ "dust_bath": "Rarely or never",
+ "droppings": "Normal",
+ "chews": "Yes",
+ "bedding": "Paper bedding",
+ "spot_clean": "Every day",
+ "full_clean": "Every week",
+ "ears": [
+  "Healthy / clean"
+ ],
+ "nails": "Fine",
+ "skin": [
+  "Hair loss"
+ ],
+ "eyes": [
+  "Healthy / clean"
+ ]
+}

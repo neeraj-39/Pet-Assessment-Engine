@@ -1,11 +1,12 @@
-"""Bird: app answers -> profile -> rubric answers. Constants marked VALIDATE are DRAFT."""
+"""Bird: app answers -> profile -> rubric answers. Reviewed by Dr. Anil Chougule on 30 December 2026 (v1.1)."""
 import os
 from ..exotic import core
 
 DATA = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data")
-SENIOR_YEARS = {"Small parrot": 8, "Medium parrot": 15, "Large parrot": 25, "Nectar parrot": 12, "Finch or canary": 5, "Dove or pigeon": 8, "Other": 8}      # VALIDATE
-OUT_TARGET = 3                                                              # hours a day out of the cage, parrots and doves. VALIDATE: no source gives a number
+SENIOR_YEARS = {"Small parrot": 5, "Medium parrot": 15, "Large parrot": 25, "Nectar parrot": 12, "Finch or canary": 5, "Dove or pigeon": 5, "Other": 5}      # BD31: small parrots and doves 5. Unknown kinds follow small parrots
+OUT_TARGET = 3                                                              # hours a day out of the cage, parrots and doves. Agreed by Dr. Anil (BD31); no source gives a number
 SLEEP_LOW = 10                                                              # BD12: 10-12 hours
+SMALL_BIRDS = ("Budgie (parakeet)", "Parrotlet", "Diamond dove")               # with finches and canaries: not eating is U1 (BD31). Parrotlets and diamond doves are as small as budgies
 PARROTS = ("Small parrot", "Medium parrot", "Large parrot")
 
 
@@ -30,6 +31,8 @@ def expecting(a):
 
 def profile(a):
     p = dict(row(a), joint_risk=False, expecting=expecting(a))
+    lb = core.weight_lb(a)
+    p["small"] = p["group"] == "Finch or canary" or p["breed"] in SMALL_BIRDS or (p["group"] == "Other" and lb is not None and lb * 453.592 < 50)
     if "age" in a:
         m = p["age_months"] = core.months(a)
         p["life_stage"] = "Senior" if m >= SENIOR_YEARS[p["group"]] * 12 else "Adult" if m >= 12 else "Young"
@@ -38,7 +41,7 @@ def profile(a):
 
 def rubric_answers(a, p):
     beh, fe, g = a.get("behaviors") or [], a.get("feathers") or [], p["group"]
-    r = dict(age_months=p.get("age_months", 36), expecting=p["expecting"], group=g, weight_lb=core.weight_lb(a), bcs=core.BCS_FROM_CHOICE.get(a.get("body_condition")))
+    r = dict(age_months=p.get("age_months", 36), expecting=p["expecting"], group=g, kind=p["breed"], weight_lb=core.weight_lb(a), bcs=core.BCS_FROM_CHOICE.get(a.get("body_condition")))
     r["medical_answered"] = any(a.get(k) for k in ("last_vet_visit", "conditions", "nonstick", "weighing"))
     r["exam_months"] = core.MONTHS_SINCE.get(a.get("last_vet_visit"), 0)
     r["nonstick"], r["kitchen"], r["smoke"] = a.get("nonstick") in ("Yes", "Not sure"), a.get("cage_place") == "Kitchen or next to it", a.get("smoke") == "Yes"

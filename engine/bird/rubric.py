@@ -1,4 +1,4 @@
-"""Draft points for birds. ALL numbers are Spencera proposals pending vet review; there is no sample scorecard to calibrate to."""
+"""Points for birds. ALL numbers are Spencera proposals. Dr. Anil changed none of them in his review (30 December 2026); there is no sample scorecard to calibrate to."""
 from ..exotic import core
 from .mapping import OUT_TARGET
 
@@ -49,12 +49,17 @@ def extra(area, r):
     return [(pts, f"{r['out_hours']:g} of {OUT_TARGET} target hours out of the cage")] if pts else []
 
 
-SHARES = {     # group: (pellets, vegetables and fruit, seeds, note). BD10 medium and large parrots; BD24 cockatiels, used for all small parrots; BD25-BD26 canaries and finches; BD27 pigeons and doves; BD17 lories. VALIDATE
-    "Small parrot": ("75-80%", "20-25% at most", "a very small part", "These shares are for cockatiels; we use them for all small parrots"), "Medium parrot": ("75-80%", "15-20%", "treats only", ""), "Large parrot": ("75-80%", "15-20%", "treats only", ""),
-    "Nectar parrot": ("none, unless your vet says so", "fresh fruit every day", "none", "The main food is a special powdered or liquid diet made for lories"), "Finch or canary": ("70-80%", "20-25%", "a small part", "Small-size pellets first. For finches, no more than 1 level teaspoon of seed a day"),
+SHARES = {     # group: (pellets, vegetables and fruit, seeds, note). BD10 medium and large parrots; BD24 cockatiels; BD27 pigeons and doves; BD17 lories
+    "Small parrot": ("75-80%", "20-25% at most", "a very small part", ""), "Medium parrot": ("75-80%", "15-20%", "treats only", ""), "Large parrot": ("75-80%", "15-20%", "treats only", ""),
+    "Nectar parrot": ("none, unless your vet says so", "fresh fruit every day", "none", "The main food is a special powdered or liquid diet made for lories"), "Finch or canary": ("at least 70%", "about 20%", "the rest, up to 1 level teaspoon a day", "Use small-size pellets"),
     "Dove or pigeon": ("about half", "a small amount every day", "a small part", "Use small-size pellets"), "Other": ("ask your vet", "some every day", "ask your vet", "Your vet can name the species and its diet")}
 
 
+BY_KIND = {    # kinds with their own shares: BD32 budgies, BD33 lovebirds, BD18 parrotlets, BD25 canaries. Finches (BD26) use the group row above
+    "Budgie (parakeet)": ("60-80%", "20-25% at most", "a very small part", ""), "Lovebird": ("75-80%", "20-25%", "a very small part", ""),
+    "Parrotlet": ("75-80%", "20-25%", "a very small part", ""), "Canary": ("75-80%", "20-25%", "a small part", "Use small-size pellets")}
+
+
 def targets(r):
-    p, v, s, n = SHARES[r["group"]]
+    p, v, s, n = BY_KIND.get(r["kind"]) or SHARES[r["group"]]
     return {"pellets": p, "veg": v, "seeds": s, "diet_note": n, "out_hours": None if r["group"] == "Finch or canary" else OUT_TARGET}

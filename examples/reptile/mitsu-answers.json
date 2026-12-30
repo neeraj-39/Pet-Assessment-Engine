@@ -1,0 +1,65 @@
+{
+ "species": "Reptile",
+ "pet_name": "Mitsu",
+ "owner_name": "AshCash",
+ "reptile_group": "Snake",
+ "breed": "Corn snake or rat snake",
+ "age": {
+  "years": 10,
+  "months": 3
+ },
+ "sex": "Female",
+ "eggs": "Laid eggs in the last month",
+ "weight_unit": "grams",
+ "weight_value": 900,
+ "concerns": [
+  "Bringing up a meal"
+ ],
+ "foods": [
+  "Live mice or rats"
+ ],
+ "live_prey": "I watch until it is eaten",
+ "prey_size": "About the same or a little smaller",
+ "water": "Clean bowl daily, big enough to soak in",
+ "appetite": "Skips some meals",
+ "weight_change": "Steady",
+ "body_condition": "Thin",
+ "brumation": "No",
+ "enclosure": "About 2.5 feet long (often sold as 20 gallons)",
+ "thermometer": "Stick-on strip or dial",
+ "heat": "Lamp or ceramic heater on a thermostat",
+ "heat_guard": "No, it's out of reach or guarded",
+ "uvb": "No UVB light",
+ "vet_rest": "No",
+ "last_vet_visit": "1-2 years ago",
+ "fecal": "Never or not sure",
+ "origin": "Caught in the wild",
+ "weighing": "Monthly or more",
+ "conditions": [
+  "Mouth rot",
+  "Parasites"
+ ],
+ "surgeries": [
+  "None"
+ ],
+ "housing_with": "Lives alone",
+ "hides": "One on the warm side and one on the cool side",
+ "climb": "Plenty",
+ "light": "Yes, on in the day and off at night",
+ "behaviors": [
+  "Pushes on the lid or glass"
+ ],
+ "substrate": "Paper or reptile carpet",
+ "spot_clean": "Daily",
+ "deep_clean": "Less often than monthly",
+ "shed": "Came off in one piece",
+ "handwash": "Always",
+ "cleaned_where": "Laundry sink, tub or outdoors",
+ "household": [
+  "Children under 5"
+ ],
+ "length_ft": 6,
+ "feed_every": "About once a week",
+ "feed_where": "In a separate tub",
+ "humid_hide": "Yes"
+}

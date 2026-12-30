@@ -1,0 +1,79 @@
+{
+ "species": "Ferret",
+ "pet_name": "Willow",
+ "owner_name": "Sample owner",
+ "age": {
+  "years": 1,
+  "months": 4
+ },
+ "sex": "Female",
+ "spay_neuter": "Not Spayed / Neutered",
+ "breeding_status": "Pregnant or might be",
+ "in_heat": "No",
+ "weight_unit": "pounds",
+ "weight_value": 1.9,
+ "concerns": [
+  "None"
+ ],
+ "foods": [
+  "Dry ferret food"
+ ],
+ "food_always": "Yes",
+ "treats": "A little, a few times a week",
+ "water": "Always available",
+ "appetite": "Normal",
+ "teeth": "Normal",
+ "body_condition": "Ideal",
+ "cage_length": 36,
+ "cage_width": 36,
+ "cage_height": 48,
+ "out_hours": 3,
+ "vet_rest": "No",
+ "conditions": [
+  "None"
+ ],
+ "past_conditions": [
+  "None"
+ ],
+ "surgeries": [
+  "None"
+ ],
+ "allergies": [
+  "None"
+ ],
+ "vac_rabies": "Up to date",
+ "vac_distemper": "Up to date",
+ "heartworm": "Yes, all year",
+ "last_vet_visit": "Within 6 months",
+ "weighing": "Weekly",
+ "enclosure": "Wire cage with several levels",
+ "living": "Indoors only",
+ "room_temp": "Yes",
+ "other_pets": [
+  "No other animals"
+ ],
+ "wildlife": "Rarely or never",
+ "household": [
+  "None of these"
+ ],
+ "company": "Yes, and they get along",
+ "behaviors": [
+  "None"
+ ],
+ "hiding_place": "Yes",
+ "proofed": "Yes",
+ "floor": "Solid or padded",
+ "litter": "Paper or pelleted",
+ "bedding_washed": "Every week",
+ "litter_clean": "Every day",
+ "ears": [
+  "Healthy / clean"
+ ],
+ "nails": "Fine",
+ "skin": [
+  "Good"
+ ],
+ "eyes": [
+  "Healthy / clean"
+ ]
+}

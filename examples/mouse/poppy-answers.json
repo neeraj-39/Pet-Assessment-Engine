@@ -1,0 +1,74 @@
+{
+ "species": "Mouse",
+ "pet_name": "Poppy",
+ "owner_name": "Sample owner",
+ "breed": "Fancy mouse",
+ "age": {
+  "years": 0,
+  "months": 8
+ },
+ "sex": "Female",
+ "spay_neuter": "Not Spayed / Neutered",
+ "weight_unit": "grams",
+ "weight_value": 28,
+ "concerns": [
+  "None"
+ ],
+ "foods": [
+  "Pellets or lab blocks",
+  "Fresh vegetables"
+ ],
+ "food_amount": "About 3-5 g for each mouse",
+ "treats": "A little, a few times a week",
+ "water": "Always available",
+ "appetite": "Normal",
+ "teeth": "Normal",
+ "body_condition": "Ideal",
+ "cage_length": 24,
+ "cage_width": 18,
+ "group_size": 3,
+ "floor": "Solid",
+ "wheel": "Smooth and solid",
+ "vet_rest": "No",
+ "conditions": [
+  "None"
+ ],
+ "past_conditions": [
+  "None"
+ ],
+ "surgeries": [
+  "None"
+ ],
+ "allergies": [
+  "None"
+ ],
+ "last_vet_visit": "Within 6 months",
+ "weighing": "Weekly",
+ "enclosure": "Tank or bin with a mesh lid",
+ "living": "Indoors only",
+ "room_temp": "Yes",
+ "other_pets": [
+  "No other animals"
+ ],
+ "wildlife": "Rarely or never",
+ "household": [
+  "None of these"
+ ],
+ "company": "Yes, females together",
+ "behaviors": [
+  "None"
+ ],
+ "hiding_place": "Yes",
+ "bedding": "Paper bedding",
+ "nesting": "Yes",
+ "chews": "Yes",
+ "spot_clean": "Every day",
+ "full_clean": "Every week",
+ "nails": "Fine",
+ "skin": [
+  "Good"
+ ],
+ "eyes": [
+  "Healthy / clean"
+ ]
+}

@@ -1,25 +1,25 @@
-breed,group,lifespan_yr,lifespan_source,adult_weight_g,weight_source,weight_url,watch_for,review_status
-Budgie (parakeet),Small parrot,5-10,BD20,25-35,BD21,https://lafeber.com/vet/?p=24,Egg binding; weight gain; scaly face or leg mites,source_checked
-Cockatiel,Small parrot,Up to 20,BD20,80-125,BD21,https://lafeber.com/vet/?p=4051,Egg binding and soft-shelled eggs; weight gain,source_checked
-Lovebird,Small parrot,Up to 20,BD20,45-70,BD21,https://lafeber.com/vet/basic-information-sheet-for-the-lovebird/,Egg binding; beak and feather disease,source_checked
-Parrotlet,Small parrot,Up to 20,BD20,,,,,source_checked
-Green-cheeked conure,Medium parrot,Up to 25,BD20,60-80,BD21,https://lafeber.com/vet/?p=4064,Feather plucking,source_checked
-Sun conure,Medium parrot,Up to 30,BD20,About 120,BD21,https://lafeber.com/vet/?p=4064,Feather plucking,source_checked
-Quaker parrot,Medium parrot,20-30,BD20,80-150,BD23,https://vcahospitals.com/know-your-pet/quaker-or-monk-parakeets---general,Feather plucking; weight gain,source_checked
-Indian ringneck,Medium parrot,Up to 20,BD20,110-182,BD29,https://www.aphis.usda.gov/sites/default/files/Rose%20Ringed%20Parakeet_WDM%20Technical%20Series.pdf,,source_checked
-Senegal parrot,Medium parrot,25-30,BD23,125-170,BD23,https://vcahospitals.com/know-your-pet/senegal-parrots-general,,source_checked
-Caique,Medium parrot,20-30,BD20,,,,,source_checked
-Pionus,Medium parrot,25-30,BD20,180-295,BD21,https://lafeber.com/vet/basic-information-sheet-pionus/,,source_checked
-Amazon parrot,Large parrot,40-50,BD20,300-680,BD21,https://lafeber.com/vet/?p=4037,Weight gain and fatty liver disease; feather plucking,source_checked
-African grey,Large parrot,30-50,BD20,300-400,BD21,https://lafeber.com/vet/basic-information-sheet-for-the-african-grey-parrot/,Low calcium on a seed diet; feather plucking,source_checked
-Eclectus,Large parrot,20-50,BD20,,,,Vitamin A deficiency; feather plucking,source_checked
-Cockatoo,Large parrot,25-50,BD20,300-900,BD23,https://vcahospitals.com/know-your-pet/cockatoos---general,Feather plucking; tissue out of the vent,source_checked
-Macaw,Large parrot,30-60,BD20,900-1695,BD21,https://lafeber.com/vet/?p=22,Weight gain; feather plucking,source_checked
-Lory or lorikeet,Nectar parrot,15,BD20,35-200,BD17,https://vcahospitals.com/know-your-pet/lories-and-lorikeets---general,"Needs a special powdered or liquid diet, not a standard pellet",source_checked
-Canary,Finch or canary,Up to 15,BD20,12-30,BD21,https://lafeber.com/vet/?p=4045,Egg binding; feather cysts; crusty legs,source_checked
-Zebra finch,Finch or canary,4-7,BD21,10-16,BD21,https://lafeber.com/vet/?p=4129,Egg binding; threads caught around toes or legs,source_checked
-Society finch,Finch or canary,4-7,BD21,,,,Egg binding; threads caught around toes or legs,source_checked
-Ringneck dove,Dove or pigeon,Up to 20,BD20,,,,,source_checked
-Diamond dove,Dove or pigeon,Up to 20,BD20,,,,,source_checked
-Pet pigeon,Dove or pigeon,Up to 20,BD20,265-380,BD30,https://allaboutbirds.org/guide/Rock_Pigeon/id,,source_checked
-Mixed or unknown,Other,,,,,,,draft_unverified
+breed,group,lifespan_yr,lifespan_source,adult_weight_g,weight_source,weight_url,check_source,watch_for,review_status
+Budgie (parakeet),Small parrot,5-10,BD20,25-35,BD21,https://lafeber.com/vet/?p=24,,Egg binding; weight gain; scaly face or leg mites,source_checked
+Cockatiel,Small parrot,Up to 20,BD20,80-125,BD21,https://lafeber.com/vet/?p=4051,,Egg binding and soft-shelled eggs; weight gain,source_checked
+Lovebird,Small parrot,Up to 20,BD20,45-70,BD21,https://lafeber.com/vet/basic-information-sheet-for-the-lovebird/,,Egg binding; beak and feather disease,source_checked
+Parrotlet,Small parrot,Up to 20,BD20,31-34,BD31,https://www.parrots.org/encyclopedia/pacific-parrotlet,BD36,,source_checked
+Green-cheeked conure,Medium parrot,Up to 25,BD20,60-80,BD21,https://lafeber.com/vet/?p=4064,,Feather plucking,source_checked
+Sun conure,Medium parrot,Up to 30,BD20,About 120,BD21,https://lafeber.com/vet/?p=4064,,Feather plucking,source_checked
+Quaker parrot,Medium parrot,20-30,BD20,80-150,BD23,https://vcahospitals.com/know-your-pet/quaker-or-monk-parakeets---general,,Feather plucking; weight gain,source_checked
+Indian ringneck,Medium parrot,Up to 20,BD20,110-182,BD29,https://www.aphis.usda.gov/sites/default/files/Rose%20Ringed%20Parakeet_WDM%20Technical%20Series.pdf,,,source_checked
+Senegal parrot,Medium parrot,25-30,BD23,125-170,BD23,https://vcahospitals.com/know-your-pet/senegal-parrots-general,,,source_checked
+Caique,Medium parrot,20-30,BD20,145-170,BD31,https://watchbird-ojs-tamu.tdl.org/watchbird/article/view/3690,BD37,,source_checked
+Pionus,Medium parrot,25-30,BD20,180-295,BD21,https://lafeber.com/vet/basic-information-sheet-pionus/,,,source_checked
+Amazon parrot,Large parrot,40-50,BD20,300-680,BD21,https://lafeber.com/vet/?p=4037,,Weight gain and fatty liver disease; feather plucking,source_checked
+African grey,Large parrot,30-50,BD20,300-400; Congo grey 380-554,BD21,https://lafeber.com/vet/basic-information-sheet-for-the-african-grey-parrot/,BD31,Low calcium on a seed diet; feather plucking,source_checked
+Eclectus,Large parrot,20-50,BD20,375-550,BD21,https://lafeber.com/vet/?p=4070,,Vitamin A deficiency; feather plucking,source_checked
+Cockatoo,Large parrot,25-50,BD20,300-900,BD23,https://vcahospitals.com/know-your-pet/cockatoos---general,,Feather plucking; tissue out of the vent,source_checked
+Macaw,Large parrot,30-60,BD20,900-1695,BD21,https://lafeber.com/vet/?p=22,,Weight gain; feather plucking,source_checked
+Lory or lorikeet,Nectar parrot,15,BD20,35-200,BD17,https://vcahospitals.com/know-your-pet/lories-and-lorikeets---general,,"Needs a special powdered or liquid diet, not a standard pellet",source_checked
+Canary,Finch or canary,Up to 15,BD20,12-30,BD21,https://lafeber.com/vet/?p=4045,,Egg binding; feather cysts; crusty legs,source_checked
+Zebra finch,Finch or canary,4-7,BD21,10-16,BD21,https://lafeber.com/vet/?p=4129,,Egg binding; threads caught around toes or legs,source_checked
+Society finch,Finch or canary,4-7,BD21,About 12-18,BD31,,,Egg binding; threads caught around toes or legs,vet_weight_no_us_source
+Ringneck dove,Dove or pigeon,Up to 20,BD20,About 140-180,BD31,,,,vet_weight_no_us_source
+Diamond dove,Dove or pigeon,Up to 20,BD20,About 35-45,BD31,,,,vet_weight_no_us_source
+Pet pigeon,Dove or pigeon,Up to 20,BD20,265-380,BD30,https://allaboutbirds.org/guide/Rock_Pigeon/id,,,source_checked
+Mixed or unknown,Other,,,,,,,,draft_unverified

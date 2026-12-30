@@ -1,0 +1,69 @@
+{
+ "species": "Reptile",
+ "pet_name": "Shelly",
+ "owner_name": "Sample owner",
+ "reptile_group": "Turtle or tortoise",
+ "breed": "Red-eared or yellow-bellied slider",
+ "concerns": [
+  "None"
+ ],
+ "age": {
+  "years": 6,
+  "months": 0
+ },
+ "sex": "Female",
+ "eggs": "No",
+ "length_in": 8,
+ "weight_unit": "grams",
+ "weight_value": 900,
+ "foods": [
+  "Turtle pellets",
+  "Feeder fish"
+ ],
+ "greens": "Rarely or never",
+ "calcium": "Neither",
+ "multivitamin": "Rarely or never",
+ "appetite": "Normal",
+ "weight_change": "Not known",
+ "body_condition": "Ideal",
+ "brumation": "No",
+ "water_gal": 40,
+ "basking_dock": "Yes",
+ "thermometer": "Digital thermometer or temperature gun",
+ "warm_f": 88,
+ "water_f": 70,
+ "heat": "Basking lamp over the dock, on a timer",
+ "uvb": "UVB tube or bulb",
+ "uvb_age": "Over a year",
+ "uvb_glass": "Yes",
+ "vet_rest": "No",
+ "last_vet_visit": "Over 2 years ago",
+ "fecal": "Never or not sure",
+ "origin": "Bred in captivity (breeder, store or rescue)",
+ "new_reptile": "No",
+ "weighing": "Rarely or never",
+ "conditions": [
+  "None"
+ ],
+ "surgeries": [
+  "None"
+ ],
+ "housing_with": "Lives alone",
+ "hides": "A cave, plants or decor to hide in",
+ "light": "Yes, on in the day and off at night",
+ "behaviors": [
+  "None"
+ ],
+ "substrate": "Small gravel",
+ "spot_clean": "Every few days",
+ "filter": "Yes",
+ "water_change": "Less often",
+ "beak": "Look normal",
+ "handwash": "Sometimes",
+ "cleaned_where": "Kitchen sink",
+ "household": [
+  "Children under 5"
+ ],
+ "water_heater": "Yes, with a thermostat",
+ "shell": "Smooth and hard"
+}

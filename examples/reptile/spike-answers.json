@@ -1,0 +1,76 @@
+{
+ "species": "Reptile",
+ "pet_name": "Spike",
+ "owner_name": "Sample owner",
+ "reptile_group": "Lizard",
+ "breed": "Bearded dragon",
+ "concerns": [
+  "None"
+ ],
+ "age": {
+  "years": 3,
+  "months": 0
+ },
+ "sex": "Male",
+ "length_in": 20,
+ "weight_unit": "grams",
+ "weight_value": 480,
+ "foods": [
+  "Live insects",
+  "Leafy greens and vegetables",
+  "Fruit"
+ ],
+ "greens": "Every day",
+ "gutload": "Yes",
+ "calcium": "Every or most feedings",
+ "multivitamin": "Once or twice a week",
+ "water": "Clean bowl every day",
+ "appetite": "Normal",
+ "weight_change": "Steady",
+ "body_condition": "Ideal",
+ "brumation": "No",
+ "enclosure": "About 4 feet long and 2 feet deep (4 x 2 x 2 feet, often sold as 120 gallons)",
+ "thermometer": "Digital thermometer or temperature gun",
+ "warm_f": 104,
+ "cool_f": 78,
+ "humidity": 30,
+ "heat": "Basking lamp on a thermostat or timer",
+ "heat_guard": "No, it's out of reach or guarded",
+ "uvb": "UVB tube or bulb",
+ "uvb_age": "Under 6 months",
+ "uvb_glass": "No, only mesh or nothing",
+ "vet_rest": "No",
+ "last_vet_visit": "6-12 months ago",
+ "fecal": "In the last year",
+ "origin": "Bred in captivity (breeder, store or rescue)",
+ "new_reptile": "No",
+ "weighing": "Monthly or more",
+ "conditions": [
+  "None"
+ ],
+ "surgeries": [
+  "None"
+ ],
+ "housing_with": "Lives alone",
+ "hides": "One on the warm side and one on the cool side",
+ "climb": "Plenty",
+ "light": "Yes, on in the day and off at night",
+ "behaviors": [
+  "None"
+ ],
+ "substrate": "Paper, tile or reptile carpet",
+ "spot_clean": "Daily",
+ "deep_clean": "Monthly or more",
+ "shed": "All came off easily",
+ "handwash": "Always",
+ "cleaned_where": "Laundry sink, tub or outdoors",
+ "household": [
+  "None of these"
+ ],
+ "insects": [
+  "Crickets",
+  "Dubia or other roaches",
+  "Black soldier fly larvae"
+ ],
+ "humid_hide": "Yes"
+}

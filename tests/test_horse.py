@@ -355,7 +355,7 @@ def test_animal_name_any_case_unknown_animal_and_end_of_input(monkeypatch):
         with pytest.raises(SystemExit):        # used to loop forever
             intake.run(sp)
     with pytest.raises(ValueError):
-        intake.run("ferret")
+        intake.run("unicorn")
     intake._use("Dog")
 
 
@@ -471,13 +471,13 @@ def test_horses_at_laminitis_risk_get_no_conflicting_advice():
 
 
 # ---------------- dog and cat did not change ----------------
-HASHES = {"coco": "20c17d6ef261af53", "milo": "c968a226134f85f7", "pugsley": "e99cf50021d70534", "rex": "1b4296b742b1cec1", "rosie": "65fbf2b050c8110f", "scotty": "e68b34fd37ba4180", "bella": "ddca302e7b06aa99", "daisy": "6b6d9352709609ba",
-          "cat/kitty": "e4368dc0dc544560", "cat/luna": "b14c4ec76d99efbb", "cat/mochi": "d678d248edc5d4b5", "cat/oliver": "953f8d22948bcb8f", "cat/simba": "4f59df9c9e360e04", "cat/tom": "fcdc01cd21df5455", "cat/nala": "2bfd0fd22c9cf2b4", "cat/willow": "ca21ba56f0cb6d61"}
+HASHES = {"coco": "060029da86c84e5e", "milo": "962874cf93de1936", "pugsley": "e18c6c67ae75fcc5", "rex": "d3c9ca71f795586c", "rosie": "1bc25bda9d4124af", "scotty": "c8b50e83bf0e4692", "bella": "dc3f83798db8f7ec", "daisy": "c80fbe00a12c255e",
+          "cat/kitty": "6da02bc57eae36cf", "cat/luna": "e83e36d5d3895dd9", "cat/mochi": "5395903d45814215", "cat/oliver": "e1d5130e1396e79c", "cat/simba": "36e824078dddc87b", "cat/tom": "fcdc01cd21df5455", "cat/nala": "f5450842e21c7e38", "cat/willow": "968959083ee6b345"}
 
 
 @pytest.mark.parametrize("name", HASHES)
 def test_dog_and_cat_reports_are_byte_identical(name):
-    """Fixed clock, web lookup off. The cat hashes were taken before any horse code existed (22 Dec 2026); all were renewed on 28 Dec 2026 for Cat v1.2 and the final Dog v2.2. If a dog or cat rule changes on purpose, update them."""
+    """Fixed clock, web lookup off. The cat hashes were taken before any horse code existed (22 Dec 2026); all were renewed on 28 Dec 2026 for Cat v1.2 and the final Dog v2.2, and on 30 Dec 2026 when the verdict left the first page. If a dog or cat rule changes on purpose, update them."""
     mod = cat_report if name.startswith("cat/") else dog_report
     a = json.load(open(os.path.join(ROOT, "examples", name + "-answers.json"), encoding="utf-8"))
     build(load("duke"))                                      # a horse report built first must not leak into the next one

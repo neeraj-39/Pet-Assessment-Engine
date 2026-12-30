@@ -1,0 +1,16 @@
+{
+ "species": "Reptile",
+ "pet_name": "Ziggy",
+ "owner_name": "Sample owner",
+ "reptile_group": "Lizard",
+ "breed": "Leopard gecko",
+ "concerns": [
+  "Pink or red tissue sticking out of the vent"
+ ],
+ "age": {
+  "years": 2,
+  "months": 0
+ },
+ "sex": "Female",
+ "eggs": "No"
+}

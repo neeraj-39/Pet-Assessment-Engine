@@ -1,0 +1,68 @@
+{
+ "species": "Reptile",
+ "owner_name": "Aishwarya",
+ "pet_name": "Monty",
+ "reptile_group": "Snake",
+ "breed": "Ball python",
+ "age": {
+  "years": 5,
+  "months": 0
+ },
+ "sex": "Male",
+ "length_ft": 4,
+ "weight_unit": "grams",
+ "weight_value": 1500,
+ "concerns": [
+  "None"
+ ],
+ "foods": [
+  "Frozen-thawed rats"
+ ],
+ "prey_size": "About the same or a little smaller",
+ "feed_every": "Every 2 weeks",
+ "feed_where": "In a separate tub",
+ "water": "Clean bowl daily, big enough to soak in",
+ "appetite": "Eats every meal offered",
+ "weight_change": "Steady",
+ "body_condition": "Ideal",
+ "brumation": "No",
+ "enclosure": "About 4 feet long and 1.5 feet deep (often sold as 75 gallons)",
+ "thermometer": "Digital thermometer or temperature gun",
+ "warm_f": 90,
+ "cool_f": 78,
+ "humidity": 60,
+ "heat": "Lamp or ceramic heater on a thermostat",
+ "heat_guard": "No, it's out of reach or guarded",
+ "uvb": "UVB tube or bulb",
+ "uvb_age": "Under 6 months",
+ "uvb_glass": "No, only mesh or nothing",
+ "vet_rest": "No",
+ "last_vet_visit": "Within 6 months",
+ "fecal": "In the last year",
+ "origin": "Bred in captivity (breeder, store or rescue)",
+ "new_reptile": "No",
+ "weighing": "Monthly or more",
+ "conditions": [
+  "None"
+ ],
+ "surgeries": [
+  "None"
+ ],
+ "housing_with": "Lives alone",
+ "hides": "One on the warm side and one on the cool side",
+ "humid_hide": "Yes",
+ "climb": "A few",
+ "light": "Yes, on in the day and off at night",
+ "behaviors": [
+  "None"
+ ],
+ "substrate": "Cypress mulch or coco fiber",
+ "spot_clean": "Daily",
+ "deep_clean": "Monthly or more",
+ "shed": "Came off in one piece",
+ "handwash": "Always",
+ "cleaned_where": "Laundry sink, tub or outdoors",
+ "household": [
+  "None of these"
+ ]
+}

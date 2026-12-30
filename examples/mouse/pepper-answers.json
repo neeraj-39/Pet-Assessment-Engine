@@ -1,0 +1,18 @@
+{
+ "species": "Mouse",
+ "pet_name": "Pepper",
+ "owner_name": "Sample owner",
+ "breed": "Fancy mouse",
+ "age": {
+  "years": 1,
+  "months": 7
+ },
+ "sex": "Male",
+ "spay_neuter": "Not Spayed / Neutered",
+ "weight_unit": "grams",
+ "weight_value": 31,
+ "concerns": [
+  "Bluish gums, feet or tail"
+ ],
+ "concerns_other": "Breathing fast too"
+}

@@ -38,9 +38,15 @@ _EXOTIC = {
     "guinea pig": ("eating less, crusty eyes, hair loss, a sore foot", "not eating, no droppings or fewer than usual, trouble breathing, a bloated belly, not being able to pee, or collapse"),
     "bird": ("fluffed feathers, a change in droppings, plucking, less talking", "trouble breathing or tail bobbing, sitting on the cage floor, bleeding, or breathing in fumes from a nonstick pan"),
     "hamster": ("eating less, a new lump, sneezing, running less at night", "trouble breathing, collapse, a seizure, bleeding, or something pink sticking out of the bottom"),
+    "ferret": ("hair loss on the tail, itching, less energy, drooling", "trouble breathing, collapse, a seizure, weak back legs, not being able to pee, or swallowing rubber or foam"),
+    "gerbil": ("a sore nose, sneezing, a lump, less digging", "trouble breathing, collapse, a long seizure, or bleeding"),
+    "rat": ("sneezing, red-brown stains around the eyes, a new lump, scratching", "trouble breathing, collapse, a seizure, or bleeding"),
+    "mouse": ("sneezing, a lump, scratching, less activity at night", "trouble breathing, bluish feet or gums, collapse, a seizure, or bleeding"),
+    "chinchilla": ("eating less, a wet chin, bald patches, watery eyes", "not eating, no droppings, overheating, trouble breathing, a swollen belly, or not being able to pee"),
     "fish": ("spots, clamped fins, less appetite, odd swimming", "gasping at the surface, several fish dying at once, spinning, or a chemical in the water"),
+    "reptile": ("skipped meals, a runny nose, swollen eyes, weight loss", "struggling to breathe, going limp, a seizure, bleeding, or tissue sticking out of the vent"),
 }
-_PLURAL, _GO = {"fish": "fish"}, {"fish": "fix the water and call a fish vet right away"}
+_PLURAL, _GO = {"fish": "fish", "mouse": "mice"}, {"fish": "fix the water and call a fish vet right away"}
 for _k, (_see, _now) in _EXOTIC.items():
     TOP_CTA[_k] = (f"<div class='cta' style='--c:var(--g);--t:#eef5f1'><h4>Have a specific health question about your {_k}?</h4><p>Start with <b>Spencera AI Care Summary &amp; Insights</b> in the app. Describe what you're seeing ({_see}) and it summarizes your {_k}'s history and answers, explains what may matter, and tells you how soon to act. "
                    f"From there you can connect with a Spencera Remote Vet, or find a vet near you who treats {_PLURAL.get(_k, _k + 's')}. <b>It's a starting point, not a diagnosis.</b> For emergencies such as {_now}, {_GO.get(_k, 'go straight to a vet')}.</p></div>")
@@ -121,31 +127,32 @@ def tint(c):
     return {"#2e8b6a": "#eef5f1", "#d9822b": "#fbf1e7", "#2f7fc1": "#eaf2fa", "#8b5cbf": "#f1ecf8", "#cf4f7c": "#fcecf1", "#4a6f8a": "#edf2f6"}[c]
 
 
-BAND_COLORS = {"U1": ("#c62828", "#fdecea"), "U2": ("#d84315", "#fbe9e7"), "U3": ("#a66a00", "#fdf3e0"),
-               "U4": ("#2f7fc1", "#eaf2fa"), "U5": ("#2e8b6a", "#eef5f1"), None: ("#2e8b6a", "#eef5f1")}
+# U1-U5 are internal. Owners only ever see High, Medium or Low (Neeraj, 30 Dec 2026)
+PRIORITY = {"U1": "High", "U2": "High", "U3": "Medium", "U4": "Low", "U5": "Low"}
+PRIORITY_COLORS = {"High": ("#c62828", "#fdecea"), "Medium": ("#a66a00", "#fdf3e0"), "Low": ("#2e8b6a", "#eef5f1")}
 
 
-def band_pill(b, label):
-    c, t = BAND_COLORS[b]
-    wrap = ";white-space:normal;max-width:190px;border-radius:14px" if len(label) > 30 else ""   # long labels wrap, so they fit a phone screen
-    return f"<span class='bandpill' style='border-color:{c};color:{c};background:{t}{wrap}'>{b + ': ' if b else ''}{inline(label)}</span>"
+def priority_pill(band):
+    p = PRIORITY[band]
+    c, t = PRIORITY_COLORS[p]
+    return f"<span class='bandpill' style='border-color:{c};color:{c};background:{t}'>{p}</span>"
 
 
-def urgency_block(u):
-    v = u["verdict"]
-    c, t = BAND_COLORS[v["band"]]
-    out = [f"<div class='cta' style='--c:{c};--t:{t}'><h4>Verdict: {inline(v['label'])}</h4>"]
-    if u["findings"]:
-        out.append("<p class='note'>The verdict is the most urgent sign we found. Each sign and what to do:</p>")
-        rows = [[band_pill(f["band"], f["label"]), inline(f["sign"]), inline(f["guidance"]), inline("; ".join(f["matched"]))] for f in u["findings"]]
-        out.append("<div class='tw'><table><tr><th>Urgency</th><th>Sign</th><th>What to do</th><th>From your answers</th></tr>" +
-                   "".join("<tr>" + "".join(f"<td>{x}</td>" for x in r) + "</tr>" for r in rows) + "</table></div>")
-        if SHOW_REVIEW_DOTS:
-            out.append("<p class='note'>Urgency bands are drafts pending vet review <span class='dot red'></span></p>")
-    out.append("</div>")
-    if u.get("gaps"):
-        out.append("<div class='rem' style='--c:#5b6b65;--t:#f6f7f6'><h4>Add these for a fuller check</h4><ul>" + "".join(f"<li>{inline(g)}</li>" for g in u["gaps"]) + "</ul></div>")
-    return "".join(out)
+def gaps_block(u):
+    if not u.get("gaps"):
+        return ""
+    return "<div class='rem' style='--c:#5b6b65;--t:#f6f7f6'><h4>Add these for a fuller check</h4><ul>" + "".join(f"<li>{inline(g)}</li>" for g in u["gaps"]) + "</ul></div>"
+
+
+def signs_block(u):
+    """The signs found in the answers. Shown inside the Medical section; the first page has no verdict."""
+    if not u.get("findings"):
+        return ""
+    rows = [[priority_pill(f["band"]), inline(f["sign"]), inline(f["guidance"]), inline("; ".join(f["matched"]))] for f in u["findings"]]
+    return ("<div class='grid one'><div class='card'><h3>Signs to act on</h3>"
+            "<p class='note'>High: act today. Medium: book a vet visit or fix it soon. Low: a tip, or something for the next checkup.</p>"
+            "<div class='tw'><table><tr><th>Urgency</th><th>Sign</th><th>What to do</th><th>From your answers</th></tr>" +
+            "".join("<tr>" + "".join(f"<td>{x}</td>" for x in r) + "</tr>" for r in rows) + "</table></div></div></div>")
 
 
 def render_aborted(d):
@@ -236,7 +243,7 @@ def render(d):
     if d.get("disclaimer"):
         p.append("<div class='disc'><h4>Before you read this report</h4>" + "".join(f"<p>{inline(x)}</p>" for x in d["disclaimer"]) + "</div>")
     if d.get("urgency"):
-        p.append(urgency_block(d["urgency"]))
+        p.append(gaps_block(d["urgency"]))
     big = TITLES[sc["biggest_gap_area"]].lower()
     score_start = len(p)
     if d.get("lead"):   # an animal can bring its own summary sentence
@@ -264,7 +271,9 @@ def render(d):
         badge = f"<b style='color:{c}'>{s['score']}</b>/100 &middot; {s['band']}" if s else "Not scored"
         fold = d.get("collapsible")   # sections start closed on screen; a sample report and any printout stay open
         head = f"<div class='area'><h2>{n}. {TITLES[k]}</h2><span class='badge'>{badge}</span></div>"
-        p.append((f"<details class='sec'{' open' if pet.get('sample') else ''} style='--c:{c};--t:{tint(c)};--th:{tint(c)}'><summary>{head}</summary>" if fold
+        signs = signs_block(d.get("urgency") or {}) if k == "medical" else ""
+        show = pet.get("sample") or (signs and any(PRIORITY[f["band"]] != "Low" for f in d["urgency"]["findings"]))   # never fold away a High or Medium sign
+        p.append((f"<details class='sec'{' open' if show else ''} style='--c:{c};--t:{tint(c)};--th:{tint(c)}'><summary>{head}</summary>" if fold
                   else f"<div style='--c:{c};--t:{tint(c)};--th:{tint(c)}'>{head}"))
         if a.get("intro"):
             p.append(f"<p class='intro'>{inline(a['intro'])}</p>")
@@ -274,6 +283,7 @@ def render(d):
             p.append(told(blocks[0]))
             blocks = blocks[1:]
         p.append(f"<div class='why'>Why: {inline(a['why'])}</div>")
+        p.append(signs)
         p.extend(block(b, c, None) for b in blocks)
         p.append("</details>" if fold else "</div>")
     src = "".join(f"<li>{inline(s)}</li>" for s in d.get("sources", []))

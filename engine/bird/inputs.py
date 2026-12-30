@@ -1,4 +1,4 @@
-"""Input fields for the Pet Parent App health assessment, Animal type: Bird (cage birds: parrots, finches, canaries, doves). United States. Everything is "Proposed" until a vet has reviewed it."""
+"""Input fields for the Pet Parent App health assessment, Animal type: Bird (cage birds: parrots, finches, canaries, doves). United States. Reviewed by Dr. Anil Chougule on 30 December 2026 (v1.1)."""
 from ..exotic.core import F, LAST_DONE, months, older, options, visible  # noqa: F401 (options, visible: used by the shared intake)
 from . import mapping, urgency
 
@@ -80,7 +80,7 @@ FIELDS = [
     F("perches", 4, H, "Perches", "single", ["Several widths, some natural wood", "All the same smooth rod", "Sandpaper-covered"]),
     F("nails", 4, H, "Nails", "single", ["Fine", "Overgrown or not sure"]),
     F("beak", 4, H, "Beak", "single", ["Smooth and even", "Overgrown, flaky or crooked"]),
-    F("eyes", 4, H, "Eyes (pick all that apply)", "multi", ["Normal", "Discharge", "Red or swollen", "Cloudy or squinting", urgency.EYE_HURT]),
+    F("eyes", 4, H, "Eyes (pick all that apply)", "multi", ["Normal", "Discharge", "Red or swollen", "Cloudy or squinting", urgency.EYE_SLOW, urgency.EYE_HURT]),
     F("feathers", 4, H, "Feathers and feet", "multi", ["Healthy", urgency.FLUFFED, "Plucked or chewed", "Bald patches", "Stress lines or odd colors", "Sore feet", "New lump"]),
     F("vet_name", 4, H, "Your vet or clinic", "text"),
 ]

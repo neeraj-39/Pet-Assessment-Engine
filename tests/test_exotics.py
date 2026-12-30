@@ -87,11 +87,11 @@ def test_every_emergency_sign_stops(s, sign):
 TYPED = {"rabbit": ["he hasn't pooped since yesterday", "found maggots under the tail", "can't move his back legs", "she is gasping", "ate some lily of the valley", "bitten by a dog", "gone limp", "her head is tilted", "he is choking", "she is straining to poop", "straining to pee a lot"],
          "guinea-pig": ["not eating at all", "he is struggling to breathe", "can't pee", "her belly is bloated", "ate avocado", "he has collapsed", "she was dropped", "hasn't pooped today"],
          "hamster": ["he is gasping", "something pink sticking out", "her eye popped out", "ate chocolate", "the cat got him", "won't wake up", "he is bleeding", "not peeing", "his belly is bloated"],
-         "bird": ["the tail is bobbing", "sitting at the bottom of the cage", "the nonstick pan overheated", "ate avocado", "a cat got him", "she is egg bound", "there is blood on the perch", "had a seizure today"]}
+         "bird": ["the tail is bobbing", "sitting at the bottom of the cage", "the nonstick pan overheated", "ate avocado", "a cat got him", "she is egg bound", "there is blood on the perch", "had a seizure today", "he is choking", "found maggots under the wing"]}
 CALM = {"rabbit": ["no maggots seen", "had stasis in 2023, fine since", "never had a seizure", "a slight limp after play last year", "eating well on her medicine", "had diarrhea as a baby"],
         "guinea-pig": ["never had a seizure", "eating his vitamin C tablets well", "not bloated", "had a slight limp in May", "no poison in the house", "had diarrhea in June"],
         "hamster": ["never had a seizure", "had wet tail last year, fine since", "no poison in the house", "loves chocolate-colored tunnels"],
-        "bird": ["no fumes at home", "had blood work in May, all normal", "never had a seizure", "not bleeding", "eating well on his medicine"]}
+        "bird": ["no fumes at home", "had blood work in May, all normal", "never had a seizure", "not bleeding", "eating well on his medicine", "no maggots seen"]}
 
 
 @pytest.mark.parametrize("s,typed", [(s, x) for s, v in TYPED.items() for x in v])
@@ -113,9 +113,9 @@ def test_combined_rules():
     assert "weight_drop" in f("bird", "kiwi", weight_change="Down by about 10% or more")["findings"]
 
 
-# ---------------- bird: Dr. Anil's options review (21 Nov 2026) ----------------
-BIRD_LEVELS = {"U1": ["Breathing fast", "Seizure, collapse", "Ate something", "No droppings", "Overheated", "Flew into something", "Breathed in fumes", "Very weak", "Bleeding that won't stop", "Black, tarry", "Straining to lay", "Eye badly hurt", "Tissue hanging"],
-               "U2": ["Not eating", "Fluffed up", "Unusually quiet", "Watery droppings", "A little fresh blood", "Straining to pass droppings", "Small wound", "Bringing food", "Retching", "Repeated coughing", "Eye red", "Beak overgrown", "Losing weight"],
+# ---------------- bird: Dr. Anil's options review (21 Nov 2026) and his review of v1.1 (30 Dec 2026) ----------------
+BIRD_LEVELS = {"U1": ["Breathing fast", "Seizure, collapse", "Ate something", "No droppings", "Overheated", "Flew into something", "Breathed in fumes", "Very weak", "Bleeding that won't stop", "Black, tarry", "Straining to lay", "Eye badly hurt", "Tissue hanging", "Choking or gagging", "Maggots or flies"],
+               "U2": ["Not eating", "Fluffed up", "Unusually quiet", "Watery droppings", "A little fresh blood", "Straining to pass droppings", "Small wound", "Bringing food", "Retching", "Repeated coughing", "Eye red", "Beak overgrown", "Losing weight", "Belly looks", "Dragging", "Eye that has slowly"],
                "U3": ["Sneezing", "Limping", "Drinking more", "New lump", "Feather loss"]}
 
 
@@ -132,6 +132,26 @@ def test_bird_question_answers_reach_the_verdict():
     assert f(appetite="Not eating at all")["not_eating"] == "U2" and f(appetite="Eating less")["eating_less"] == "U2" and f(beak="Overgrown, flaky or crooked")["beak"] == "U2"
     t = text("bird", build("bird", with_("bird", "kiwi", conditions=["Beak and feather disease", "Scaly face or leg mites"], household=["Someone pregnant"])))
     assert "is a virus with no cure" in t and "white, flaky crusts" in t and "vitamin A deficiency comes" not in t.lower() and "Let a healthy adult clean Kiwi's cage" in t
+
+
+def test_bird_review_of_v11():
+    b = lambda n="kiwi", **k: build("bird", with_("bird", n, **k))
+    f = lambda n="kiwi", **k: {x["id"]: x["band"] for x in b(n, **k)["content"]["urgency"]["findings"]}
+    small = dict(appetite="Not eating at all")
+    for kind in ("Budgie (parakeet)", "Parrotlet", "Diamond dove", "Canary", "Zebra finch", "Society finch"):               # not eating is U1 for small birds only
+        assert b(breed=kind, out_hours=None if kind.endswith("finch") or kind == "Canary" else 3, **small)["rules_fired"] == ["not_eating_u1"], kind
+    assert all(f(breed=k, **small).get("not_eating") == "U2" for k in ("Cockatiel", "Lovebird", "Amazon parrot", "Ringneck dove", "Mixed or unknown"))
+    assert b(breed="Mixed or unknown", weight_value=30, **small)["aborted"] and b(breed="Budgie (parakeet)", concerns=["Not eating"])["aborted"]
+    assert f(eyes=["Slowly started to bulge"])["bulge"] == "U2" and "eye" not in f(eyes=["Slowly started to bulge"])
+    assert b("olive", concerns=["Belly looks swollen or tight"])["rules_fired"] == ["laying_sick_u1"]                       # laying hen
+    assert f(cage_place="Kitchen or next to it")["kitchen"] == "U4"
+    assert f(nonstick="Yes")["nonstick"] == "U5" and b(concerns=["Breathed in fumes: nonstick pan, smoke, gas or spray"])["aborted"] and "If one ever overheats, smokes or burns, go to a vet now" in text("bird", b(nonstick="Yes"))
+    stage = lambda kind, y: mod("bird", "mapping").profile({"breed": kind, "age": {"years": y, "months": 0}})["life_stage"]
+    assert [stage(k, y) for k in ("Cockatiel", "Ringneck dove", "Canary") for y in (4, 5)] == ["Adult", "Senior"] * 3 and stage("Sun conure", 14) == "Adult" and stage("African grey", 25) == "Senior"
+    t = lambda kind: b(breed=kind, out_hours=None if "finch" in kind or kind == "Canary" else 3)["scores"]["targets"]
+    assert [t(k)["pellets"] for k in ("Budgie (parakeet)", "Lovebird", "Parrotlet", "Cockatiel", "Canary", "Zebra finch")] == ["60-80%", "75-80%", "75-80%", "75-80%", "75-80%", "at least 70%"] and t("Zebra finch")["seeds"].startswith("the rest") and t("Parrotlet")["diet_note"] == ""
+    x = text("bird", b())
+    assert "call 911" in x and "Ask your avian vet" in x and "polyomavirus" in x and "80-90°F" in x and "at least 3 hours a day" in x
 
 
 # ---------------- small mammals: Dr. Anil's options review (21 Nov 2026) and his review of v1.0 (29 Dec 2026) ----------------
@@ -384,12 +404,12 @@ def test_required_sections_sources_and_no_leftovers(s, n, change):
 def test_every_breed_builds_and_is_marked_draft(s):
     m = mod(s, "mapping")
     for row in m.breeds().values():
-        want = {"bird": "draft_unverified" if row["breed"] == "Mixed or unknown" else "source_checked", "hamster": "draft_unverified" if row["breed"] == "Not sure" else "source_checked", "rabbit": "top_weight_checked" if row.get("weight_source") else "draft_unverified"}.get(s, "draft_unverified")
+        want = {"bird": "draft_unverified" if row["breed"] == "Mixed or unknown" else "vet_weight_no_us_source" if row["breed"] in ("Society finch", "Ringneck dove", "Diamond dove") else "source_checked", "hamster": "draft_unverified" if row["breed"] == "Not sure" else "source_checked", "rabbit": "top_weight_checked" if row.get("weight_source") else "draft_unverified"}.get(s, "draft_unverified")
         assert row["review_status"] == want
         if s == "hamster":
             assert all(row[k] in LIB[s] for k in ("lifespan_source", "weight_source", "watch_source")) == (row["breed"] != "Not sure")
-        if s == "bird" and row["review_status"] == "source_checked":               # every number has a source, and a number with no source is left out
-            assert row["lifespan_yr"] and row["lifespan_source"] in LIB[s] and bool(row["adult_weight_g"]) == (row["weight_source"] in LIB[s]) == row["weight_url"].startswith("https://")
+        if s == "bird" and row["review_status"] != "draft_unverified":               # every number has a source; Dr. Anil's three weights without a page are marked
+            assert row["lifespan_yr"] and row["lifespan_source"] in LIB[s] and row["adult_weight_g"] and row["weight_source"] in LIB[s] and row["weight_url"].startswith("https://") == (row["review_status"] == "source_checked")
         a = with_(s, SPECIES[s][1][0], breed=row["breed"], **({"out_hours": None if row["breed"].endswith("finch") or row["breed"] == "Canary" else 3} if s == "bird" else {}))
         assert not LEAK.search(text(s, build(s, a))), row["breed"]
 
@@ -432,12 +452,12 @@ def test_no_conflicting_advice():
 
 
 # ---------------- horse did not change ----------------
-HORSE = {"biscuit": "41c904bb631d240e", "duke": "ac2d04d612b8138f", "pip": "642b57cd910c51ce", "rusty": "ae985d63e794dfbd", "storm": "591b41d36366c048", "willow": "1c950456ff5444ac"}
+HORSE = {"biscuit": "0a2547be963e7665", "duke": "a840cd00806c2b66", "pip": "cffbae483d6038a4", "rusty": "920b6818b4946766", "storm": "591b41d36366c048", "willow": "fac1406a80c325e2"}
 
 
 @pytest.mark.parametrize("name", HORSE)
 def test_horse_reports_are_byte_identical(name):
-    """Taken from horse v1.2 (26 Dec 2026, Dr. Anil's answers added). Dog and cat are checked in test_horse.py."""
+    """Taken from horse v1.2 (26 Dec 2026, Dr. Anil's answers added); renewed on 30 Dec 2026 when the verdict left the first page. Dog and cat are checked in test_horse.py."""
     from engine.horse import report
     build("bird", load("bird", "kiwi"))
     html = report.to_html(report.build(json.load(open(os.path.join(ROOT, "examples", "horse", name + "-answers.json"), encoding="utf-8")), now=NOW, allow_web=False))

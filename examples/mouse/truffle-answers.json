@@ -1,0 +1,74 @@
+{
+ "species": "Mouse",
+ "pet_name": "Truffle",
+ "owner_name": "Sample owner",
+ "breed": "Hairless mouse",
+ "age": {
+  "years": 1,
+  "months": 9
+ },
+ "sex": "Female",
+ "spay_neuter": "Not Spayed / Neutered",
+ "weight_unit": "grams",
+ "weight_value": 44,
+ "concerns": [
+  "None"
+ ],
+ "foods": [
+  "Seed mix",
+  "Sugary or fatty treats"
+ ],
+ "food_amount": "More, or the bowl is always full",
+ "treats": "Every day",
+ "water": "Sometimes runs out",
+ "appetite": "Normal",
+ "teeth": "Normal",
+ "body_condition": "Obese",
+ "cage_length": 24,
+ "cage_width": 18,
+ "group_size": 1,
+ "floor": "Solid",
+ "wheel": "No wheel",
+ "vet_rest": "No",
+ "conditions": [
+  "None"
+ ],
+ "past_conditions": [
+  "None"
+ ],
+ "surgeries": [
+  "None"
+ ],
+ "allergies": [
+  "None"
+ ],
+ "last_vet_visit": "1-2 years ago",
+ "weighing": "Weekly",
+ "enclosure": "Tank or bin with a mesh lid",
+ "living": "Indoors only",
+ "room_temp": "Yes",
+ "other_pets": [
+  "No other animals"
+ ],
+ "wildlife": "Rarely or never",
+ "household": [
+  "None of these"
+ ],
+ "company": "No, lives alone",
+ "behaviors": [
+  "Barely comes out at night"
+ ],
+ "hiding_place": "Yes",
+ "bedding": "Pine or cedar",
+ "nesting": "No",
+ "chews": "Yes",
+ "spot_clean": "A few times a week",
+ "full_clean": "Every week",
+ "nails": "Fine",
+ "skin": [
+  "A lump"
+ ],
+ "eyes": [
+  "Healthy / clean"
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "species": "Reptile",
+ "pet_name": "Pebble",
+ "owner_name": "Sample owner",
+ "reptile_group": "Turtle or tortoise",
+ "breed": "Russian tortoise",
+ "concerns": [
+  "None"
+ ],
+ "age": {
+  "years": 8,
+  "months": 0
+ },
+ "sex": "Male",
+ "length_in": 7,
+ "weight_unit": "grams",
+ "weight_value": 750,
+ "foods": [
+  "Leafy greens and weeds",
+  "Grass or hay",
+  "Tortoise pellets"
+ ],
+ "greens": "Every day",
+ "calcium": "Calcium powder on food",
+ "multivitamin": "Once or twice a week",
+ "water": "Shallow dish to soak in, cleaned daily",
+ "appetite": "Normal",
+ "weight_change": "Steady",
+ "body_condition": "Ideal",
+ "brumation": "No",
+ "thermometer": "Digital thermometer or temperature gun",
+ "warm_f": 92,
+ "cool_f": 72,
+ "humidity": 55,
+ "heat": "Basking lamp on a thermostat or timer",
+ "heat_guard": "No, it's out of reach or guarded",
+ "uvb": "UVB tube or bulb",
+ "uvb_age": "6-12 months",
+ "uvb_glass": "No, only mesh or nothing",
+ "vet_rest": "No",
+ "last_vet_visit": "Within 6 months",
+ "fecal": "In the last year",
+ "origin": "Bred in captivity (breeder, store or rescue)",
+ "new_reptile": "No",
+ "weighing": "Monthly or more",
+ "conditions": [
+  "None"
+ ],
+ "surgeries": [
+  "None"
+ ],
+ "housing_with": "Lives alone",
+ "hides": "Only one",
+ "climb": "A few",
+ "light": "Yes, on in the day and off at night",
+ "behaviors": [
+  "None"
+ ],
+ "substrate": "Soil or topsoil mix",
+ "spot_clean": "Daily",
+ "deep_clean": "Monthly or more",
+ "beak": "Look normal",
+ "handwash": "Always",
+ "cleaned_where": "Laundry sink, tub or outdoors",
+ "household": [
+  "None of these"
+ ],
+ "land_enclosure": "About 3 x 2 feet",
+ "shell": "Smooth and hard"
+}

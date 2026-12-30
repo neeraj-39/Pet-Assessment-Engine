@@ -1,4 +1,4 @@
-"""Bird advice rules. Ids: VM medical, VN nutritional, VA activity, VB behavioral, VH hygiene. BD18 = Spencera proposal, no outside source. All DRAFT."""
+"""Bird advice rules. Ids: VM medical, VN nutritional, VA activity, VB behavioral, VH hygiene. BD18 = Spencera proposal, no outside source. BD31 = Dr. Anil's review of v1.1."""
 from ..exotic.core import R, rule_table
 
 RULES, rule = rule_table()
@@ -18,14 +18,14 @@ def vm01(c):
     return out
 
 
-@rule("VM02", "medical", "Check-ups", "Always", ["BD10", "BD15", "BD01"])
+@rule("VM02", "medical", "Check-ups", "Always", ["BD10", "BD15", "BD01", "BD31", "BD35"])
 def vm02(c):
     out = ["Birds hide illness, so a **yearly check-up** matters even when all looks well. Ask for a vet who treats birds often." + (f" At {c.age_text}, ask about twice a year.{R}" if c.senior else "")]
     if c.r.get("exam_months", 0) > 12:
         out.append(f"There's no check-up on record for {c.name}, so book one now." if c.a["last_vet_visit"].startswith("Never") else f"{c.name}'s last check-up was over a year ago, so book one now.")
     if c.a.get("sex") == "Not known":
         out.append("Ask for a DNA test to find out the sex. It helps you spot egg trouble early." + R)
-    return out + [f"There is no routine vaccine for most pet birds. Ask your vet if {c.name} mixes with other birds.{R}"]
+    return out + [f"Most pet birds need no routine vaccine. There is one for polyomavirus, meant for birds that travel or mix with other birds. **Ask your avian vet** if {c.name} needs it."]
 
 
 @rule("VM03", "medical", "Weigh every week", "Always", ["BD11"])
@@ -36,10 +36,10 @@ def vm03(c):
     return out
 
 
-@rule("VM04", "medical", "Bird germs and your family", "Always", ["BD09", "BD14"])
+@rule("VM04", "medical", "Bird germs and your family", "Always", ["BD09", "BD14", "BD31"])
 def vm04(c):
     care = [x for x in (c.a.get("household") or []) if x != "None of these"]
-    return ([f"**You told us someone at home needs extra care around animals.** Let a healthy adult clean {c.name}'s cage.{R}"] if care else []) + ["**Psittacosis (parrot fever)** spreads to people through dust from droppings. In people it feels like flu: fever, chills, headache and a dry cough, 5-14 days later. If you get sick, tell your doctor you have a bird.", "Wet droppings before you clean them, don't sweep or vacuum them dry, and wash your hands. Anyone pregnant, elderly or with a weak immune system should let someone else clean the cage." + R]
+    return ([f"**You told us someone at home needs extra care around animals.** Let a healthy adult clean {c.name}'s cage.{R}"] if care else []) + ["**Psittacosis (parrot fever)** spreads to people through dust from droppings. In people it feels like flu: fever, chills, headache and a dry cough, 5-14 days later. If you get sick, tell your doctor you have a bird. **If someone has trouble breathing, call 911.**", "Wet droppings before you clean them, don't sweep or vacuum them dry, and wash your hands. Anyone pregnant, elderly or with a weak immune system should let someone else clean the cage." + R]
 
 
 @rule("VM05", "medical", "New birds: 30 days apart", "Always", ["BD14", "BD05"])
@@ -57,12 +57,12 @@ def vm06(c):
     return out
 
 
-@rule("VM07", "medical", "Laying, sitting or raising chicks now", "Laying eggs, sitting on eggs or feeding chicks", ["BD07", "BD03", "BD18"])
+@rule("VM07", "medical", "Laying, sitting or raising chicks now", "Laying eggs, sitting on eggs or feeding chicks", ["BD07", "BD03", "BD18", "BD31"])
 def vm07(c):
     if not c.expecting:
         return None
     if c.expecting == "laying":
-        return ["Most small birds lay one egg every 1-2 days. **Straining, sitting low, a swollen belly or fluffed feathers mean go to a vet now.**" + R, "Leave the eggs, or swap them for dummy eggs. If you take them away, she may lay more." + R, "Cut light to 8 hours a day, remove nest boxes if you're not breeding, and stop stroking her back.", "Offer calcium: a cuttlebone or mineral block, dark greens and pellets. Ask your vet before giving calcium drops."]
+        return ["Most small birds lay one egg every 1-2 days. **Straining, sitting low, a swollen belly or fluffed feathers mean go to a vet now.**" + R, "Leave the eggs, or swap them for dummy eggs. If you take them away, she may lay more.", "Cut light to 8 hours a day, remove nest boxes if you're not breeding, and stop stroking her back.", "Offer calcium: a cuttlebone or mineral block, dark greens and pellets. Ask your vet before giving calcium drops."]
     return [f"Let the parents do the feeding. Look in once or twice a day, quietly.{R}", "Call a bird vet the same day if a chick has an empty crop, feels cold or is pushed out of the nest.", "Hand-feeding is risky without training: food can go into the lungs."]
 
 
@@ -106,7 +106,7 @@ def vm11(c):
 
 
 # ---------------- nutritional ----------------
-@rule("VN01", "nutritional", "The food bowl", "Always", ["BD03", "BD04", "BD10", "BD17", "BD24", "BD25", "BD26", "BD27"])
+@rule("VN01", "nutritional", "The food bowl", "Always", ["BD03", "BD04", "BD10", "BD17", "BD24", "BD25", "BD26", "BD27", "BD32", "BD33"])
 def vn01(c):
     g, s = c.p["group"], c.p["breed"]
     if g == "Nectar parrot":
@@ -171,7 +171,7 @@ def vn08(c):
 
 
 # ---------------- activity ----------------
-@rule("VA01", "activity", "Room to move and fly", "Always, unless laying, raising chicks or on vet-ordered rest", ["BD05", "BD08", "BD18"])
+@rule("VA01", "activity", "Room to move and fly", "Always, unless laying, raising chicks or on vet-ordered rest", ["BD05", "BD08", "BD18", "BD31"])
 def va01(c):
     if c.expecting or c.rest:
         return None
@@ -181,7 +181,7 @@ def va01(c):
     if c.p["group"] == "Finch or canary":
         return out + [f"Finches and canaries like to fly, not to be handled. A long flight cage does more for them than time outside it.{R}"]
     h, t = float(c.a.get("out_hours") or 0), c.s["targets"]["out_hours"]
-    return out + [f"Aim for **at least {t} hours a day** out of the cage, with someone watching. The number is our working target; sources give none.{R}", f"{c.name} gets about {h:g} hour{'s' if h != 1 else ''}. " + ("That's a good amount." if h >= t else "Add short sessions, morning and evening.")]
+    return out + [f"Aim for **at least {t} hours a day** out of the cage, with someone watching.", f"{c.name} gets about {h:g} hour{'s' if h != 1 else ''}. " + ("That's a good amount." if h >= t else "Add short sessions, morning and evening.")]
 
 
 @rule("VA02", "activity", "Quiet days while laying or raising chicks", "Laying eggs, sitting on eggs or feeding chicks", ["BD07", "BD18"])

@@ -1,0 +1,68 @@
+{
+ "species": "Reptile",
+ "pet_name": "Noodle",
+ "owner_name": "Sample owner",
+ "reptile_group": "Snake",
+ "breed": "Ball python",
+ "concerns": [
+  "None"
+ ],
+ "age": {
+  "years": 4,
+  "months": 0
+ },
+ "sex": "Female",
+ "eggs": "No",
+ "weight_unit": "grams",
+ "weight_value": 1500,
+ "foods": [
+  "Live mice or rats"
+ ],
+ "live_prey": "Left in the enclosure",
+ "prey_size": "About the same or a little smaller",
+ "water": "Clean bowl daily, big enough to soak in",
+ "appetite": "Refusing food",
+ "refusing_for": "2-4 weeks",
+ "weight_change": "Steady",
+ "body_condition": "Ideal",
+ "brumation": "No",
+ "enclosure": "About 3 feet long (often sold as 40 gallons)",
+ "thermometer": "Stick-on strip or dial",
+ "warm_f": 84,
+ "cool_f": 76,
+ "humidity": 45,
+ "heat": "Heat mat with no thermostat",
+ "uvb": "No UVB light",
+ "vet_rest": "No",
+ "last_vet_visit": "Never / not sure",
+ "fecal": "Never or not sure",
+ "origin": "Not sure",
+ "new_reptile": "No",
+ "weighing": "Rarely or never",
+ "conditions": [
+  "None"
+ ],
+ "surgeries": [
+  "None"
+ ],
+ "housing_with": "Lives alone",
+ "hides": "Only one",
+ "climb": "A few",
+ "light": "Day lights go off, but a night or heat bulb stays on",
+ "behaviors": [
+  "None"
+ ],
+ "substrate": "Aspen shavings",
+ "spot_clean": "Every few days",
+ "deep_clean": "Less often than monthly",
+ "shed": "Some skin stuck (eye caps or tail tip)",
+ "handwash": "Sometimes",
+ "cleaned_where": "Laundry sink, tub or outdoors",
+ "household": [
+  "None of these"
+ ],
+ "length_ft": 4.2,
+ "feed_every": "About once a week",
+ "feed_where": "In its enclosure, on loose bedding",
+ "humid_hide": "No"
+}

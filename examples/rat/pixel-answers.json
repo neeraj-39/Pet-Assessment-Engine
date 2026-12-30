@@ -1,0 +1,79 @@
+{
+ "species": "Rat",
+ "pet_name": "Pixel",
+ "owner_name": "Sample owner",
+ "breed": "Fancy rat, hairless",
+ "age": {
+  "years": 0,
+  "months": 4
+ },
+ "sex": "Female",
+ "spay_neuter": "Not Spayed / Neutered",
+ "weight_unit": "grams",
+ "weight_value": 240,
+ "concerns": [
+  "Sneezing or sniffling that keeps going"
+ ],
+ "foods": [
+  "Seed mix",
+  "Pellets or lab blocks"
+ ],
+ "food_amount": "Measured, about 15-20 g for an adult",
+ "treats": "A little, a few times a week",
+ "water": "Always available",
+ "appetite": "Normal",
+ "teeth": "Normal",
+ "body_condition": "Ideal",
+ "cage_length": 24,
+ "cage_width": 14,
+ "cage_height": 12,
+ "group_size": 1,
+ "floor": "Solid",
+ "wheel": "Smooth, but smaller",
+ "out_minutes": 15,
+ "vet_rest": "No",
+ "conditions": [
+  "None"
+ ],
+ "past_conditions": [
+  "None"
+ ],
+ "surgeries": [
+  "None"
+ ],
+ "allergies": [
+  "None"
+ ],
+ "last_vet_visit": "Never / not sure",
+ "weighing": "Monthly",
+ "enclosure": "Glass tank or plastic bin",
+ "living": "Indoors only",
+ "room_temp": "Yes",
+ "other_pets": [
+  "No other animals"
+ ],
+ "wildlife": "Rarely or never",
+ "household": [
+  "None of these"
+ ],
+ "company": "No, lives alone",
+ "behaviors": [
+  "None"
+ ],
+ "hiding_place": "Yes",
+ "bedding": "Aspen or other wood shavings",
+ "chews": "Yes",
+ "spot_clean": "Every day",
+ "full_clean": "Every week",
+ "smoke": "No",
+ "ears": [
+  "Healthy / clean"
+ ],
+ "nails": "Fine",
+ "skin": [
+  "Good"
+ ],
+ "eyes": [
+  "Healthy / clean"
+ ]
+}

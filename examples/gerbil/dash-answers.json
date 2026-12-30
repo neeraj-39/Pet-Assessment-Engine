@@ -1,0 +1,18 @@
+{
+ "species": "Gerbil",
+ "pet_name": "Dash",
+ "owner_name": "Sample owner",
+ "breed": "Mongolian gerbil",
+ "age": {
+  "years": 1,
+  "months": 2
+ },
+ "sex": "Male",
+ "spay_neuter": "Not Spayed / Neutered",
+ "weight_unit": "grams",
+ "weight_value": 80,
+ "concerns": [
+  "Seizure that lasts more than 5 minutes, or comes back the same day"
+ ],
+ "concerns_other": "Second one today"
+}

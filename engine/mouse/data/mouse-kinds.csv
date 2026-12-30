@@ -1,0 +1,4 @@
+breed,peer,lifespan_yr,lifespan_source,adult_weight,weight_source,watch_for,watch_source,review_status
+Fancy mouse,mouse,1.5-2.5,MS05,20-40 g (0.7-1.4 oz),MS05,lung infections and lumps are the main risks,MS01,draft_unverified
+Hairless mouse,hairless mouse,1.5-2.5,MS05,20-40 g (0.7-1.4 oz),MS05,can get scaly skin,MS01,draft_unverified
+Not sure,mouse,1.5-2.5,MS05,,,,,draft_unverified

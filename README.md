@@ -117,6 +117,14 @@ Bird means cage birds (parrots, finches, canaries, doves), not chickens. United 
 As for horses, the overall label can't be better than "Needs attention" when any area is under 50. Every card names its sources and a test fails if one is missing.
 Rabbits, guinea pigs and hamsters: reviewed by Dr. Anil on 29 December 2026; one document, Small Mammals v1.1: onedrive-upload-small-mammals-v1.1/ (v1.0 is in onedrive-upload-small-mammals/; the older onedrive-upload-rabbit/ and onedrive-upload-guinea-pig/ are kept as they were). Birds: not reviewed yet, onedrive-upload-bird-v1.1/ (v1.0 is in onedrive-upload-bird/). All four use the signs, levels and questions from Dr. Anil's options document.
 
+## Ferret, gerbil, rat, mouse and chinchilla (engine/ferret/, engine/gerbil/, engine/rat/, engine/mouse/, engine/chinchilla/, v0.1-draft)
+Pick the animal at the start, or run `python3 -m engine --answers examples/ferret/bandit-answers.json --json` (output goes to output/ferret/, output/gerbil/, output/rat/, output/mouse/ or output/chinchilla/).
+`python3 make_samples.py` builds all 25 sample scorecards; add `--pdf` to also print them with Chrome or Edge. Tests: tests/test_small_mammals_2.py.
+Logic document: Clinical Review Small Mammals 2 v1.0 (30 Dec 2026). **Not reviewed by a veterinarian yet**: every level, point and number is a proposal. Source ids: FR, GB, RT, MS and CH; the last two of each are Dr. Anil's small mammals list v2 and Spencera's own proposals.
+engine/exotic/pocket.py runs the five and holds no clinical numbers. To change something: levels and signs in urgency.py (U1, ROWS), points in rubric.py (POINTS), targets and ages in mapping.py, card text in rules.py, tables in scorecard.py. A line that ends in ^ in rules.py is our own wording.
+tests/small_mammals_2_review.json is a copy of the signs, levels, points and cards in the document; a test fails when the engine and the document differ, so change both together.
+"Not eating", "No droppings" and other levels follow Dr. Anil's options list v2 (30 Dec 2026), which differs from Small Mammals v1.1 for some hamster signs. He still has to choose.
+
 ## Fish (engine/fish/, v0.1-draft)
 One engine for freshwater and saltwater fish. Pick Fish at the start, or run `python3 -m engine --answers examples/fish/ruby-answers.json --json` (output goes to output/fish/).
 `python3 -m engine --rules --species fish` prints the rule table. Tests: tests/test_fish.py.

@@ -1,0 +1,17 @@
+{
+ "species": "Ferret",
+ "pet_name": "Ziggy",
+ "owner_name": "Sample owner",
+ "age": {
+  "years": 1,
+  "months": 1
+ },
+ "sex": "Male",
+ "spay_neuter": "Spayed / Neutered",
+ "weight_unit": "pounds",
+ "weight_value": 2.6,
+ "concerns": [
+  "Swallowed rubber, foam or another object, or a sudden stop in eating and pooping"
+ ],
+ "concerns_other": "He ate foam from his mat last night"
+}

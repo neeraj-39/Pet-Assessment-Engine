@@ -1,7 +1,7 @@
 """Usage:
   python -m engine                          asks which animal first, then the questions -> output/<pet>-scorecard.html (other animals: output/cat/, output/horse/, ...)
   python -m engine --answers file.json      run from saved answers (Input File format)
-  python -m engine --rules                  print the dog rule table (add --species cat, horse, rabbit, guinea-pig, hamster, bird or fish for the others)
+  python -m engine --rules                  print the dog rule table (add --species cat, horse, rabbit, guinea-pig, hamster, bird, fish, ferret, gerbil, rat, mouse or chinchilla for the others)
 Options: --out PATH, --save-answers PATH, --json (also write the scores and rules fired)
 """
 import argparse, datetime, importlib, json, os, sys
@@ -27,7 +27,7 @@ def main(argv=None):
     ap.add_argument("--save-answers")
     ap.add_argument("--json", action="store_true")
     ap.add_argument("--rules", action="store_true")
-    ap.add_argument("--species", choices=["dog", "cat", "horse", "rabbit", "guinea-pig", "hamster", "bird", "fish"], default="dog", help="used with --rules")
+    ap.add_argument("--species", choices=["dog", "cat", "horse", "rabbit", "guinea-pig", "hamster", "bird", "fish", "ferret", "gerbil", "rat", "mouse", "chinchilla"], default="dog", help="used with --rules")
     x = ap.parse_args(argv)
     if x.rules:
         if x.species == "cat":

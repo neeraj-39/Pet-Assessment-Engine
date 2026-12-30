@@ -1,0 +1,79 @@
+{
+ "species": "Chinchilla",
+ "pet_name": "Smokey",
+ "owner_name": "Sample owner",
+ "breed": "Pet chinchilla (long-tailed)",
+ "age": {
+  "years": 0,
+  "months": 10
+ },
+ "sex": "Male",
+ "spay_neuter": "Not Spayed / Neutered",
+ "weight_unit": "grams",
+ "weight_value": 430,
+ "concerns": [
+  "None"
+ ],
+ "hay": "Some, but it runs out",
+ "hay_type": "Alfalfa hay",
+ "pellets": "More, or the bowl is always full",
+ "pellet_type": "Mix with seeds, nuts or dried fruit",
+ "greens": "Every day",
+ "treats": "None or rare",
+ "water": "Always available",
+ "appetite": "Normal",
+ "teeth": "Normal",
+ "body_condition": "Ideal",
+ "cage_type": "Large, one level",
+ "floor": "Solid floor or solid shelves",
+ "wheel": "Solid, 15 inches or more",
+ "ball": "Used",
+ "out_minutes": 20,
+ "vet_rest": "No",
+ "conditions": [
+  "None"
+ ],
+ "past_conditions": [
+  "None"
+ ],
+ "surgeries": [
+  "None"
+ ],
+ "allergies": [
+  "None"
+ ],
+ "last_vet_visit": "Never / not sure",
+ "weighing": "Monthly",
+ "enclosure": "Multi-level wire cage",
+ "living": "Indoors only",
+ "room_temp": "Yes",
+ "other_pets": [
+  "No other animals"
+ ],
+ "wildlife": "Rarely or never",
+ "household": [
+  "None of these"
+ ],
+ "company": "No, lives alone",
+ "behaviors": [
+  "None"
+ ],
+ "hiding_place": "Yes",
+ "dust_bath": "Once a week",
+ "droppings": "Normal",
+ "chews": "Yes",
+ "bedding": "Paper bedding",
+ "spot_clean": "Every day",
+ "full_clean": "Every week",
+ "hair_ring": "Never or not sure",
+ "ears": [
+  "Healthy / clean"
+ ],
+ "nails": "Fine",
+ "skin": [
+  "Good"
+ ],
+ "eyes": [
+  "Healthy / clean"
+ ]
+}

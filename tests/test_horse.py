@@ -355,7 +355,7 @@ def test_animal_name_any_case_unknown_animal_and_end_of_input(monkeypatch):
         with pytest.raises(SystemExit):        # used to loop forever
             intake.run(sp)
     with pytest.raises(ValueError):
-        intake.run("ferret")
+        intake.run("unicorn")
     intake._use("Dog")
 
 

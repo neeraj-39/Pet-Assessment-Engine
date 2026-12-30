@@ -38,9 +38,14 @@ _EXOTIC = {
     "guinea pig": ("eating less, crusty eyes, hair loss, a sore foot", "not eating, no droppings or fewer than usual, trouble breathing, a bloated belly, not being able to pee, or collapse"),
     "bird": ("fluffed feathers, a change in droppings, plucking, less talking", "trouble breathing or tail bobbing, sitting on the cage floor, bleeding, or breathing in fumes from a nonstick pan"),
     "hamster": ("eating less, a new lump, sneezing, running less at night", "trouble breathing, collapse, a seizure, bleeding, or something pink sticking out of the bottom"),
+    "ferret": ("hair loss on the tail, itching, less energy, drooling", "trouble breathing, collapse, a seizure, weak back legs, not being able to pee, or swallowing rubber or foam"),
+    "gerbil": ("a sore nose, sneezing, a lump, less digging", "trouble breathing, collapse, a long seizure, or bleeding"),
+    "rat": ("sneezing, red-brown stains around the eyes, a new lump, scratching", "trouble breathing, collapse, a seizure, or bleeding"),
+    "mouse": ("sneezing, a lump, scratching, less activity at night", "trouble breathing, bluish feet or gums, collapse, a seizure, or bleeding"),
+    "chinchilla": ("eating less, a wet chin, bald patches, watery eyes", "not eating, no droppings, overheating, trouble breathing, a swollen belly, or not being able to pee"),
     "fish": ("spots, clamped fins, less appetite, odd swimming", "gasping at the surface, several fish dying at once, spinning, or a chemical in the water"),
 }
-_PLURAL, _GO = {"fish": "fish"}, {"fish": "fix the water and call a fish vet right away"}
+_PLURAL, _GO = {"fish": "fish", "mouse": "mice"}, {"fish": "fix the water and call a fish vet right away"}
 for _k, (_see, _now) in _EXOTIC.items():
     TOP_CTA[_k] = (f"<div class='cta' style='--c:var(--g);--t:#eef5f1'><h4>Have a specific health question about your {_k}?</h4><p>Start with <b>Spencera AI Care Summary &amp; Insights</b> in the app. Describe what you're seeing ({_see}) and it summarizes your {_k}'s history and answers, explains what may matter, and tells you how soon to act. "
                    f"From there you can connect with a Spencera Remote Vet, or find a vet near you who treats {_PLURAL.get(_k, _k + 's')}. <b>It's a starting point, not a diagnosis.</b> For emergencies such as {_now}, {_GO.get(_k, 'go straight to a vet')}.</p></div>")

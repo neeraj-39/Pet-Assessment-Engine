@@ -1,0 +1,1953 @@
+{
+"ferret": {
+"u1": [
+"Breathing hard, fast or with an open mouth",
+"Blue, white or very pale gums",
+"Collapsed, or won't wake up",
+"Seizure",
+"Dragging the back legs, staggering, or weak and wobbly",
+"Straining to pee, with little or nothing coming out",
+"Blood in the pee, pain when peeing, or bleeding from the vulva",
+"Swallowed rubber, foam or another object, or a sudden stop in eating and pooping",
+"Nothing eaten or drunk for 24 hours",
+"Black, tarry or bloody poop, or diarrhea that won't stop",
+"Ate something harmful, or any human medicine",
+"Overheated: open-mouth breathing, limp, very hot",
+"Heavy bleeding",
+"Bitten, fell, crushed, a broken bone, or a sudden, severe limp",
+"Burned, or frostbitten",
+"Blood from the nose or mouth",
+"Eye suddenly bulging out, or bulging after an injury",
+"Breathed smoke or fumes",
+"Maggots or flies on the skin",
+"Choking",
+"Something pink sticking out of the bottom",
+"Swollen face, hives, vomiting or collapse after a vaccine",
+"Trouble giving birth, or pregnant and weak"
+],
+"other": [
+[
+"Drooling or pawing at the mouth",
+"U2"
+],
+[
+"Eating less",
+"U2"
+],
+[
+"Vomiting or diarrhea",
+"U2"
+],
+[
+"More tired than usual",
+"U2"
+],
+[
+"Unspayed female in heat (swollen vulva) for 2 weeks or more",
+"U2"
+],
+[
+"Thick eye or nose discharge, fever, or a rash on the chin",
+"U2"
+],
+[
+"Coughing or sneezing that keeps going",
+"U2"
+],
+[
+"Cloudy, sore or squinting eye",
+"U2"
+],
+[
+"Straining to poop, with little coming out",
+"U2"
+],
+[
+"Swollen belly",
+"U2"
+],
+[
+"Head tilt",
+"U2"
+],
+[
+"Swollen jaw or face",
+"U2"
+],
+[
+"Small wound",
+"U2"
+],
+[
+"Discharge from the vulva",
+"U2"
+],
+[
+"Drinking or peeing more",
+"U3"
+],
+[
+"Hair loss on the tail, rump or back, or a swollen vulva in a spayed female",
+"U3"
+],
+[
+"A lump",
+"U3"
+],
+[
+"Losing weight or thin",
+"U3"
+],
+[
+"Limping",
+"U2"
+],
+[
+"Itching or dark, smelly ear wax",
+"U3"
+],
+[
+"Vaccines overdue or never given",
+"U3"
+],
+[
+"Check-up overdue",
+"U4"
+],
+[
+"Overweight",
+"U4"
+],
+[
+"No heartworm prevention",
+"U4"
+],
+[
+"Pregnant, or might be",
+"U3"
+],
+[
+"Pregnant for more than 43 days",
+"U2"
+],
+[
+"Unsafe play area",
+"U5"
+],
+[
+"Room too warm",
+"U5"
+]
+],
+"points": [
+[
+"medical",
+"-10"
+],
+[
+"medical",
+"-8"
+],
+[
+"medical",
+"-6"
+],
+[
+"medical",
+"-3"
+],
+[
+"nutritional",
+"-15"
+],
+[
+"nutritional",
+"-8"
+],
+[
+"nutritional",
+"-4"
+],
+[
+"nutritional",
+"-4"
+],
+[
+"nutritional",
+"-6"
+],
+[
+"nutritional",
+"-8"
+],
+[
+"activity",
+"-10"
+],
+[
+"behavioral",
+"-10"
+],
+[
+"behavioral",
+"-10"
+],
+[
+"behavioral",
+"-8"
+],
+[
+"behavioral",
+"-6"
+],
+[
+"behavioral",
+"-4"
+],
+[
+"behavioral",
+"-3"
+],
+[
+"hygiene",
+"-8"
+],
+[
+"hygiene",
+"-6"
+],
+[
+"hygiene",
+"-5"
+],
+[
+"hygiene",
+"-4"
+],
+[
+"hygiene",
+"-4"
+],
+[
+"hygiene",
+"-3"
+]
+],
+"cards": [
+[
+"FRM01",
+"Vaccines"
+],
+[
+"FRM02",
+"Check-ups"
+],
+[
+"FRM03",
+"Low blood sugar"
+],
+[
+"FRM04",
+"Adrenal disease"
+],
+[
+"FRM05",
+"Swallowed objects"
+],
+[
+"FRM06",
+"Heartworm prevention"
+],
+[
+"FRM07",
+"Lumps and tumors"
+],
+[
+"FRM08",
+"Spay, heat and anemia"
+],
+[
+"FRM09",
+"Pregnancy and kits"
+],
+[
+"FRM10",
+"Medicines that can harm"
+],
+[
+"FRM11",
+"Keep your family safe"
+],
+[
+"FRM12",
+"Conditions and medicines on file"
+],
+[
+"FRM13",
+"Older ferrets"
+],
+[
+"FRN01",
+"Main food"
+],
+[
+"FRN02",
+"Treats, and foods to never give"
+],
+[
+"FRN03",
+"Changing food"
+],
+[
+"FRN04",
+"Weight-loss plan"
+],
+[
+"FRN05",
+"Thin ferret"
+],
+[
+"FRN06",
+"Water"
+],
+[
+"FRA01",
+"Time out of the cage"
+],
+[
+"FRA02",
+"Cage size"
+],
+[
+"FRA03",
+"Rest plan"
+],
+[
+"FRA04",
+"Heat"
+],
+[
+"FRB01",
+"Ferret-proofing"
+],
+[
+"FRB02",
+"Company"
+],
+[
+"FRB03",
+"Biting"
+],
+[
+"FRB04",
+"Sleep and shivering"
+],
+[
+"FRB05",
+"Tunnels, hammocks and toys"
+],
+[
+"FRH01",
+"Litter box"
+],
+[
+"FRH02",
+"Bedding and floor"
+],
+[
+"FRH03",
+"Nails"
+],
+[
+"FRH04",
+"Ears"
+],
+[
+"FRH05",
+"Coat and hairballs"
+],
+[
+"FRH06",
+"Teeth"
+]
+]
+},
+"gerbil": {
+"u1": [
+"Breathing fast, hard or noisy",
+"Collapsed or can't stand",
+"Ate something harmful",
+"Not peeing at all",
+"Overheated: panting, limp or stretched out",
+"Something pink sticking out of the bottom",
+"Eye suddenly bulging out, or bulging after an injury",
+"Choking or gagging",
+"Dropped, fell, stepped on, caught in a door or cage, or attacked or bitten",
+"Bleeding",
+"Breathed smoke or fumes",
+"Blood from the nose or mouth (bright red, not red-brown stains)",
+"Maggots or flies on the skin",
+"Trouble giving birth",
+"Seizure that lasts more than 5 minutes, or comes back the same day"
+],
+"other": [
+[
+"Not eating",
+"U2"
+],
+[
+"No droppings",
+"U2"
+],
+[
+"Diarrhea, or a wet or dirty bottom",
+"U2"
+],
+[
+"Swollen or tight belly",
+"U2"
+],
+[
+"Black, tarry or bloody poop",
+"U2"
+],
+[
+"Wound",
+"U2"
+],
+[
+"Drooling, trouble chewing or overgrown teeth",
+"U2"
+],
+[
+"Swollen jaw or face",
+"U2"
+],
+[
+"Short seizure (fit) that stops in a few minutes, with full recovery",
+"U2"
+],
+[
+"Skin missing from the tail (tail slip)",
+"U2"
+],
+[
+"Retching or dropping chewed food",
+"U2"
+],
+[
+"Sore, red or squinting eye, or a slow bulge",
+"U2"
+],
+[
+"Head tilt",
+"U2"
+],
+[
+"Dragging the back legs",
+"U2"
+],
+[
+"Weak or wobbly, or staring spells",
+"U2"
+],
+[
+"Unusually quiet, hunched or grinding teeth",
+"U2"
+],
+[
+"Straining to pee, or blood in the pee",
+"U2"
+],
+[
+"Coughing",
+"U2"
+],
+[
+"Very thin",
+"U2"
+],
+[
+"Eating less",
+"U3"
+],
+[
+"Losing weight",
+"U3"
+],
+[
+"Drinking or peeing more",
+"U3"
+],
+[
+"A lump",
+"U3"
+],
+[
+"Limping, or sore feet",
+"U3"
+],
+[
+"Straining to poop",
+"U3"
+],
+[
+"Sneezing or runny nose",
+"U3"
+],
+[
+"Sore, red or bald nose or face",
+"U3"
+],
+[
+"Gerbils that fight",
+"U3"
+],
+[
+"Ear or fur mites, or itchy ears",
+"U4"
+],
+[
+"Itching or hair loss",
+"U4"
+],
+[
+"Overweight",
+"U4"
+],
+[
+"Check-up overdue",
+"U4"
+],
+[
+"Pregnant, or might be",
+"U4"
+],
+[
+"Pregnant for more than 26 days, and not nursing a litter",
+"U2"
+],
+[
+"Wire wheel or mesh floor",
+"U5"
+],
+[
+"Unsafe bedding",
+"U5"
+],
+[
+"Air too damp, or room too hot or cold",
+"U5"
+]
+],
+"points": [
+[
+"medical",
+"-8"
+],
+[
+"medical",
+"-4"
+],
+[
+"medical",
+"-8"
+],
+[
+"nutritional",
+"-15"
+],
+[
+"nutritional",
+"-6"
+],
+[
+"nutritional",
+"-6"
+],
+[
+"nutritional",
+"-5"
+],
+[
+"nutritional",
+"-3"
+],
+[
+"nutritional",
+"-8"
+],
+[
+"activity",
+"-6"
+],
+[
+"activity",
+"-8"
+],
+[
+"behavioral",
+"-14"
+],
+[
+"behavioral",
+"-10"
+],
+[
+"behavioral",
+"-6"
+],
+[
+"behavioral",
+"-8"
+],
+[
+"behavioral",
+"-5"
+],
+[
+"behavioral",
+"-4"
+],
+[
+"behavioral",
+"-4"
+],
+[
+"hygiene",
+"-6"
+],
+[
+"hygiene",
+"-8"
+],
+[
+"hygiene",
+"-8"
+],
+[
+"hygiene",
+"-4"
+],
+[
+"hygiene",
+"-3"
+],
+[
+"hygiene",
+"-4"
+],
+[
+"hygiene",
+"-3"
+]
+],
+"cards": [
+[
+"GBM01",
+"Check-ups, and no vaccines"
+],
+[
+"GBM02",
+"Weigh every week"
+],
+[
+"GBM03",
+"Fits: what to do"
+],
+[
+"GBM04",
+"The tail"
+],
+[
+"GBM05",
+"Sore nose"
+],
+[
+"GBM06",
+"Diarrhea"
+],
+[
+"GBM07",
+"Normal things that look worrying"
+],
+[
+"GBM08",
+"Older gerbils"
+],
+[
+"GBM09",
+"Medicines that can harm"
+],
+[
+"GBM10",
+"Lead and other poisons"
+],
+[
+"GBM11",
+"Pregnancy and pups"
+],
+[
+"GBM12",
+"Keep your family safe"
+],
+[
+"GBM13",
+"Conditions and medicines on file"
+],
+[
+"GBN01",
+"Main food"
+],
+[
+"GBN02",
+"Changing from seeds to pellets"
+],
+[
+"GBN03",
+"Fresh food and treats"
+],
+[
+"GBN04",
+"Weight-loss plan"
+],
+[
+"GBN05",
+"Thin gerbil"
+],
+[
+"GBN06",
+"Water"
+],
+[
+"GBA01",
+"Room to run and dig"
+],
+[
+"GBA02",
+"The right wheel"
+],
+[
+"GBA03",
+"Rest plan"
+],
+[
+"GBA04",
+"Heat and damp air"
+],
+[
+"GBB01",
+"Two gerbils are better than one"
+],
+[
+"GBB02",
+"When gerbils fight"
+],
+[
+"GBB03",
+"Digging, tunnels and chewing"
+],
+[
+"GBB04",
+"Handling"
+],
+[
+"GBH01",
+"Cleaning"
+],
+[
+"GBH02",
+"Bedding and floor"
+],
+[
+"GBH03",
+"Sand baths"
+],
+[
+"GBH04",
+"Teeth and nails"
+],
+[
+"GBH05",
+"Eyes, ears and nose"
+]
+]
+},
+"rat": {
+"u1": [
+"Breathing fast, hard or noisy",
+"Collapsed or can't stand",
+"Ate something harmful",
+"Not peeing at all",
+"Overheated: panting, limp or stretched out",
+"Something pink sticking out of the bottom",
+"Eye suddenly bulging out, or bulging after an injury",
+"Choking or gagging",
+"Dropped, fell, stepped on, caught in a door or cage, or attacked or bitten",
+"Bleeding",
+"Breathed smoke or fumes",
+"Blood from the nose or mouth (bright red, not red-brown stains)",
+"Maggots or flies on the skin",
+"Trouble giving birth",
+"Seizure, or losing awareness"
+],
+"other": [
+[
+"Not eating",
+"U2"
+],
+[
+"No droppings",
+"U2"
+],
+[
+"Diarrhea, or a wet or dirty bottom",
+"U2"
+],
+[
+"Swollen or tight belly",
+"U2"
+],
+[
+"Black, tarry or bloody poop",
+"U2"
+],
+[
+"Wound",
+"U2"
+],
+[
+"Drooling, trouble chewing or overgrown teeth",
+"U2"
+],
+[
+"Swollen jaw or face",
+"U2"
+],
+[
+"Retching or dropping chewed food",
+"U2"
+],
+[
+"Sore, red or squinting eye, or a slow bulge",
+"U2"
+],
+[
+"Head tilt",
+"U2"
+],
+[
+"Dragging the back legs",
+"U2"
+],
+[
+"Weak or wobbly, or staring spells",
+"U2"
+],
+[
+"Unusually quiet, hunched or grinding teeth",
+"U2"
+],
+[
+"Straining to pee, or blood in the pee",
+"U2"
+],
+[
+"Coughing",
+"U2"
+],
+[
+"Sneezing or sniffling that keeps going",
+"U2"
+],
+[
+"Tight ring or swelling on the tail (ringtail)",
+"U2"
+],
+[
+"Very thin",
+"U2"
+],
+[
+"Eating less",
+"U3"
+],
+[
+"Losing weight",
+"U3"
+],
+[
+"Drinking or peeing more",
+"U3"
+],
+[
+"A lump",
+"U3"
+],
+[
+"Limping, or sore feet",
+"U3"
+],
+[
+"Straining to poop",
+"U3"
+],
+[
+"Red-brown stains around the eyes or nose (red tears)",
+"U3"
+],
+[
+"Rats that fight",
+"U3"
+],
+[
+"Ear or fur mites, or itchy ears",
+"U4"
+],
+[
+"Itching or hair loss",
+"U4"
+],
+[
+"Overweight",
+"U4"
+],
+[
+"Check-up overdue",
+"U4"
+],
+[
+"Pregnant, or might be",
+"U4"
+],
+[
+"Female not spayed, under 6 months",
+"U4"
+],
+[
+"Pregnant for more than 23 days",
+"U2"
+],
+[
+"Wood shavings, cedar or pine",
+"U5"
+],
+[
+"Glass tank",
+"U5"
+],
+[
+"Wire floor or wire wheel",
+"U5"
+],
+[
+"Lives alone",
+"U5"
+]
+],
+"points": [
+[
+"medical",
+"-8"
+],
+[
+"medical",
+"-4"
+],
+[
+"medical",
+"-6"
+],
+[
+"nutritional",
+"-15"
+],
+[
+"nutritional",
+"-3"
+],
+[
+"nutritional",
+"-6"
+],
+[
+"nutritional",
+"-5"
+],
+[
+"nutritional",
+"-4"
+],
+[
+"nutritional",
+"-8"
+],
+[
+"activity",
+"-6"
+],
+[
+"activity",
+"-4"
+],
+[
+"behavioral",
+"-12"
+],
+[
+"behavioral",
+"-12"
+],
+[
+"behavioral",
+"-10"
+],
+[
+"behavioral",
+"-6"
+],
+[
+"behavioral",
+"-4"
+],
+[
+"behavioral",
+"-3"
+],
+[
+"hygiene",
+"-10"
+],
+[
+"hygiene",
+"-6"
+],
+[
+"hygiene",
+"-8"
+],
+[
+"hygiene",
+"-6"
+],
+[
+"hygiene",
+"-5"
+],
+[
+"hygiene",
+"-3"
+]
+],
+"cards": [
+[
+"RTM01",
+"Check-ups, and no vaccines"
+],
+[
+"RTM02",
+"Weigh every week"
+],
+[
+"RTM03",
+"Lungs and sneezing"
+],
+[
+"RTM04",
+"Red tears"
+],
+[
+"RTM05",
+"Lumps, and why spaying helps"
+],
+[
+"RTM06",
+"Diarrhea"
+],
+[
+"RTM07",
+"Older rats"
+],
+[
+"RTM08",
+"Pregnancy and pups"
+],
+[
+"RTM09",
+"Medicines that can harm"
+],
+[
+"RTM10",
+"Keep your family safe"
+],
+[
+"RTM11",
+"Conditions and medicines on file"
+],
+[
+"RTN01",
+"Main food"
+],
+[
+"RTN02",
+"Changing from seeds to pellets"
+],
+[
+"RTN03",
+"Fresh food and treats"
+],
+[
+"RTN04",
+"Weight-loss plan"
+],
+[
+"RTN05",
+"Thin rat"
+],
+[
+"RTN06",
+"Food for older kidneys"
+],
+[
+"RTN07",
+"Water"
+],
+[
+"RTA01",
+"Time out of the cage"
+],
+[
+"RTA02",
+"Cage size and climbing"
+],
+[
+"RTA03",
+"The right wheel"
+],
+[
+"RTA04",
+"Rest plan"
+],
+[
+"RTA05",
+"Heat and dry air"
+],
+[
+"RTB01",
+"Rats need rats"
+],
+[
+"RTB02",
+"When rats fight"
+],
+[
+"RTB03",
+"Fur chewing"
+],
+[
+"RTB04",
+"Handling"
+],
+[
+"RTB05",
+"Games and chews"
+],
+[
+"RTH01",
+"Cage cleaning and ammonia"
+],
+[
+"RTH02",
+"Bedding and floor"
+],
+[
+"RTH03",
+"Skin and mites"
+],
+[
+"RTH04",
+"Tail and nails"
+],
+[
+"RTH05",
+"Teeth, eyes, ears and nose"
+]
+]
+},
+"mouse": {
+"u1": [
+"Breathing fast, hard or noisy",
+"Collapsed or can't stand",
+"Ate something harmful",
+"Not peeing at all",
+"Overheated: panting, limp or stretched out",
+"Something pink sticking out of the bottom",
+"Eye suddenly bulging out, or bulging after an injury",
+"Choking or gagging",
+"Dropped, fell, stepped on, caught in a door or cage, or attacked or bitten",
+"Bleeding",
+"Breathed smoke or fumes",
+"Blood from the nose or mouth (bright red, not red-brown stains)",
+"Maggots or flies on the skin",
+"Trouble giving birth",
+"Bluish gums, feet or tail",
+"Seizure, or losing awareness"
+],
+"other": [
+[
+"Not eating",
+"U2"
+],
+[
+"No droppings",
+"U2"
+],
+[
+"Diarrhea, or a wet or dirty bottom",
+"U2"
+],
+[
+"Swollen or tight belly",
+"U2"
+],
+[
+"Black, tarry or bloody poop",
+"U2"
+],
+[
+"Wound",
+"U2"
+],
+[
+"Drooling, trouble chewing or overgrown teeth",
+"U2"
+],
+[
+"Swollen jaw or face",
+"U2"
+],
+[
+"Retching or dropping chewed food",
+"U2"
+],
+[
+"Sore, red or squinting eye, or a slow bulge",
+"U2"
+],
+[
+"Head tilt",
+"U2"
+],
+[
+"Dragging the back legs",
+"U2"
+],
+[
+"Weak or wobbly, or staring spells",
+"U2"
+],
+[
+"Unusually quiet, hunched or grinding teeth",
+"U2"
+],
+[
+"Straining to pee, or blood in the pee",
+"U2"
+],
+[
+"Coughing",
+"U2"
+],
+[
+"Sneezing, sniffling or a chattering noise",
+"U2"
+],
+[
+"Tight ring or swelling on the tail (ringtail)",
+"U2"
+],
+[
+"Very thin",
+"U2"
+],
+[
+"Eating less",
+"U3"
+],
+[
+"Losing weight",
+"U3"
+],
+[
+"Drinking or peeing more",
+"U3"
+],
+[
+"A lump",
+"U3"
+],
+[
+"Limping, or sore feet",
+"U3"
+],
+[
+"Straining to poop",
+"U3"
+],
+[
+"Mice that fight",
+"U3"
+],
+[
+"Ear or fur mites, or itchy ears",
+"U4"
+],
+[
+"Itching or hair loss",
+"U4"
+],
+[
+"Overweight",
+"U4"
+],
+[
+"Check-up overdue",
+"U4"
+],
+[
+"Pregnant, or might be",
+"U4"
+],
+[
+"Pregnant for more than 21 days",
+"U2"
+],
+[
+"Male and female together",
+"U3"
+],
+[
+"Wire floor or wire wheel",
+"U5"
+],
+[
+"Unsafe bedding",
+"U5"
+],
+[
+"Water sometimes runs out",
+"U5"
+]
+],
+"points": [
+[
+"medical",
+"-8"
+],
+[
+"medical",
+"-4"
+],
+[
+"medical",
+"-6"
+],
+[
+"nutritional",
+"-15"
+],
+[
+"nutritional",
+"-3"
+],
+[
+"nutritional",
+"-6"
+],
+[
+"nutritional",
+"-5"
+],
+[
+"nutritional",
+"-3"
+],
+[
+"nutritional",
+"-12"
+],
+[
+"activity",
+"-8"
+],
+[
+"activity",
+"-6"
+],
+[
+"behavioral",
+"-14"
+],
+[
+"behavioral",
+"-10"
+],
+[
+"behavioral",
+"-8"
+],
+[
+"behavioral",
+"-6"
+],
+[
+"behavioral",
+"-4"
+],
+[
+"behavioral",
+"-5"
+],
+[
+"behavioral",
+"-3"
+],
+[
+"hygiene",
+"-8"
+],
+[
+"hygiene",
+"-8"
+],
+[
+"hygiene",
+"-5"
+],
+[
+"hygiene",
+"-5"
+],
+[
+"hygiene",
+"-3"
+]
+],
+"cards": [
+[
+"MSM01",
+"Check-ups, and no vaccines"
+],
+[
+"MSM02",
+"Weigh every week"
+],
+[
+"MSM03",
+"Sneezing and chattering"
+],
+[
+"MSM04",
+"Lumps"
+],
+[
+"MSM05",
+"Diarrhea"
+],
+[
+"MSM06",
+"Older mice"
+],
+[
+"MSM07",
+"Pregnancy and pups"
+],
+[
+"MSM08",
+"Medicines that can harm"
+],
+[
+"MSM09",
+"Keep your family safe"
+],
+[
+"MSM10",
+"Conditions and medicines on file"
+],
+[
+"MSN01",
+"Main food"
+],
+[
+"MSN02",
+"Changing from seeds to pellets"
+],
+[
+"MSN03",
+"Fresh food and treats"
+],
+[
+"MSN04",
+"Weight-loss plan"
+],
+[
+"MSN05",
+"Thin mouse"
+],
+[
+"MSN06",
+"Water, every day"
+],
+[
+"MSA01",
+"Room to run"
+],
+[
+"MSA02",
+"The right wheel"
+],
+[
+"MSA03",
+"Rest plan"
+],
+[
+"MSA04",
+"Heat, cold and drafts"
+],
+[
+"MSB01",
+"Company: females, males and mixed groups"
+],
+[
+"MSB02",
+"When mice fight"
+],
+[
+"MSB03",
+"Fur chewing"
+],
+[
+"MSB04",
+"Nests, tunnels and chewing"
+],
+[
+"MSB05",
+"Handling"
+],
+[
+"MSH01",
+"Cage cleaning"
+],
+[
+"MSH02",
+"Bedding and floor"
+],
+[
+"MSH03",
+"Skin and mites"
+],
+[
+"MSH04",
+"Tail and nails"
+],
+[
+"MSH05",
+"Teeth, eyes, ears and nose"
+]
+]
+},
+"chinchilla": {
+"u1": [
+"Not eating hay or usual food",
+"No droppings, or far fewer than usual",
+"Overheated: panting, limp, not moving, or hot red ears",
+"Swollen or tight belly (bloat)",
+"Breathing fast, hard or with an open mouth",
+"Choking, retching or gagging",
+"Male: penis swollen or stuck out, or a hair ring and trouble peeing",
+"Not peeing, or straining with little or nothing coming out",
+"Bitten by any animal, even if you see no wound",
+"Dropped, fell, crushed, a leg caught in wire, or a broken leg",
+"Collapsed, can't stand, or dragging the back legs",
+"Seizure",
+"Bleeding",
+"Blood from the nose or mouth",
+"Ate something harmful",
+"Breathed smoke or fumes",
+"Something pink sticking out of the bottom",
+"Eye suddenly bulging out, or bulging after an injury",
+"Maggots or flies on the skin",
+"Trouble giving birth, or pregnant and eating less or weak"
+],
+"other": [
+[
+"Eating less, or smaller droppings",
+"U2"
+],
+[
+"Drooling, a wet chin or front feet, pawing at the mouth, or dropping food",
+"U2"
+],
+[
+"Swollen jaw or face",
+"U2"
+],
+[
+"Diarrhea, or a wet or dirty bottom",
+"U2"
+],
+[
+"Watery, sore or squinting eye, or a slow bulge",
+"U2"
+],
+[
+"Runny nose, sneezing or coughing",
+"U2"
+],
+[
+"Unusually quiet or hunched",
+"U2"
+],
+[
+"Limping",
+"U2"
+],
+[
+"Sore feet",
+"U2"
+],
+[
+"Head tilt, weak or wobbly, or staring spells",
+"U2"
+],
+[
+"Male: ring of fur around the penis, but peeing normally",
+"U2"
+],
+[
+"Discharge from the vulva, or a swollen lower belly in a female",
+"U2"
+],
+[
+"Straining to pee, or blood in the pee",
+"U2"
+],
+[
+"Straining to poop",
+"U2"
+],
+[
+"Black or bloody poop",
+"U2"
+],
+[
+"Wound",
+"U2"
+],
+[
+"Very thin",
+"U2"
+],
+[
+"Losing weight",
+"U3"
+],
+[
+"Drinking or peeing more",
+"U3"
+],
+[
+"A lump",
+"U3"
+],
+[
+"Hair loss, or bald and flaky patches",
+"U3"
+],
+[
+"Chinchillas that fight",
+"U3"
+],
+[
+"Patch of fur came out after handling (fur slip)",
+"U5"
+],
+[
+"Ear or fur mites, or itchy ears",
+"U4"
+],
+[
+"Overweight",
+"U4"
+],
+[
+"Check-up overdue",
+"U4"
+],
+[
+"Pregnant, or might be",
+"U3"
+],
+[
+"Pregnant for more than 118 days",
+"U2"
+],
+[
+"Room too warm",
+"U5"
+],
+[
+"Little or no hay",
+"U5"
+],
+[
+"Exercise ball, or wire wheel or floor",
+"U5"
+]
+],
+"points": [
+[
+"medical",
+"-8"
+],
+[
+"medical",
+"-4"
+],
+[
+"medical",
+"-3"
+],
+[
+"nutritional",
+"-20"
+],
+[
+"nutritional",
+"-10"
+],
+[
+"nutritional",
+"-5"
+],
+[
+"nutritional",
+"-6"
+],
+[
+"nutritional",
+"-8"
+],
+[
+"nutritional",
+"-8"
+],
+[
+"nutritional",
+"-8"
+],
+[
+"activity",
+"-15"
+],
+[
+"activity",
+"-5"
+],
+[
+"activity",
+"-6"
+],
+[
+"activity",
+"-6"
+],
+[
+"behavioral",
+"-14"
+],
+[
+"behavioral",
+"-10"
+],
+[
+"behavioral",
+"-8"
+],
+[
+"behavioral",
+"-6"
+],
+[
+"behavioral",
+"-4"
+],
+[
+"behavioral",
+"-5"
+],
+[
+"hygiene",
+"-10"
+],
+[
+"hygiene",
+"-8"
+],
+[
+"hygiene",
+"-3"
+],
+[
+"hygiene",
+"-8"
+],
+[
+"hygiene",
+"-6"
+],
+[
+"hygiene",
+"-4"
+],
+[
+"hygiene",
+"-4"
+]
+],
+"cards": [
+[
+"CHM01",
+"Check-ups, and no vaccines"
+],
+[
+"CHM02",
+"Weigh every week"
+],
+[
+"CHM03",
+"Not eating: act now"
+],
+[
+"CHM04",
+"Heatstroke"
+],
+[
+"CHM05",
+"Teeth"
+],
+[
+"CHM06",
+"Hair rings"
+],
+[
+"CHM07",
+"Fur slip and bald patches"
+],
+[
+"CHM08",
+"Medicines that can harm"
+],
+[
+"CHM09",
+"Pregnancy and kits"
+],
+[
+"CHM10",
+"Keep your family safe"
+],
+[
+"CHM11",
+"Older chinchillas"
+],
+[
+"CHM12",
+"Conditions and medicines on file"
+],
+[
+"CHN01",
+"Hay first"
+],
+[
+"CHN02",
+"Pellets"
+],
+[
+"CHN03",
+"Greens and treats"
+],
+[
+"CHN04",
+"Foods to never give"
+],
+[
+"CHN05",
+"Weight-loss plan"
+],
+[
+"CHN06",
+"Thin chinchilla"
+],
+[
+"CHN07",
+"Water"
+],
+[
+"CHA01",
+"Room to jump and climb"
+],
+[
+"CHA02",
+"The right wheel, and no balls"
+],
+[
+"CHA03",
+"Rest plan"
+],
+[
+"CHA04",
+"A cool room"
+],
+[
+"CHB01",
+"Company"
+],
+[
+"CHB02",
+"When chinchillas fight"
+],
+[
+"CHB03",
+"Fur chewing"
+],
+[
+"CHB04",
+"Hiding and safe chewing"
+],
+[
+"CHB05",
+"Handling"
+],
+[
+"CHH01",
+"Dust baths"
+],
+[
+"CHH02",
+"Cage cleaning"
+],
+[
+"CHH03",
+"Bedding and floor"
+],
+[
+"CHH04",
+"Feet and nails"
+],
+[
+"CHH05",
+"Eyes, ears and nose"
+]
+]
+}
+}

@@ -1,0 +1,18 @@
+{
+ "species": "Rat",
+ "pet_name": "Biscuit",
+ "owner_name": "Sample owner",
+ "breed": "Not sure",
+ "age": {
+  "years": 1,
+  "months": 8
+ },
+ "sex": "Male",
+ "spay_neuter": "Not Spayed / Neutered",
+ "weight_unit": "grams",
+ "weight_value": 480,
+ "concerns": [
+  "Breathing fast, hard or noisy"
+ ],
+ "concerns_other": "He is gasping since this morning"
+}

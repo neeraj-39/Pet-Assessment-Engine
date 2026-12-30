@@ -5,7 +5,7 @@ from . import food_lookup, inputs, mapping, urgency
 
 # The animal is picked at the start of run(). These four names are swapped to the cat versions for a cat (engine/cat/*).
 _DOG = dict(food_lookup=food_lookup, inputs=inputs, mapping=mapping, urgency=urgency)
-ANIMALS = ["Dog", "Cat", "Horse", "Rabbit", "Guinea pig", "Hamster", "Bird", "Fish"]
+ANIMALS = ["Dog", "Cat", "Horse", "Rabbit", "Guinea pig", "Hamster", "Bird", "Fish", "Ferret", "Gerbil", "Rat", "Mouse", "Chinchilla"]
 
 
 def _use(species):
@@ -14,7 +14,7 @@ def _use(species):
     if species == "Cat":
         from .cat import food_lookup as f, inputs as i, mapping as m, urgency as u
         food_lookup, inputs, mapping, urgency = f, i, m, u
-    elif species in ("Horse", "Rabbit", "Guinea pig", "Hamster", "Bird", "Fish"):
+    elif species in ("Horse", "Rabbit", "Guinea pig", "Hamster", "Bird", "Fish", "Ferret", "Gerbil", "Rat", "Mouse", "Chinchilla"):
         food_lookup, inputs, mapping, urgency = (importlib.import_module(f".{species.lower().replace(' ', '_')}.{k}", __package__) for k in ("food_lookup", "inputs", "mapping", "urgency"))
     else:
         food_lookup, inputs, mapping, urgency = (_DOG[k] for k in ("food_lookup", "inputs", "mapping", "urgency"))

@@ -1,0 +1,18 @@
+{
+ "species": "Chinchilla",
+ "pet_name": "Storm",
+ "owner_name": "Sample owner",
+ "breed": "Pet chinchilla (long-tailed)",
+ "age": {
+  "years": 4,
+  "months": 0
+ },
+ "sex": "Male",
+ "spay_neuter": "Not Spayed / Neutered",
+ "weight_unit": "grams",
+ "weight_value": 560,
+ "concerns": [
+  "Not eating hay or usual food"
+ ],
+ "concerns_other": "No poop since last night"
+}

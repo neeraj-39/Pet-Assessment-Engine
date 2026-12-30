@@ -1,6 +1,6 @@
 """Run the dog engine on changed answers and pull out what we compare."""
 import copy, functools, json, os, re
-from engine import mapping, report, rubric, scorecard
+from engine.dog import mapping, report, rubric, scorecard
 from ..common import ROOT
 
 def _keep_in_memory(module, name):
@@ -28,7 +28,7 @@ def load(path):
 
 
 def milo():
-    return load(os.path.join(ROOT, "examples", "milo-answers.json"))
+    return load(os.path.join(ROOT, "examples", "dog", "milo-answers.json"))
 
 
 def ayden():
@@ -134,7 +134,7 @@ class Run:
 
 
 def penalties(r, s):
-    """Points lost in each area, by reason. Mirrors engine/rubric.py, so each score change can be traced to a reason."""
+    """Points lost in each area, by reason. Mirrors engine/dog/rubric.py, so each score change can be traced to a reason."""
     areas = s["areas"]
     out = {k: {} for k in areas}
 

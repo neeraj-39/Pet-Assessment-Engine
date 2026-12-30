@@ -1,5 +1,5 @@
 """Section layout of the bird Health Scorecard: same order as the cat and horse reports. REQUIRED sections must be on every bird report."""
-from ..exotic.core import card, close, pairs, table, told, weight_text, _list
+from ..shared.core import card, close, pairs, table, told, weight_text, _list
 
 REQUIRED = {
     "top": ["Before you read this report", "Overall Care Score", "What's pulling the score down", "Have a specific health question about your bird?"],

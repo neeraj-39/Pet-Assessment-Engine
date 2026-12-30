@@ -1,6 +1,6 @@
 """Guinea pig advice rules. Ids: GM medical, GN nutritional, GA activity, GB behavioral, GH hygiene. GP12 = Spencera proposal, no outside source. GP16 = Dr. Anil's review of v1.0."""
-from ..exotic import small
-from ..exotic.core import R, cups, rule_table
+from ..shared import small
+from ..shared.core import R, cups, rule_table
 
 RULES, rule = rule_table()
 

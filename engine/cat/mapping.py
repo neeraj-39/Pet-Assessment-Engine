@@ -1,10 +1,10 @@
 """Cat: app answers -> breed profile -> rubric answers.
 
-The cat counterpart of engine/mapping.py. Generic helpers (age, weight, units, diets) are reused from the dog module.
+The cat counterpart of engine/dog/mapping.py. Generic helpers (age, weight, units, diets) are reused from the dog module.
 Every constant marked VALIDATE is DRAFT until the clinical team signs it off (Cat Clinical Review v1.2).
 """
 import csv, os, re
-from .. import mapping as dog
+from ..dog import mapping as dog
 
 DATA = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data")
 KG_TO_LB, GRAMS_PER_OZ = dog.KG_TO_LB, dog.GRAMS_PER_OZ

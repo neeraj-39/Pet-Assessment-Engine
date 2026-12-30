@@ -1,4 +1,4 @@
-"""Cat care plan. Same cards as the dog care plan (engine/careplan.py), with cat content.
+"""Cat care plan. Same cards as the dog care plan (engine/dog/careplan.py), with cat content.
 
 Each panel is a card with a table of (item, recommendation, note). Rows appear only when their condition holds for this cat.
 All rows are DRAFT, pending vet review (shown with a red dot). Source ids refer to the cat Reference Library (C01 onwards).

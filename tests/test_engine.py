@@ -1,7 +1,7 @@
 import json, os
-from engine import report, mapping, rules
+from engine.dog import report, mapping, rules
 
-EX = os.path.join(os.path.dirname(__file__), "..", "examples")
+EX = os.path.join(os.path.dirname(__file__), "..", "examples", "dog")
 load = lambda n: json.load(open(os.path.join(EX, n)))
 
 
@@ -98,7 +98,7 @@ def test_ambiguous_and_unknown_food_not_scored(monkeypatch):
 
 def test_web_lookup_is_saved(monkeypatch, tmp_path):
     import shutil
-    from engine import food_lookup
+    from engine.dog import food_lookup
     cat = tmp_path / "food.csv"; shutil.copy(food_lookup.CATALOG, cat)
     monkeypatch.setattr(food_lookup, "CATALOG", str(cat))
     monkeypatch.setattr(food_lookup.mapping, "food_catalog", lambda: list(__import__("csv").DictReader(open(cat))))
@@ -148,7 +148,7 @@ def test_small_dog_joints_and_rounding():
 
 
 def test_free_text_emergencies():
-    from engine import urgency
+    from engine.dog import urgency
     hits = lambda t: [c for c, _ in urgency.text_emergencies(t)]
     assert hits("He is not breathing properly") == ["Breathing fast, hard or noisy"]
     assert hits("she had a seizure this morning") == ["Seizure"]
@@ -173,7 +173,7 @@ def test_prescription_diet_type():
 
 
 # ---------- Reference scorecard layout (Abhishek's "Dog sample health scorecard", 20 Dec 2026) ----------
-from engine import scorecard
+from engine.dog import scorecard
 
 VARIANTS = {
     "milo": {},

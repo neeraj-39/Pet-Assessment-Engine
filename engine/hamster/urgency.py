@@ -2,8 +2,8 @@
 
 The signs and levels come from Dr. Anil Chougule's options review of 21 November 2026 (HS11). HS14 is his review of Small Mammals v1.0 (29 December 2026).
 """
-from .. import urgency as dog
-from ..exotic import core, small
+from ..dog import urgency as dog
+from ..shared import core, small
 
 BANDS, EMERGENCY_HEADLINE, EMERGENCY_MESSAGE, RESUME_NOTE = dog.BANDS, dog.EMERGENCY_HEADLINE, dog.EMERGENCY_MESSAGE, dog.RESUME_NOTE
 OPT = "HS11"

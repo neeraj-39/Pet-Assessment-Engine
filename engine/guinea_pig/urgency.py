@@ -2,8 +2,8 @@
 
 The signs and levels marked GP13 were decided by Dr. Anil Chougule in his options review (21 November 2026), and those marked GP16 in his review of Small Mammals v1.0 (29 December 2026).
 """
-from .. import urgency as dog
-from ..exotic import core, small
+from ..dog import urgency as dog
+from ..shared import core, small
 
 BANDS, EMERGENCY_HEADLINE, EMERGENCY_MESSAGE, RESUME_NOTE = dog.BANDS, dog.EMERGENCY_HEADLINE, dog.EMERGENCY_MESSAGE, dog.RESUME_NOTE
 ON_THE_WAY = [

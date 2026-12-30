@@ -1,6 +1,6 @@
 """Hamster advice rules. Ids: SM medical, SN nutritional, SA activity, SB behavioral, SH hygiene. HS12 = Spencera proposal, no outside source. HS14 = Dr. Anil's review of v1.0."""
-from ..exotic import small
-from ..exotic.core import R, rule_table
+from ..shared import small
+from ..shared.core import R, rule_table
 
 RULES, rule = rule_table()
 

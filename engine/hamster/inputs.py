@@ -2,8 +2,8 @@
 
 The answer lists for food, teeth, eyes, skin and company come from Dr. Anil's options review (21 November 2026) and his review of Small Mammals v1.0 (29 December 2026).
 """
-from ..exotic import small
-from ..exotic.core import F, FIX_OPTIONS, LAST_DONE, fix_label, fix_words, months, older, options, visible  # noqa: F401 (options, visible: used by the shared intake)
+from ..shared import small
+from ..shared.core import F, FIX_OPTIONS, LAST_DONE, fix_label, fix_words, months, older, options, visible  # noqa: F401 (options, visible: used by the shared intake)
 from . import urgency
 
 BCS_LABELS = {"Very thin": "Very thin: spine and hip bones stick out", "Thin": "Thin: spine bumps are easy to feel under a thin cover", "Ideal": "Ideal: spine is easy to feel, and hip bones with light pressure",

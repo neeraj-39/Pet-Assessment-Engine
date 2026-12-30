@@ -4,7 +4,7 @@ Same five bands (U1-U5) and the same rule as dog and cat: the verdict is the mos
 The vet usually comes to the horse, so the owner wording is "Call an emergency vet now".
 Everything here is DRAFT until an equine veterinarian signs it off. Main sources: E04 (UF/IFAS first aid), E09, E11, E12, E13, E15.
 """
-from .. import urgency as dog
+from ..dog import urgency as dog
 
 BANDS = {"U1": "Call an emergency vet now", "U2": "Call your vet today", "U3": "Book a vet visit soon", "U4": "Mention at the next checkup", "U5": "Tip"}
 BAND_MEANING = dog.BAND_MEANING

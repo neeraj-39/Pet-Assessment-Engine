@@ -3,4 +3,5 @@ __pycache__/
 .pytest_cache/
 backup/
 output/
+quality_engine/results/
 ~$*

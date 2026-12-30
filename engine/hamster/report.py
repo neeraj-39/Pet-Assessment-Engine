@@ -1,7 +1,7 @@
-"""Hamster: build the Health Scorecard. The assembly itself is in engine/exotic/core.py."""
+"""Hamster: build the Health Scorecard. The assembly itself is in engine/shared/core.py."""
 import sys
 from .. import render
-from ..exotic import core
+from ..shared import core
 from . import inputs, mapping, rubric, rules, scorecard, urgency  # noqa: F401 (used by core.build)
 
 ANIMAL, LIBRARY = "hamster", "hamster-reference-library.csv"

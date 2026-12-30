@@ -1,4 +1,4 @@
-"""Cat recommendation rules. Same structure as engine/rules.py (dog), with its own list, ids and sources.
+"""Cat recommendation rules. Same structure as engine/dog/rules.py (dog), with its own list, ids and sources.
 
 Each rule: id, area, title, when (plain-English condition, shown in the logic document), fn(c) -> list of paragraphs or None,
 sources (cat Reference Library ids, C01 onwards). Cat rule ids start with C (CM = medical, CN = nutritional, CA = activity,

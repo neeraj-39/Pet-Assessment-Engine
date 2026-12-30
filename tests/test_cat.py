@@ -35,7 +35,7 @@ def test_cat_rule_ids_unique_and_every_rule_has_sources():
 
 def test_cat_library_is_separate_from_dog_library():
     cat = [r["id"] for r in csv.DictReader(open(os.path.join(DATA, "cat-reference-library.csv"), encoding="utf-8"))]
-    dog = [r["id"] for r in csv.DictReader(open(os.path.join(DATA, "..", "..", "data", "reference-library.csv"), encoding="utf-8"))]
+    dog = [r["id"] for r in csv.DictReader(open(os.path.join(DATA, "..", "..", "dog", "data", "reference-library.csv"), encoding="utf-8"))]
     assert all(i.startswith("C") for i in cat) and not set(cat) & set(dog)
     r = build(load("kitty-answers.json"))
     assert all(("read status" in s) for s in r["content"]["sources"])

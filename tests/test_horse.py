@@ -1,7 +1,8 @@
 """Horse engine tests. Run with: python3 -m pytest -q tests   (dog and cat tests are separate; the last group here checks their reports did not change)."""
 import csv, datetime, glob, hashlib, html as h, json, os, random, re, subprocess, sys
 import pytest
-from engine import intake, render, report as dog_report
+from engine import intake, render
+from engine.dog import report as dog_report
 from engine import __main__ as cli
 from engine.cat import report as cat_report
 from engine.horse import inputs, mapping, report, rubric, rules, scorecard, urgency
@@ -370,7 +371,7 @@ def test_command_line_runs_a_horse(tmp_path, monkeypatch, capsys):
 
 # ---------------- content rules ----------------
 def test_rule_ids_are_unique_and_do_not_clash():
-    from engine import rules as dog_rules
+    from engine.dog import rules as dog_rules
     from engine.cat import rules as cat_rules
     ids = [r["id"] for r in rules.RULES]
     assert len(ids) == len(set(ids)) == 59 and not set(ids) & {r["id"] for r in dog_rules.RULES + cat_rules.RULES}
@@ -471,7 +472,7 @@ def test_horses_at_laminitis_risk_get_no_conflicting_advice():
 
 
 # ---------------- dog and cat did not change ----------------
-HASHES = {"coco": "060029da86c84e5e", "milo": "962874cf93de1936", "pugsley": "e18c6c67ae75fcc5", "rex": "d3c9ca71f795586c", "rosie": "1bc25bda9d4124af", "scotty": "c8b50e83bf0e4692", "bella": "dc3f83798db8f7ec", "daisy": "c80fbe00a12c255e",
+HASHES = {"dog/coco": "060029da86c84e5e", "dog/milo": "962874cf93de1936", "dog/pugsley": "e18c6c67ae75fcc5", "dog/rex": "d3c9ca71f795586c", "dog/rosie": "1bc25bda9d4124af", "dog/scotty": "c8b50e83bf0e4692", "dog/bella": "dc3f83798db8f7ec", "dog/daisy": "c80fbe00a12c255e",
           "cat/kitty": "6da02bc57eae36cf", "cat/luna": "e83e36d5d3895dd9", "cat/mochi": "5395903d45814215", "cat/oliver": "e1d5130e1396e79c", "cat/simba": "36e824078dddc87b", "cat/tom": "fcdc01cd21df5455", "cat/nala": "f5450842e21c7e38", "cat/willow": "968959083ee6b345"}
 
 

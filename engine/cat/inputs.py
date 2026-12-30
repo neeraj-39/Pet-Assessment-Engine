@@ -1,6 +1,6 @@
 """Input fields for the Pet Parent App health assessment, Animal type: Cat.
 
-The cat counterpart of engine/inputs.py. Same four screens (Step 1-4) and the same field format:
+The cat counterpart of engine/dog/inputs.py. Same four screens (Step 1-4) and the same field format:
   id, step, section, label, type, options, required, show_if(answers)->bool, source, help, min, max
 Types: text, textlist, single, multi, number, age, weight, breed, food_product
 Source "Kitty sample" = the Kitty sample scorecard; "Proposed" = added by us and not reviewed by a veterinarian yet.

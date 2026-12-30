@@ -1,6 +1,6 @@
 """Hamster: app answers -> profile -> rubric answers. Constants marked VALIDATE are DRAFT."""
 import os
-from ..exotic import core
+from ..shared import core
 
 DATA = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data")
 STAGES = [("Pup", 0), ("Young", 1), ("Adult", 3), ("Senior", 18)]          # VALIDATE: senior from 18 months. HS02 and HS05 give no age for "older"

@@ -1,5 +1,5 @@
 """Draft points for reptiles. ALL numbers are Spencera proposals pending vet review; there is no sample scorecard to calibrate to."""
-from ..exotic import core
+from ..shared import core
 
 PENALTIES = [
     ("medical", "exam", 8, "check-up overdue", lambda r: r["exam_months"] > 12),

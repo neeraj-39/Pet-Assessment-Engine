@@ -8,7 +8,7 @@ Area = peer benchmark minus penalties (floor 0). Missing area (None) is dropped 
 Weights, peers and bands are the same as the dog scorecard; the penalties are cat-specific.
 """
 import json, sys
-from .. import rubric as dog
+from ..dog import rubric as dog
 
 WEIGHTS, PEER, BANDS = dog.WEIGHTS, dog.PEER, dog.BANDS
 band, rnd, r10 = dog.band, dog.rnd, dog.r10

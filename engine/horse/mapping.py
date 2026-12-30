@@ -1,9 +1,9 @@
 """Horse: app answers -> breed profile -> rubric answers.
 
-The horse counterpart of engine/mapping.py. Every constant marked VALIDATE is DRAFT until an equine veterinarian signs it off.
+The horse counterpart of engine/dog/mapping.py. Every constant marked VALIDATE is DRAFT until an equine veterinarian signs it off.
 """
 import csv, os
-from .. import mapping as dog
+from ..dog import mapping as dog
 from . import food_lookup, inputs
 
 DATA = food_lookup.DATA

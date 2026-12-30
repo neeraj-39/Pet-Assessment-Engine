@@ -1,23 +1,19 @@
 """Interactive intake: asks every visible field in screen order, with cascades and validation.
 Press Enter to skip an optional field. Type 'back' is not supported; re-run to change answers."""
 import importlib
-from . import food_lookup, inputs, mapping, urgency
+from .dog import food_lookup, inputs, mapping, urgency
 
-# The animal is picked at the start of run(). These four names are swapped to the cat versions for a cat (engine/cat/*).
-_DOG = dict(food_lookup=food_lookup, inputs=inputs, mapping=mapping, urgency=urgency)
+# The animal is picked at the start of run(). _use() points these four names at the modules of that animal (engine/<animal>/).
 ANIMALS = ["Dog", "Cat", "Horse", "Rabbit", "Guinea pig", "Hamster", "Bird", "Fish", "Ferret", "Gerbil", "Rat", "Mouse", "Chinchilla", "Reptile"]
+OWN_FOOD_LOOKUP = ("Dog", "Cat", "Horse")   # the other animals have no food catalog yet and share engine/shared/food_lookup.py
 
 
 def _use(species):
     """Point the module-level helpers at the modules of the chosen animal."""
     global food_lookup, inputs, mapping, urgency
-    if species == "Cat":
-        from .cat import food_lookup as f, inputs as i, mapping as m, urgency as u
-        food_lookup, inputs, mapping, urgency = f, i, m, u
-    elif species in ("Horse", "Rabbit", "Guinea pig", "Hamster", "Bird", "Fish", "Ferret", "Gerbil", "Rat", "Mouse", "Chinchilla", "Reptile"):
-        food_lookup, inputs, mapping, urgency = (importlib.import_module(f".{species.lower().replace(' ', '_')}.{k}", __package__) for k in ("food_lookup", "inputs", "mapping", "urgency"))
-    else:
-        food_lookup, inputs, mapping, urgency = (_DOG[k] for k in ("food_lookup", "inputs", "mapping", "urgency"))
+    folder = species.lower().replace(" ", "_")
+    inputs, mapping, urgency = (importlib.import_module(f".{folder}.{k}", __package__) for k in ("inputs", "mapping", "urgency"))
+    food_lookup = importlib.import_module(f".{folder if species in OWN_FOOD_LOOKUP else 'shared'}.food_lookup", __package__)
 
 
 _EOF = False   # set when the input ends, so a required question stops with an error instead of asking forever

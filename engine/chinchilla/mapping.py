@@ -1,5 +1,5 @@
 """Chinchilla: app answers -> profile -> rubric answers. Logic document: Clinical Review Small Mammals 2 v1.0, sections 3 and 4. Numbers marked VALIDATE are proposals."""
-from ..exotic import core, pocket
+from ..shared import core, pocket
 
 DATA = pocket.data_dir(__file__)
 STAGES = [("Kit", 0), ("Young", 2), ("Adult", 8), ("Senior", 108)]                  # CH06; VALIDATE: senior from 9 years

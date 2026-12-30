@@ -2,7 +2,7 @@
 
 The minutes and the peer change are TEST VALUES. They only show how far each fix could move the score. Real values need a US source and Dr. Anil's approval.
 """
-from engine import rubric
+from engine.dog import rubric
 from . import runs
 
 TEST_TARGETS = (60, 45, 30, 20)

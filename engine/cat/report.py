@@ -1,6 +1,6 @@
 """Cat: build the Health Scorecard (Output format) from app answers: profile -> rubric -> rules -> render.
 
-The cat counterpart of engine/report.py. build() and aborted() return the same dict, with content["animal"] = "cat",
+The cat counterpart of engine/dog/report.py. build() and aborted() return the same dict, with content["animal"] = "cat",
 so the shared renderer (engine/render.py) prints cat wording.
 """
 import csv, datetime, os, re
@@ -8,7 +8,7 @@ from .. import render
 from . import careplan, food_lookup, mapping, rubric, rules, scorecard, urgency
 
 AREAS = ["medical", "nutritional", "activity", "behavioral", "hygiene"]
-from ..report import COLLAPSE_AREAS   # the five long sections start closed on screen; printing and PDFs show everything (same switch as the dog report)
+from ..dog.report import COLLAPSE_AREAS   # the five long sections start closed on screen; printing and PDFs show everything (same switch as the dog report)
 # Cat reference-library rows printed in every cat report because fixed text relies on them (draft: Dr. Anil to confirm before launch)
 ALWAYS_SOURCES = ["C01", "C02", "C03", "C04", "C07", "C08", "C09", "C10", "C15", "C16", "C17", "C18", "C22"]
 

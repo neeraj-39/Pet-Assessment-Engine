@@ -1,6 +1,6 @@
 """Rabbit advice rules. Ids: LM medical, LN nutritional, LA activity, LB behavioral, LH hygiene. RB13 = Spencera proposal, no outside source. RB17 = Dr. Anil's review of v1.0."""
-from ..exotic import small
-from ..exotic.core import R, cups, rule_table
+from ..shared import small
+from ..shared.core import R, cups, rule_table
 
 RULES, rule = rule_table()
 

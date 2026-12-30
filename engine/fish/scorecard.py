@@ -1,5 +1,5 @@
 """Section layout of the fish Health Scorecard: same order as the other animals. Activity covers room to swim, and hygiene covers the water. REQUIRED sections must be on every fish report."""
-from ..exotic.core import card, close, pairs, table, told, _list
+from ..shared.core import card, close, pairs, table, told, _list
 from . import mapping
 
 REQUIRED = {

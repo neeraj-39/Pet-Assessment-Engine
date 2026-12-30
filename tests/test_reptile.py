@@ -3,7 +3,7 @@ import datetime, html as h, json, os, random, re
 import pytest
 from engine import intake
 from engine import __main__ as cli
-from engine.exotic import core
+from engine.shared import core
 from engine.reptile import inputs, mapping, report, rubric, rules, scorecard, urgency
 
 ROOT = os.path.join(os.path.dirname(__file__), "..")

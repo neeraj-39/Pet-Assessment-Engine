@@ -2,8 +2,8 @@
 
 Logic document: Clinical Review Small Mammals 2 v1.0, section 1. Answer lists start from Dr. Anil's rabbit, guinea pig and hamster lists.
 """
-from ..exotic import pocket, small
-from ..exotic.core import F, FIX_OPTIONS, fix_label, fix_words, options, visible  # noqa: F401 (options, visible: used by the shared intake)
+from ..shared import pocket, small
+from ..shared.core import F, FIX_OPTIONS, fix_label, fix_words, options, visible  # noqa: F401 (options, visible: used by the shared intake)
 from . import urgency
 
 P, C, D, H = "Pet profile", "Concerns today", "Feeding, space and exercise", "Health background"

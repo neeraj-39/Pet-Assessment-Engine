@@ -1,5 +1,5 @@
 """Reptile advice rules. Ids: RM medical, RN nutritional, RA activity (space), RB behavioral, RH hygiene (heat, light and cleaning). RP30 = Spencera proposal, no outside source. All DRAFT."""
-from ..exotic.core import R, rule_table
+from ..shared.core import R, rule_table
 from . import mapping
 
 RULES, rule = rule_table()

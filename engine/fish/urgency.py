@@ -1,7 +1,7 @@
 """Urgency signs and findings for pet fish. DRAFT until a vet signs it off.
 Bands are shared with the other animals. U1 wording is different: help starts at the tank, because moving a fish can harm it and the water is often the cause."""
-from .. import urgency as dog
-from ..exotic import core
+from ..dog import urgency as dog
+from ..shared import core
 
 BANDS = dict(dog.BANDS, U1="Act now, and call a fish vet")
 EMERGENCY_HEADLINE = "{name} needs help now"

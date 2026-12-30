@@ -1,13 +1,13 @@
 """Section layout of the cat Health Scorecard, matched to the Kitty sample scorecard ("Kitty_cat_sample_health_scorecard.docx").
 
-Same order and structure as the dog scorecard (engine/scorecard.py):
+Same order and structure as the dog scorecard (engine/dog/scorecard.py):
   intro -> What you told us -> Why -> fixed cards and tables -> extra rule cards -> Something specific going on?
   -> Make it easier on you -> Spencera training videos / Our Trusted & Recommended Brands.
 Wording is reused from cat/rules.py where a card has a matching rule, so the personal advice stays in one place.
 Fixed sections that must never disappear are listed in REQUIRED (tests check them against every cat sample report).
 """
 import csv, os
-from .. import scorecard as dog
+from ..dog import scorecard as dog
 from . import careplan, mapping
 
 REQUIRED = {

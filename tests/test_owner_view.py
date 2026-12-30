@@ -4,14 +4,13 @@ import datetime, glob, html, importlib, inspect, json, os, re
 import pytest
 
 ROOT = os.path.join(os.path.dirname(__file__), "..", "examples")
-FILES = sorted(glob.glob(ROOT + "/*.json") + glob.glob(ROOT + "/*/*.json"))
+FILES = sorted(glob.glob(ROOT + "/*/*.json"))
 LEVEL = {"U1": "High", "U2": "High", "U3": "Medium", "U4": "Low", "U5": "Low"}
 
 
 def run(path, **over):
     sp = os.path.basename(os.path.dirname(path))
-    sp = "dog" if sp == "examples" else sp
-    m = importlib.import_module("engine.report" if sp == "dog" else f"engine.{sp.replace('-', '_')}.report")
+    m = importlib.import_module(f"engine.{sp.replace('-', '_')}.report")
     kw = {"allow_web": False} if "allow_web" in inspect.signature(m.build).parameters else {}
     r = m.build(dict(json.load(open(path, encoding="utf-8")), **over), now=datetime.datetime(2026, 12, 30, 16), **kw)
     return r, m.to_html(r)
@@ -38,7 +37,7 @@ def test_owner_view(path):
 
 
 def test_urgent_signs_are_never_folded_away():
-    dog = os.path.join(ROOT, "milo-answers.json")
+    dog = os.path.join(ROOT, "dog", "milo-answers.json")
     for over, opened in (({"concerns": ["Limping"]}, True), ({}, False)):
         r, h = run(dog, sample=False, **over)
         assert r["content"]["collapsible"] and not r["content"]["pet"].get("sample")

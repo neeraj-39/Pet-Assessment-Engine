@@ -1,5 +1,5 @@
 """Points for hamsters. Spencera proposals; Dr. Anil found the points reasonable (December 2026). There is no sample scorecard to calibrate to."""
-from ..exotic import core
+from ..shared import core
 from .mapping import CAGE_SQIN, FOOD_G
 
 PENALTIES = [

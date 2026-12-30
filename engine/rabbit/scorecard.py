@@ -1,6 +1,6 @@
 """Section layout of the rabbit Health Scorecard: same order as the cat and horse reports. REQUIRED sections must be on every rabbit report."""
-from ..exotic import small
-from ..exotic.core import R, card, close, cups, pairs, table, told, weight_text, _list
+from ..shared import small
+from ..shared.core import R, card, close, cups, pairs, table, told, weight_text, _list
 
 REQUIRED = {
     "top": ["Before you read this report", "Overall Care Score", "What's pulling the score down", "Have a specific health question about your rabbit?"],

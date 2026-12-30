@@ -1,5 +1,5 @@
 """Rat: app answers -> profile -> rubric answers. Logic document: Clinical Review Small Mammals 2 v1.0, sections 3 and 4. Numbers marked VALIDATE are proposals."""
-from ..exotic import core, pocket
+from ..shared import core, pocket
 
 DATA = pocket.data_dir(__file__)
 STAGES = [("Pup", 0), ("Young", 1), ("Adult", 3), ("Senior", 20)]                   # VALIDATE: senior from 20 months

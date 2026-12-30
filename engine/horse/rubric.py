@@ -7,7 +7,7 @@ Weights, peers and bands are the same as dog and cat; the penalties are horse-sp
 Horse-only rule: when any area is under 50, the overall label can't be better than "Needs attention". The number does not change.
 """
 import json, sys
-from .. import rubric as dog
+from ..dog import rubric as dog
 
 WEIGHTS, PEER, BANDS = dog.WEIGHTS, dog.PEER, dog.BANDS
 band, rnd = dog.band, dog.rnd

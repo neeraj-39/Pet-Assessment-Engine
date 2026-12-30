@@ -1,5 +1,5 @@
 """Points for rabbits. Spencera proposals; Dr. Anil found the points reasonable (December 2026). There is no sample scorecard to calibrate to."""
-from ..exotic import core
+from ..shared import core
 
 PENALTIES = [
     ("medical", "vaccine", 10, "RHDV2 vaccine not confirmed", lambda r: r["no_vaccine"]),

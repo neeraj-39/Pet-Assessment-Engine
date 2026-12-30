@@ -1,5 +1,5 @@
 """Input fields for the Pet Parent App health assessment, Animal type: Fish (home aquarium and pond fish, freshwater and saltwater). United States. Everything is "Proposed" until a vet has reviewed it."""
-from ..exotic.core import F, options, visible  # noqa: F401 (options, visible: used by the shared intake)
+from ..shared.core import F, options, visible  # noqa: F401 (options, visible: used by the shared intake)
 from . import mapping, urgency
 
 BCS_LABELS = {"Thin": "Thin: belly sunken in, or the head looks too big for the body", "Ideal": "Normal: belly gently rounded, smooth sides", "Overweight": "Very round: belly bulges when seen from above or the front", "Not sure": "Not sure"}

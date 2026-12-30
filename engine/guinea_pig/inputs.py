@@ -1,6 +1,6 @@
 """Input fields for the Pet Parent App health assessment, Animal type: Guinea pig. United States. Everything is "Proposed" until a vet has reviewed it."""
-from ..exotic.core import F, FIX_OPTIONS, LAST_DONE, fix_label, fix_words, months, older, options, visible  # noqa: F401 (options, visible: used by the shared intake)
-from ..exotic import small
+from ..shared.core import F, FIX_OPTIONS, LAST_DONE, fix_label, fix_words, months, older, options, visible  # noqa: F401 (options, visible: used by the shared intake)
+from ..shared import small
 from . import urgency
 
 BCS_LABELS = {"Very thin": "Very thin: ribs, hips and spine stand out; the belly is tucked up", "Thin": "Thin: ribs, hips and spine are easy to feel without pressing", "Ideal": "Ideal: hips and spine can be felt but not seen; single ribs can't be felt",

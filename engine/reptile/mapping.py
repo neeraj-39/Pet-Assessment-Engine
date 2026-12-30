@@ -4,7 +4,7 @@ One engine for turtles and tortoises, snakes and lizards. Each kind's numbers (t
 data/reptile-species.csv, and each number names its source there. "Other ..." kinds have no numbers, so their habitat is not judged.
 """
 import os
-from ..exotic import core
+from ..shared import core
 
 DATA = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data")
 FAMILY = {"Aquatic turtle": "turtle", "Box turtle": "turtle", "Tortoise": "turtle", "Snake": "snake", "Lizard": "lizard"}

@@ -1,9 +1,9 @@
 """Dr. Anil's changes to the dog engine: his edits in the Dog v2.1 review and his three guides (22-23 Dec 2026)."""
 import csv, html as h, json, os, re
 import pytest
-from engine import inputs, mapping, report, rubric, scorecard, urgency
+from engine.dog import inputs, mapping, report, rubric, scorecard, urgency
 
-EX = os.path.join(os.path.dirname(__file__), "..", "examples")
+EX = os.path.join(os.path.dirname(__file__), "..", "examples", "dog")
 load = lambda n: json.load(open(os.path.join(EX, n)))
 page = lambda r: re.sub(r"\s+", " ", h.unescape(re.sub(r"<style>.*?</style>|<[^>]+>", " ", report.to_html(r), flags=re.S)))
 
@@ -338,7 +338,7 @@ def test_no_tips_by_sign_and_no_read_status_in_the_dog_report():
 
 
 def test_dog_sources_are_us_or_used_in_the_us():
-    lib = list(csv.DictReader(open(os.path.join(os.path.dirname(__file__), "..", "engine", "data", "reference-library.csv"), encoding="utf-8")))
+    lib = list(csv.DictReader(open(os.path.join(os.path.dirname(__file__), "..", "engine", "dog", "data", "reference-library.csv"), encoding="utf-8")))
     assert len(lib) == 36 and not [r["id"] for r in lib if any(x in r["url"] for x in (".co.uk", ".org.uk", ".ac.uk", ".be", "ca.idexx"))]
 
 

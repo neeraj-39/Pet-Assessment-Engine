@@ -1,6 +1,6 @@
 """Fish: app answers -> profile -> rubric answers. Constants marked VALIDATE are DRAFT."""
 import os
-from ..exotic import core
+from ..shared import core
 
 DATA = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data")
 TEMP = {"Freshwater": (72, 82), "Saltwater": (74, 80)}                       # used when a kind has no range of its own (FS17, FS18, FS22, FS24)

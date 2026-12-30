@@ -1,6 +1,6 @@
 """Input fields for the Pet Parent App health assessment, Animal type: Rabbit. United States. Everything is "Proposed" until a vet has reviewed it."""
-from ..exotic.core import F, FIX_OPTIONS, LAST_DONE, fix_label, fix_words, has, is_, months, older, options, visible  # noqa: F401 (options, visible: used by the shared intake)
-from ..exotic import small
+from ..shared.core import F, FIX_OPTIONS, LAST_DONE, fix_label, fix_words, has, is_, months, older, options, visible  # noqa: F401 (options, visible: used by the shared intake)
+from ..shared import small
 from . import urgency
 
 BCS_LABELS = {"Very thin": "Very thin: hips, ribs and spine feel very sharp; the rump curves in", "Thin": "Thin: hips, ribs and spine are easy to feel with little cover; the rump is flat", "Ideal": "Ideal: bones are easy to feel but rounded, not sharp; no belly bulge",

@@ -3,7 +3,7 @@
 The owner first picks the group (snake, lizard, or turtle or tortoise), then the kind from a list of popular US pets. Every later question,
 and every option list, follows that group: a snake is never asked about calcium powder or its shell, a turtle never about shedding.
 """
-from ..exotic.core import F, LAST_DONE, options, visible  # noqa: F401 (options, visible: used by the shared intake)
+from ..shared.core import F, LAST_DONE, options, visible  # noqa: F401 (options, visible: used by the shared intake)
 from . import mapping, urgency
 
 P, C, D, H = "Pet profile", "Concerns today", "Food, home and heat", "Health background"

@@ -5,10 +5,10 @@ aborts the assessment so the report shows only the emergency message.
 Everything specific to cats is DRAFT until the vet panel signs it off (see the Cat Clinical Review v1.2, section 2). The wider typed-word
 list, the weight rules and the heat, pregnancy and nursing signs were carried over from Dr. Anil's dog review (22-23 Dec 2026) and worded for cats;
 signs marked "Merck" come from the Merck Veterinary Manual table "When to See a Veterinarian".
-Shared wording (bands, emergency message, text-sign matching) is reused from engine/urgency.py so the two animals never drift apart.
+Shared wording (bands, emergency message, text-sign matching) is reused from engine/dog/urgency.py so the two animals never drift apart.
 """
 import re
-from .. import urgency as dog
+from ..dog import urgency as dog
 
 BANDS, BAND_MEANING = dog.BANDS, dog.BAND_MEANING
 ABORT_TITLE, ABORT_STATUS = dog.ABORT_TITLE, dog.ABORT_STATUS

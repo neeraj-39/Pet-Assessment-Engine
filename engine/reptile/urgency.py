@@ -1,7 +1,7 @@
 """Urgency signs and findings for pet reptiles (turtles and tortoises, snakes, lizards). DRAFT until a vet signs it off.
 Bands are shared with the other animals. The signs come from Merck (RP03, RP04) and the vet-reviewed care sheets; which band each sign gets is a Spencera proposal (RP30)."""
-from .. import urgency as dog
-from ..exotic import core
+from ..dog import urgency as dog
+from ..shared import core
 
 BANDS = dict(dog.BANDS, U1="Go to a reptile vet now")
 EMERGENCY_HEADLINE = "{name} needs a vet now"

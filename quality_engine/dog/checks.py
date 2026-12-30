@@ -1,6 +1,6 @@
 """The dog checks. Each function returns result rows. What SHOULD and should NOT change is written next to each comparison."""
 import os
-from engine import mapping, urgency
+from engine.dog import mapping, urgency
 from ..common import BAND_ORDER, KCAL_STEP_LIMIT, OK, SCORE_LIMIT, TOO_LITTLE, TOO_MUCH, WRONG, ROOT, Row
 from . import runs
 from .runs import YOUNG_ADULT, advice, age_text, dog, score_gap
@@ -350,7 +350,7 @@ def check_safety():
     areas = {"medical": 78, "nutritional": 64, "activity": 65, "behavioral": 80, "hygiene": 70}
     out = [Row(c, "Milo", "overall score", 71, m.overall, "Stay 71", OK if m.overall == 71 else WRONG, "" if m.overall == 71 else "engine_changed", 100),
            Row(c, "Milo", "area scores", str(areas), str(m.areas), "Stay the same", OK if m.areas == areas else WRONG, "" if m.areas == areas else "engine_changed", 100)]
-    tests = [m, runs.Run(runs.ayden())] + [runs.Run(runs.load(os.path.join(ROOT, "examples", f))) for f in sorted(os.listdir(os.path.join(ROOT, "examples"))) if f.endswith("-answers.json")]
+    tests = [m, runs.Run(runs.ayden())] + [runs.Run(runs.load(os.path.join(ROOT, "examples", "dog", f))) for f in sorted(os.listdir(os.path.join(ROOT, "examples", "dog"))) if f.endswith("-answers.json")]
     for r in tests + [dog(n, m, 40) for n in SAMPLE_BREEDS for m in (3, 36, 200)]:
         if not r.aborted:
             good = r.mirror_ok()

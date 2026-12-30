@@ -1,11 +1,11 @@
 """Cat: find calories and the AAFCO life stage from the food brand and exact product name.
 
-Same order as the dog lookup (engine/food_lookup.py): 1) the cat food catalog (engine/cat/data/cat-food-catalog.csv);
+Same order as the dog lookup (engine/dog/food_lookup.py): 1) the cat food catalog (engine/cat/data/cat-food-catalog.csv);
 2) a web lookup by Claude with web search, when ANTHROPIC_API_KEY is set (a web result is saved to the cat catalog with its source link);
 3) nothing found: feeding is not scored. Cat and dog catalogs are separate files so a lookup for one never touches the other.
 """
 import csv, datetime, json, os, re, urllib.request
-from .. import food_lookup as dog
+from ..dog import food_lookup as dog
 from . import mapping
 
 CATALOG = os.path.join(mapping.DATA, "cat-food-catalog.csv")

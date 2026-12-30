@@ -1,6 +1,7 @@
 """Pregnancy and food-question order, dog and cat (22 Dec 2026 questionnaire). Run with: python3 -m pytest -q"""
 import json, os, re, html as h
-from engine import inputs as dog_in, intake, report as dog_report, render
+from engine import intake, render
+from engine.dog import inputs as dog_in, report as dog_report
 from engine.cat import inputs as cat_in, report as cat_report
 
 EX = os.path.join(os.path.dirname(__file__), "..", "examples")
@@ -50,7 +51,7 @@ def _areas(r):
 
 
 def test_pregnant_dog_activity_is_not_scored_and_advice_changes():
-    a = load("scotty-answers.json")
+    a = load("dog", "scotty-answers.json")
     r = dog_report.build(a, allow_web=False)
     assert "activity" not in _areas(r) and r["scores"]["overall"] > 0
     assert {"M15", "N09", "A06", "B07", "H08"} <= set(r["rules_fired"]) and "A01" not in r["rules_fired"]
@@ -77,7 +78,7 @@ def test_pregnant_cat_activity_is_not_scored_and_advice_changes():
 
 
 def test_growth_food_is_not_a_mismatch_for_pregnant_and_nursing_females():
-    from engine import mapping as dm
+    from engine.dog import mapping as dm
     from engine.cat import mapping as cm
     for m, ans in ((dm, "Nursing puppies"), (cm, "Nursing kittens")):
         a = {"food_life_stage": "Growth", "pregnant": ans}
@@ -86,6 +87,6 @@ def test_growth_food_is_not_a_mismatch_for_pregnant_and_nursing_females():
 
 
 def test_body_condition_is_not_penalised_while_pregnant():
-    from engine import rubric
+    from engine.dog import rubric
     assert rubric.nutritional({"bcs": 8, "repro": "pregnant"}) == 0
     assert rubric.nutritional({"bcs": 8}) > 0

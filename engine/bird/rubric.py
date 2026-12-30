@@ -1,5 +1,5 @@
 """Points for birds. ALL numbers are Spencera proposals. Dr. Anil changed none of them in his review (30 December 2026); there is no sample scorecard to calibrate to."""
-from ..exotic import core
+from ..shared import core
 from .mapping import OUT_TARGET
 
 PENALTIES = [

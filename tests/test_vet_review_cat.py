@@ -1,7 +1,7 @@
 """The dog changes from Dr. Anil's review, carried over to cats (23 Dec 2026), and the "in-person or tele-advisory" wording for both animals."""
 import csv, glob, html as h, json, os, re
 import pytest
-from engine import mapping as dog_mapping, report as dog_report, urgency as dog_urgency
+from engine.dog import mapping as dog_mapping, report as dog_report, urgency as dog_urgency
 from engine.cat import inputs, mapping, report, rubric, rules, scorecard, urgency
 
 HERE = os.path.dirname(__file__)
@@ -35,14 +35,14 @@ def test_u2_offers_both_kinds_of_vet_and_u1_does_not():
 
 def test_every_same_day_sentence_in_the_code_offers_both():
     root = os.path.join(HERE, "..", "engine")
-    for f in glob.glob(os.path.join(root, "*.py")) + glob.glob(os.path.join(root, "cat", "*.py")):
+    for f in glob.glob(os.path.join(root, "*.py")) + glob.glob(os.path.join(root, "dog", "*.py")) + glob.glob(os.path.join(root, "cat", "*.py")):
         s = open(f, encoding="utf-8").read()
         for m in re.finditer(r"(?i)see (?:a|your) vet today|needs a vet \*\*today", s):
             assert s[m.end():].startswith(" " + TELE), (f, s[m.start():m.end() + 40])
 
 
 def test_emergency_page_never_mentions_tele_advisory():
-    dog = json.load(open(os.path.join(HERE, "..", "examples", "milo-answers.json")))
+    dog = json.load(open(os.path.join(HERE, "..", "examples", "dog", "milo-answers.json")))
     dog["concerns"] = ["Seizure"]
     for html in (dog_report.to_html(dog_report.build(dog, allow_web=False)), report.to_html(build(cat("tom")))):
         assert "tele" not in re.sub(r"<style>.*?</style>", "", html, flags=re.S).lower()

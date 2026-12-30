@@ -1,5 +1,5 @@
 """Bird advice rules. Ids: VM medical, VN nutritional, VA activity, VB behavioral, VH hygiene. BD18 = Spencera proposal, no outside source. BD31 = Dr. Anil's review of v1.1."""
-from ..exotic.core import R, rule_table
+from ..shared.core import R, rule_table
 
 RULES, rule = rule_table()
 

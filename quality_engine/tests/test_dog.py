@@ -2,7 +2,7 @@
 Each test breaks (or fixes) a copy of one engine rule in memory and checks that the quality engine notices. No file is changed."""
 import unittest
 from unittest import mock
-from engine import mapping, report, rubric, urgency
+from engine.dog import mapping, report, rubric, urgency
 from quality_engine.dog import checks, fixes, runs
 
 

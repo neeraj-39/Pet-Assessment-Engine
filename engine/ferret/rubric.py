@@ -1,8 +1,8 @@
 """Draft points for the ferret engine. ALL numbers are Spencera proposals pending vet review (Clinical Review Small Mammals 2 v1.0, section 5)."""
-from ..exotic import core, pocket
+from ..shared import core, pocket
 from .mapping import OUT_HOURS
 
-# (area, answer flag in mapping.rubric_answers, points lost, reason in the report). Body condition points are shared: see BCS_PEN in engine/exotic/core.py
+# (area, answer flag in mapping.rubric_answers, points lost, reason in the report). Body condition points are shared: see BCS_PEN in engine/shared/core.py
 POINTS = [
     ("medical", "vaccine", 10, "rabies or distemper vaccine overdue or never given"),
     ("medical", "exam", 8, "check-up overdue"),

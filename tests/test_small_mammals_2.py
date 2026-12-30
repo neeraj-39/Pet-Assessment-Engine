@@ -6,7 +6,7 @@ import collections, datetime, html as h, importlib, json, os, random, re
 import pytest
 from engine import intake
 from engine import __main__ as cli
-from engine.exotic import core
+from engine.shared import core
 
 ROOT = os.path.join(os.path.dirname(__file__), "..")
 NOW = datetime.datetime(2026, 12, 30, 9, 0)

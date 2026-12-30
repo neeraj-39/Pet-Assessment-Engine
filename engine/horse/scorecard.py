@@ -5,7 +5,7 @@
 Every card, table and feature carries a "sources" list (horse Reference Library ids). report.py collects them, and a test fails if one is missing.
 Sections in REQUIRED must be on every horse report.
 """
-from .. import scorecard as dog
+from ..dog import scorecard as dog
 from . import mapping, rules, urgency
 
 REQUIRED = {

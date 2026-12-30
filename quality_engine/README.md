@@ -20,5 +20,5 @@ On Windows, use `python` instead of `python3`. The name has an underscore becaus
 | common.py | Verdicts and testing limits (score 2 points, calories 20%) |
 
 Exit code 1 means a safety problem: a missed emergency, a softer warning for an old dog, or changed engine scoring.
-If the scoring in engine/rubric.py is changed on purpose, update `penalties` in dog/runs.py and the Milo numbers in dog/checks.py.
+If the scoring in engine/dog/rubric.py is changed on purpose, update `penalties` in dog/runs.py and the Milo numbers in dog/checks.py.
 Cats come next, in their own cat/ folder with their own rules.

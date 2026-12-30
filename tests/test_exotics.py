@@ -1,9 +1,10 @@
 """Rabbit, guinea pig, hamster and bird engine tests, plus a check that horse reports did not change. Run with: python3 -m pytest -q tests"""
 import csv, datetime, hashlib, html as h, importlib, json, os, random, re
 import pytest
-from engine import intake, report as dog_report
+from engine import intake
+from engine.dog import report as dog_report
 from engine import __main__ as cli
-from engine.exotic import core
+from engine.shared import core
 
 ROOT = os.path.join(os.path.dirname(__file__), "..")
 NOW = datetime.datetime(2026, 12, 22, 9, 0)
@@ -361,7 +362,7 @@ def test_command_line(s, tmp_path, monkeypatch, capsys):
 
 # ---------------- content rules ----------------
 def test_rule_and_source_ids_never_clash():
-    from engine import rules as d
+    from engine.dog import rules as d
     from engine.cat import rules as c
     from engine.horse import rules as e
     seen = {r["id"] for r in d.RULES + c.RULES + e.RULES}

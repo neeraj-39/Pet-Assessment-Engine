@@ -1,7 +1,7 @@
 """Points for guinea pigs. Spencera proposals; Dr. Anil found the points reasonable (December 2026). There is no sample scorecard to calibrate to."""
 
 C_ADULT, C_MORE = (10, 25), 30        # GP17: mg of vitamin C per kg a day for adults; at least 30 when growing, pregnant, nursing or ill
-from ..exotic import core
+from ..shared import core
 
 PENALTIES = [
     ("medical", "exam", 8, "check-up overdue", lambda r: r["exam_months"] > 12),

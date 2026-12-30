@@ -1,6 +1,6 @@
 """Bird: app answers -> profile -> rubric answers. Reviewed by Dr. Anil Chougule on 30 December 2026 (v1.1)."""
 import os
-from ..exotic import core
+from ..shared import core
 
 DATA = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data")
 SENIOR_YEARS = {"Small parrot": 5, "Medium parrot": 15, "Large parrot": 25, "Nectar parrot": 12, "Finch or canary": 5, "Dove or pigeon": 5, "Other": 5}      # BD31: small parrots and doves 5. Unknown kinds follow small parrots

@@ -2,8 +2,8 @@
 
 Tables use only numbers and advice from Clinical Review Small Mammals 2 v1.0, sections 2 to 10.
 """
-from ..exotic import pocket
-from ..exotic.core import table, weight_text
+from ..shared import pocket
+from ..shared.core import table, weight_text
 from . import mapping, rules
 
 OWN = ["FR22"]

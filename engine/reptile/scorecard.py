@@ -1,5 +1,5 @@
 """Section layout of the reptile Health Scorecard: same order as the other animals. Activity covers room to move, and hygiene covers heat, light and cleaning. REQUIRED sections must be on every reptile report."""
-from ..exotic.core import card, close, pairs, table, told, _list
+from ..shared.core import card, close, pairs, table, told, _list
 
 REQUIRED = {
     "top": ["Before you read this report", "Overall Care Score", "What's pulling the score down", "Have a specific health question about your reptile?"],

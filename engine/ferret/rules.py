@@ -3,8 +3,8 @@
 Titles, conditions and sources: Clinical Review Small Mammals 2 v1.0, section 11. A line is text, or (test, text) when it shows only for some answers.
 A line that ends in ^ holds our own wording or number, for the vet to check.
 """
-from ..exotic import pocket, small
-from ..exotic.pocket import due
+from ..shared import pocket, small
+from ..shared.pocket import due
 from .mapping import LATE
 
 FILL = {"rabies": lambda c: c.a["vac_rabies"].lower() if c.a.get("vac_rabies") != "Never given" else "not on record", "distemper": lambda c: c.a["vac_distemper"].lower() if c.a.get("vac_distemper") != "Never given" else "not on record",

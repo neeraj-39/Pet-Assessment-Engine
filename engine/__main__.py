@@ -5,7 +5,7 @@
 Options: --out PATH, --save-answers PATH, --json (also write the scores and rules fired)
 """
 import argparse, datetime, importlib, json, os, sys
-from . import intake, mapping, render, report, rules
+from . import intake, render
 
 
 def _species(a):
@@ -30,36 +30,24 @@ def main(argv=None):
     ap.add_argument("--species", choices=["dog", "cat", "horse", "rabbit", "guinea-pig", "hamster", "bird", "fish", "ferret", "gerbil", "rat", "mouse", "chinchilla", "reptile"], default="dog", help="used with --rules")
     x = ap.parse_args(argv)
     if x.rules:
-        if x.species == "cat":
-            from .cat import rules as cat_rules
-            table = cat_rules.RULES
-        elif x.species != "dog":
-            table = _module(x.species, "rules").RULES
-        else:
-            table = rules.RULES
-        for r in table:
+        for r in _module(x.species, "rules").RULES:
             print(f"| {r['id']} | {r['area']} | {r['title']} | {r['when']} | {', '.join(r['sources']) or '-'} |")
         return
     a = json.load(open(x.answers)) if x.answers else intake.run()
     if a.get("_stopped"):
         return
     species = _species(a)
-    cat = species == "Cat"
     if species not in ("Dog", "Cat"):
         a["species"] = species
         stop = getattr(_module(species, "inputs"), "stop_message", lambda a: None)(a)
         if stop:
             print(stop)
             return
-        rep = _module(species, "report")
-    elif cat:
-        from .cat import mapping as cat_mapping, report as cat_report
-        a["species"] = "Cat"
-        a["_joint_risk"] = cat_mapping.profile(a)["joint_risk"]
-        rep = cat_report
     else:
-        a["_joint_risk"] = mapping.profile(a)["joint_risk"]
-        rep = report
+        if species == "Cat":
+            a["species"] = "Cat"
+        a["_joint_risk"] = _module(species, "mapping").profile(a)["joint_risk"]
+    rep = _module(species, "report")
     folder = os.path.join("output", species.lower().replace(" ", "-")) if species != "Dog" else "output"
     if x.save_answers or not x.answers:
         path = x.save_answers or os.path.join(folder, f"{(a.get('pet_name') or 'pet').lower()}-answers.json")

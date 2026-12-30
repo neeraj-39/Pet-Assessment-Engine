@@ -1,5 +1,5 @@
 """Input fields for the Pet Parent App health assessment, Animal type: Bird (cage birds: parrots, finches, canaries, doves). United States. Reviewed by Dr. Anil Chougule on 30 December 2026 (v1.1)."""
-from ..exotic.core import F, LAST_DONE, months, older, options, visible  # noqa: F401 (options, visible: used by the shared intake)
+from ..shared.core import F, LAST_DONE, months, older, options, visible  # noqa: F401 (options, visible: used by the shared intake)
 from . import mapping, urgency
 
 BCS_LABELS = {"Very thin": "Very thin: breastbone is sharp like a knife", "Thin": "Thin: breastbone stands out", "Ideal": "Ideal: breastbone felt easily, with rounded muscle each side",

@@ -1,6 +1,6 @@
 """Guinea pig: app answers -> profile -> rubric answers. Constants marked VALIDATE are DRAFT."""
 import os
-from ..exotic import core, small
+from ..shared import core, small
 
 DATA = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data")
 STAGES = [("Pup", 0), ("Young", 1), ("Adult", 6), ("Senior", 60)]          # VALIDATE: senior from 5 years

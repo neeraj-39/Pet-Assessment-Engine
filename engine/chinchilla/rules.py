@@ -3,8 +3,8 @@
 Titles, conditions and sources: Clinical Review Small Mammals 2 v1.0, section 11. A line is text, or (test, text) when it shows only for some answers.
 A line that ends in ^ holds our own wording or number, for the vet to check.
 """
-from ..exotic import pocket, small
-from ..exotic.pocket import due
+from ..shared import pocket, small
+from ..shared.pocket import due
 
 FILL = {"minutes": lambda c: f"{c.r['out_minutes']:g}", "pellets": lambda c: c.s["targets"]["pellets"], "expecting": lambda c: c.expecting_text}
 RULES, add = pocket.rules(FILL)

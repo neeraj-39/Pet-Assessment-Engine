@@ -2,9 +2,9 @@
 
 Logic document: Clinical Review Small Mammals 2 v1.0, section 2. FR21 = Dr. Anil's small mammals list v2 (it covers rabbits, guinea pigs and hamsters), FR22 = Spencera proposal.
 """
-from .. import urgency as dog
-from ..exotic import pocket, small  # noqa: F401
-from ..exotic.pocket import ans
+from ..dog import urgency as dog
+from ..shared import pocket, small  # noqa: F401
+from ..shared.pocket import ans
 
 BANDS, EMERGENCY_HEADLINE, EMERGENCY_MESSAGE, RESUME_NOTE = dog.BANDS, dog.EMERGENCY_HEADLINE, dog.EMERGENCY_MESSAGE, dog.RESUME_NOTE
 ON_THE_WAY = [

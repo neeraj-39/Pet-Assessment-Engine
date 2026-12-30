@@ -1,6 +1,6 @@
 """Rabbit: app answers -> profile -> rubric answers. Constants marked VALIDATE are DRAFT."""
 import os
-from ..exotic import core
+from ..shared import core
 
 DATA = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data")
 STAGES = [("Kit or junior", 0), ("Young adult", 6), ("Adult", 12), ("Senior", 60)]      # VALIDATE: senior from 5 years

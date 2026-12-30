@@ -1,6 +1,6 @@
 """Input fields for the Pet Parent App health assessment, Animal type: Horse.
 
-The horse counterpart of engine/inputs.py. Same four screens (Step 1-4) and the same field format.
+The horse counterpart of engine/dog/inputs.py. Same four screens (Step 1-4) and the same field format.
 Scope: horses and ponies (with miniatures and drafts), United States, pounds and Fahrenheit. Foster and rescue horses get the same questions.
 Everything here is "Proposed" until an equine veterinarian has reviewed it.
 """

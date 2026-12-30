@@ -1,6 +1,6 @@
 """Section layout of the hamster Health Scorecard: same order as the rabbit and guinea pig reports. REQUIRED sections must be on every hamster report."""
-from ..exotic import small
-from ..exotic.core import card, close, pairs, table, told, weight_text, _list
+from ..shared import small
+from ..shared.core import card, close, pairs, table, told, weight_text, _list
 
 REQUIRED = {
     "top": ["Before you read this report", "Overall Care Score", "What's pulling the score down", "Have a specific health question about your hamster?"],

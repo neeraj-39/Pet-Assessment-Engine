@@ -1,5 +1,5 @@
 """Fish advice rules. Ids: FM medical, FN nutritional, FA activity (space), FB behavioral, FH hygiene (water and tank care). FS26 = Spencera proposal, no outside source. All DRAFT."""
-from ..exotic.core import R, rule_table
+from ..shared.core import R, rule_table
 from . import mapping
 
 RULES, rule = rule_table()

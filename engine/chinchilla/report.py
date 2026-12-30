@@ -1,7 +1,7 @@
-"""Chinchilla: build the Health Scorecard. The assembly itself is in engine/exotic/core.py."""
+"""Chinchilla: build the Health Scorecard. The assembly itself is in engine/shared/core.py."""
 import sys
 from .. import render
-from ..exotic import core, pocket
+from ..shared import core, pocket
 from . import inputs, mapping, rubric, rules, scorecard, urgency  # noqa: F401 (used by core.build)
 
 ANIMAL, LIBRARY = "chinchilla", "chinchilla-reference-library.csv"

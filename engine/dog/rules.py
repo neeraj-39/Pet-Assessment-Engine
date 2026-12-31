@@ -368,7 +368,7 @@ def a01(c):
     t = c.s.get("activity_target_min")
     m = int(c.r["activity_min_per_day"])
     est = " (estimated from the activity level you chose)" if c.r.get("activity_minutes_estimated") else ""
-    out = [f"{c.name} gets about **{m}** minutes a day{est}. Our draft target for {c.group_label} dogs is **{t}** minutes. {{{{red}}}}"]
+    out = [f"{c.name} gets about **{m}** minutes a day{est}. A good target for {c.group_label} dogs is **{t}** minutes. {{{{red}}}}"]
     if m < t:
         out.append(f"Add about **{t - m}** minutes, split into two sessions. Build up over 2-3 weeks.")
     else:

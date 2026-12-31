@@ -2,7 +2,8 @@
   python -m engine                          asks which animal first, then the questions -> output/<pet>-scorecard.html (other animals: output/cat/, output/horse/, ...)
   python -m engine --answers file.json      run from saved answers (Input File format)
   python -m engine --rules                  print the dog rule table (add --species cat, horse, rabbit, guinea-pig, hamster, bird, fish, ferret, gerbil, rat, mouse, chinchilla or reptile for the others)
-Options: --out PATH, --save-answers PATH, --json (also write the scores and rules fired)
+Options: --out PATH, --save-answers PATH, --photo PATH (the pet's photo for the cover), --json (also write the scores and rules fired)
+Each run writes two files: <pet>-scorecard.html (computer screen, tablet, PDF) and <pet>-scorecard-mobile.html (phone).
 """
 import argparse, datetime, importlib, json, os, sys
 from . import intake, render
@@ -25,6 +26,7 @@ def main(argv=None):
     ap.add_argument("--answers")
     ap.add_argument("--out")
     ap.add_argument("--save-answers")
+    ap.add_argument("--photo", help="picture file for the cover; without it the report shows a drawing of the animal")
     ap.add_argument("--json", action="store_true")
     ap.add_argument("--rules", action="store_true")
     ap.add_argument("--species", choices=["dog", "cat", "horse", "rabbit", "guinea-pig", "hamster", "bird", "fish", "ferret", "gerbil", "rat", "mouse", "chinchilla", "reptile"], default="dog", help="used with --rules")
@@ -57,7 +59,15 @@ def main(argv=None):
     res = rep.build(a)
     out = x.out or os.path.join(folder, f"{(a.get('pet_name') or 'pet').lower()}-scorecard.html")
     os.makedirs(os.path.dirname(out) or ".", exist_ok=True)
-    open(out, "w", encoding="utf-8").write(rep.to_html(res))
+    photo = x.photo or a.get("photo")
+    if photo:
+        if not os.path.isfile(photo):
+            raise SystemExit(f"Photo not found: {photo}")
+        res["content"]["pet"]["photo"] = photo
+    mobile = out.rsplit(".", 1)[0] + "-mobile.html"
+    for path, view in ((out, "web"), (mobile, "mobile")):
+        with open(path, "w", encoding="utf-8") as f:
+            f.write(render.render(res["content"], view))
     u = res["content"]["urgency"]
     if res.get("aborted"):
         print(f"\n{a.get('pet_name')}: status {res['content']['status']} (internal). Owner sees: {u['headline']}. No score or care plan.")
@@ -67,7 +77,7 @@ def main(argv=None):
         print("Areas: " + ", ".join(f"{k} {v['score']}" for k, v in sc["areas"].items()))
     for f in u["findings"]:
         print(f"  {render.PRIORITY[f['band']]}: {f['sign']}: {f['guidance']}")
-    print(f"Report: {out}")
+    print(f"Report: {out}\nPhone version: {mobile}")
     if x.json:
         j = out.rsplit(".", 1)[0] + ".json"
         json.dump({k: res.get(k) for k in ("profile", "rubric_answers", "scores", "rules_fired", "findings", "aborted")}, open(j, "w"), indent=1, default=str)

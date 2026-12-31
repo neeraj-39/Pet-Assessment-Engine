@@ -60,8 +60,8 @@ def ever(c, condition):
 
 
 def picture_guide(folder, name):
-    """Help text for the body condition question."""
-    return f"Show the picture guide: engine/{folder}/data/{name}-bcs-picture-guide.png. Look from above and from the side, then feel with your hands."
+    """Extra keys for the body condition question: the help text, and the picture the app shows next to it (a path from the repo folder, never shown to owners)."""
+    return dict(help="Compare with the picture guide. Look from above and from the side, then feel with your hands.", picture=f"engine/{folder}/data/{name}-bcs-picture-guide.png")
 
 
 def on_file(c):

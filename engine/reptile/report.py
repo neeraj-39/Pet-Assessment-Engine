@@ -53,6 +53,9 @@ def notes(r, s, c):
 
 def build(a, now=None, allow_web=True):
     out = core.build(sys.modules[__name__], a, now)
+    family = out["profile"].get("family")
+    if family in ("snake", "turtle"):
+        out["content"]["pet"]["picture"] = family   # the drawing used when there is no photo; lizards use the standard one
     if out["aborted"]:
         out["content"]["urgency"]["tips_title"] = urgency.TIPS_TITLE
     return out

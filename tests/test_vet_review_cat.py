@@ -195,9 +195,7 @@ def test_every_answer_combination_builds():
                     assert "{c." not in t and "None lb" not in t and "{{" not in t, (st, b, c)
 
 
-def test_long_sections_can_fold_and_sources_are_cat_sources():
-    r = build(cat())
-    assert r["content"]["collapsible"] and "<details class='sec'" in report.to_html(r)
+def test_sources_are_cat_sources():
     lib = list(csv.DictReader(open(os.path.join(HERE, "..", "engine", "cat", "data", "cat-reference-library.csv"), encoding="utf-8")))
     assert len(lib) == 44 and all("cat" in x["species"] or x["species"] == "all" for x in lib)
     assert not [x["source"] for x in lib if "canine" in x["source"].lower() or re.search(r"for dogs\b(?! and cats)", x["source"].lower())]

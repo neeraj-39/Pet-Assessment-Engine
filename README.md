@@ -17,7 +17,11 @@ You need Python 3.9 or later. There is nothing else to install (pytest is needed
 | Run the dog fairness checks | `python3 -m quality_engine` |
 | Build sample scorecards (ferret, gerbil, rat, mouse, chinchilla) | `python3 tools/make_samples.py` |
 
-Scorecards are saved in `output/`. Open the .html file in a browser; print it to get a PDF.
+Each run saves two scorecards in `output/`:
+- `<pet>-scorecard.html`: the full report, for a computer or tablet. Print it from the browser to get a PDF.
+- `<pet>-scorecard-mobile.html`: the phone version, with one screen for each area.
+
+Both work without internet. Add `--photo path/to/picture.jpg` to put the pet's photo on the cover; without it the cover shows a drawing of the animal.
 
 ## Animals
 | Animal | Review document | Dr. Anil's review included |
@@ -55,11 +59,16 @@ Scorecards are saved in `output/`. Open the .html file in a browser; print it to
 | `report.py` | Puts the scorecard together |
 | `data/` | Breeds or species, and the reference library with its sources |
 
-`engine/intake.py` asks the questions and `engine/render.py` draws the scorecard for every animal.
+Three things are the same for every animal:
+- `engine/intake.py` asks the questions.
+- `engine/render.py` holds the fixed text, such as the footer and the app box.
+- `engine/design/` holds the look: `web.py` and `web.css` for the full report, `mobile.py` and `mobile.css` for the phone, plus the fonts and drawings. It follows the "Assessment Scorecard Final" design.
 
 ## Changing a rule
 1. Change the review document first, then the engine.
 2. Run the tests.
 3. Add a line to `docs/changelog.md`.
 
-U1 to U5 are internal levels. Owners only see High, Medium or Low.
+## What owners must never see
+U1 to U5 are internal levels; owners only see High, Medium or Low. Our review documents, reviewer names and notes such as "pending approval" also stay out of the scorecards.
+A library source with the tier "Internal" is left out of the Sources list automatically. `tests/test_owner_view.py` fails if an internal word reaches a scorecard or a question.

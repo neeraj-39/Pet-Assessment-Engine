@@ -18,7 +18,7 @@ Lock: `tests/test_engine.py::test_reference_sections_never_disappear` fails if a
 
 ## Changed on purpose (from Abhishek's list and the 19 Dec review meeting)
 
-1. **Red and blue dots and their legend removed** everywhere (switch: `SHOW_REVIEW_DOTS` in `engine/render.py`).
+1. **Red and blue dots and their legend removed** everywhere.
 2. **"What you told us" box** added to each area, before "Why" and the recommendations, so the owner's answers and our advice are separate.
 3. **Reading-time line** in the header ("Full report: about 30-40 minutes to read. The summary on this first screen takes about 2 minutes.").
 4. **Puppy series column and puppy paragraph** in Key vaccines only when the dog is under 1 year.

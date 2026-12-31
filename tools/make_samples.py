@@ -1,6 +1,6 @@
 """Build the 25 sample scorecards for ferrets, gerbils, rats, mice and chinchillas.
 
-  python3 tools/make_samples.py           HTML files in output/<animal>/samples/
+  python3 tools/make_samples.py           HTML files in output/<animal>/samples/, one for a computer and one for a phone
   python3 tools/make_samples.py --pdf     also prints each one to PDF with Chrome or Edge, if one is installed
   python3 tools/make_samples.py ferret    only that animal
 """
@@ -16,6 +16,7 @@ BROWSERS = ["google-chrome", "chromium", "chrome", "msedge", r"C:\Program Files\
             r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe", r"C:\Program Files\Microsoft\Edge\Application\msedge.exe", "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"]
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)   # so "import engine" works from any folder
+from engine import render  # noqa: E402
 
 
 def main(args):
@@ -34,8 +35,9 @@ def main(args):
                 result = report.build(json.load(f))
             title = f"{animal.capitalize()} Sample {i} " + (what if result["aborted"] else f"{name.capitalize()} {what}")
             path = os.path.join(folder, title + ".html")
-            with open(path, "w", encoding="utf-8") as f:
-                f.write(report.to_html(result))
+            for file, view in ((path, "web"), (path[:-5] + " mobile.html", "mobile")):
+                with open(file, "w", encoding="utf-8") as f:
+                    f.write(render.render(result["content"], view))
             print(f"{title}: " + ("emergency stop, no score" if result["aborted"] else f"{result['scores']['overall']}/100 ({result['scores']['band']})"))
             if browser:
                 subprocess.run([browser, "--headless", "--disable-gpu", "--no-pdf-header-footer"] + (["--no-sandbox"] if sys.platform == "linux" else []) + [f"--print-to-pdf={path[:-5]}.pdf", "file:///" + path.replace(os.sep, "/").lstrip("/")],

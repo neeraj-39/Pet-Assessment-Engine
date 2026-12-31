@@ -525,7 +525,7 @@ def feeding_table(x, rx):
         intro = "We can't set amounts without a calorie target. Pick a food from the list and follow the bag's chart with your vet's advice."
     extra = [r for r in x.plan_rows("Meal plan") if r[0] in ("Working dogs", "Cold weather")]
     note = ("Calories per cup come from the brand or retailer label; some are third-party estimates. Labels change, so always check the bag. Switch foods gradually over 7 days. "
-            + " ".join(f"{r[0]}: {r[1].lower()}." for r in extra) + " Naming brands needs a \"no paid placement / partner\" disclosure before launch.")
+            + " ".join(f"{r[0]}: {r[1].lower()}." for r in extra)).strip()
     return {"type": "table", "title": "How much to feed: pick one", "intro": intro,
             "columns": ["Brand", "Recipe", "Type", "kcal", "Amount / day", "Budget"], "rows": rows, "note": note}
 

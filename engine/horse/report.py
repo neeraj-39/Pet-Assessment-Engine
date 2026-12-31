@@ -144,8 +144,8 @@ def build(a, now=None, allow_web=True):
     used = {i for _, _, src in scorecard.cited(secs) for i in src} | {i for f in fs for i in f["sources"]}
     lib, src = library(), []
     for i in sorted(used, key=lambda z: int(z[1:])):
-        e = lib[i]
-        src.append((f"[{e['source']}]({e['url']})" if e["url"] else e["source"]) + f" · checked {e['date_checked']} ({e['read_status']}) {{{{red}}}}")
+        src.append(render.source_line(lib[i]))
+    src = [x for x in src if x]
     peer = _breed_text(c)
     peer_label = f"{age.replace(' ', '-').replace('years', 'year').replace('months', 'month')}-old {peer}"
     lead = None

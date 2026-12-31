@@ -8,7 +8,6 @@ from .. import render
 from . import careplan, food_lookup, mapping, rubric, rules, scorecard, urgency
 
 AREAS = ["medical", "nutritional", "activity", "behavioral", "hygiene"]
-from ..dog.report import COLLAPSE_AREAS   # the five long sections start closed on screen; printing and PDFs show everything (same switch as the dog report)
 # Cat reference-library rows printed in every cat report because fixed text relies on them (draft: Dr. Anil to confirm before launch)
 ALWAYS_SOURCES = ["C01", "C02", "C03", "C04", "C07", "C08", "C09", "C10", "C15", "C16", "C17", "C18", "C22"]
 
@@ -199,8 +198,8 @@ def build(a, now=None, allow_web=True):
     for i in sorted(used_src, key=lambda z: int(z[1:])):
         e = lib.get(i)
         if e:
-            label = f"{e['source']}" if e["abbreviation"] in e["source"] else f"{e['source']} ({e['abbreviation']})"
-            src.append((f"[{label}]({e['url']})" if e["url"] else label) + f" · read status: {e['read_status']} {{{{red}}}}")
+            src.append(render.source_line(e))
+    src = [x for x in src if x]
     content = {
         "animal": "cat",
         "disclaimer": scorecard.DISCLAIMER,
@@ -212,7 +211,6 @@ def build(a, now=None, allow_web=True):
                             if r.get("activity_unscored") else [])},
         "urgency": {"verdict": urgency.verdict(fs, gs), "findings": fs, "gaps": gs},
         "careplan": {"cards": plan, "note": getattr(c, "careplan_note", "")},
-        "collapsible": COLLAPSE_AREAS,
         "scores": s, "areas": areas, "sources": src, "data_as_of": f"{now:%b %d, %Y, %I:%M %p}",
     }
     return {"content": content, "profile": p, "rubric_answers": r, "scores": s,

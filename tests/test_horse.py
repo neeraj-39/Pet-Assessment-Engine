@@ -406,7 +406,7 @@ def test_every_shown_claim_has_a_source_and_every_source_is_listed(name, change)
     for f in c["urgency"]["findings"]:
         assert f["sources"] and set(f["sources"]) <= set(LIB), f["id"]
     assert set(c["source_ids"]) == {i for _, _, s in cited for i in s} | {i for f in c["urgency"]["findings"] for i in f["sources"]}
-    assert len(c["sources"]) == len(c["source_ids"]) and "E04" in c["source_ids"]          # the UF/IFAS first aid guide is on every report
+    assert len(c["sources"]) == len([i for i in c["source_ids"] if LIB[i]["tier"] != "Internal"]) and "E04" in c["source_ids"]          # the UF/IFAS first aid guide is on every report
 
 
 @pytest.mark.parametrize("name,change", VARIANTS)
@@ -472,18 +472,18 @@ def test_horses_at_laminitis_risk_get_no_conflicting_advice():
 
 
 # ---------------- dog and cat did not change ----------------
-HASHES = {"dog/coco": "060029da86c84e5e", "dog/milo": "962874cf93de1936", "dog/pugsley": "e18c6c67ae75fcc5", "dog/rex": "d3c9ca71f795586c", "dog/rosie": "1bc25bda9d4124af", "dog/scotty": "c8b50e83bf0e4692", "dog/bella": "dc3f83798db8f7ec", "dog/daisy": "c80fbe00a12c255e",
-          "cat/kitty": "6da02bc57eae36cf", "cat/luna": "e83e36d5d3895dd9", "cat/mochi": "5395903d45814215", "cat/oliver": "e1d5130e1396e79c", "cat/simba": "36e824078dddc87b", "cat/tom": "fcdc01cd21df5455", "cat/nala": "f5450842e21c7e38", "cat/willow": "968959083ee6b345"}
+HASHES = {"dog/coco": "1346994aec7bc5b4", "dog/milo": "8f1729099cbab619", "dog/pugsley": "676d081b3823e90a", "dog/rex": "3759f3f34c1ab45c", "dog/rosie": "d4562c4e540cfec9", "dog/scotty": "418ea6d1c8d7efbf", "dog/bella": "6f178782001364d0", "dog/daisy": "be3166068d1e99d0",
+          "cat/kitty": "b261a5db15b1137d", "cat/luna": "6ef1e1bc8b2b6ef2", "cat/mochi": "fe57224f3d1133e5", "cat/oliver": "f11f87ed8cefae40", "cat/simba": "c8f1538156b5faec", "cat/tom": "2b4d28f249348274", "cat/nala": "6eb136866a74d0a7", "cat/willow": "f261ac2a9a675a5c"}
 
 
 @pytest.mark.parametrize("name", HASHES)
-def test_dog_and_cat_reports_are_byte_identical(name):
-    """Fixed clock, web lookup off. The cat hashes were taken before any horse code existed (22 Dec 2026); all were renewed on 28 Dec 2026 for Cat v1.2 and the final Dog v2.2, and on 30 Dec 2026 when the verdict left the first page. If a dog or cat rule changes on purpose, update them."""
+def test_dog_and_cat_content_is_identical(name):
+    """A fingerprint of everything the report says (scores, cards, tables, sources), with a fixed clock and web lookup off. It does not cover the look, so a design change leaves it alone. Renewed on 31 Dec 2026, when internal wording left the reports. If a dog or cat rule changes on purpose, update it."""
     mod = cat_report if name.startswith("cat/") else dog_report
     a = json.load(open(os.path.join(ROOT, "examples", name + "-answers.json"), encoding="utf-8"))
     build(load("duke"))                                      # a horse report built first must not leak into the next one
-    html = mod.to_html(mod.build(a, now=NOW, allow_web=False))
-    assert hashlib.sha256(html.encode()).hexdigest()[:16] == HASHES[name]
+    content = json.dumps(mod.build(a, now=NOW, allow_web=False)["content"], sort_keys=True, default=str)
+    assert hashlib.sha256(content.encode()).hexdigest()[:16] == HASHES[name]
 
 
 def test_a_sore_eye_is_an_emergency_everywhere():

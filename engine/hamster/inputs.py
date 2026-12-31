@@ -44,7 +44,7 @@ FIELDS = [
     F("water", 3, D, "Fresh water", "single", ["Always available", "Sometimes runs out"], True),
     F("appetite", 3, D, "Appetite", "single", small.APPETITE, True),
     F("teeth", 3, D, "Teeth and mouth", "single", small.TEETH),
-    F("body_condition", 3, D, "Which description fits best?", "single", list(BCS_LABELS), True, label_fn=lambda a: "Which description fits best?", labels_fn=lambda a: BCS_LABELS, help=small.picture_guide("hamster", "hamster")),
+    F("body_condition", 3, D, "Which description fits best?", "single", list(BCS_LABELS), True, label_fn=lambda a: "Which description fits best?", labels_fn=lambda a: BCS_LABELS, **small.picture_guide("hamster", "hamster")),
     F("cage_length", 3, D, "Cage floor length, in inches (one level only)", "number", min=4, max=120),
     F("cage_width", 3, D, "Cage floor width, in inches (one level only)", "number", min=4, max=120),
     F("floor", 3, D, "Cage floor", "single", ["Solid", "Wire"]),

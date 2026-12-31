@@ -3,7 +3,7 @@
 
 ALL numbers here are DRAFT. They were calibrated to the Kitty sample scorecard (69/100, healthy peer 87); with Dr. Anil's lighter behavior
 points (24 Dec 2026) Kitty scores 70.
-The scorecard states "Score method and weights pending vet-panel approval"; keep that line until approved.
+The method and weights are still waiting for vet-panel approval. Owners see "a guide, not a diagnosis" instead (31 Dec 2026).
 Area = peer benchmark minus penalties (floor 0). Missing area (None) is dropped and weights renormalised.
 Weights, peers and bands are the same as the dog scorecard; the penalties are cat-specific.
 """

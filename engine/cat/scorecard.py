@@ -334,7 +334,7 @@ def nutrition(x):
                                        "**Egg crumble:** 1 tsp plain scrambled egg (no butter, milk or salt). About 7 kcal.",
                                        "**Water boost:** 1-2 Tbsp warm water, or homemade unsalted chicken broth with no onion or garlic, stirred into wet food. Under 5 kcal.",
                                        "**Broth ice cubes:** the same broth frozen in an ice-cube tray, to lick on warm days. Under 5 kcal per cube."],
-                              note="When you add a topper, cut treats that day by the same calories. {{red}} Spencera's recipe content needs vet-panel and legal sign-off before launch.")])
+                              note="When you add a topper, cut treats that day by the same calories.")])
     blocks.append({"type": "table", "title": "Trusted websites for food, treats and recipes", "columns": ["Website", "Use it for"], "rows": [
         ["[BalanceIT.com](https://balanceit.com)", "Free homemade recipe builder, run by a board-certified veterinary nutritionist, plus the supplement to balance recipes"],
         ["[ACVN directory (acvn.org)](https://acvn.org)", "Find a board-certified veterinary nutritionist; many offer remote consults"],
@@ -433,8 +433,7 @@ def feeding_table(x, rx):
     else:
         intro = "We can't set amounts without a calorie target. Pick a food from the list and follow the label's chart with your vet's advice."
     note = ("Calories come from the brand or retailer label. Labels change, so always check the bag or can. Switch foods gradually over 7-10 days; cats can refuse a sudden change, and a cat that stops eating is at risk (see Weight). "
-            + ("The \"1 can wet\" column uses your wet food's calories." if wet else "The \"1 can wet\" column assumes a 3 oz can of about 90 kcal; check your can.")
-            + " Naming brands needs a \"no paid placement / partner\" disclosure before launch. {{red}}")
+            + ("The \"1 can wet\" column uses your wet food's calories." if wet else "The \"1 can wet\" column assumes a 3 oz can of about 90 kcal; check your can.") + " {{red}}")
     return {"type": "table", "title": "How much to feed: pick one", "intro": intro,
             "columns": ["Brand", "Recipe", "Type", "kcal", "Dry only / day", "With 1 can wet / day", "Budget"], "rows": rows, "note": note}
 

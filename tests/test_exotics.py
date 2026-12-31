@@ -214,7 +214,7 @@ def test_changes_from_the_vets_review_of_v1():
         x = inp(s)
         assert "out_hours" not in x and x["past_conditions"]["label"].startswith("Past conditions") and "amount and reason" in x["supplements"]["label"]
         guide = f"engine/{folder}/data/{s}-bcs-picture-guide.png"
-        assert guide in x["body_condition"]["help"] and os.path.getsize(os.path.join(ROOT, guide)) > 50000
+        assert x["body_condition"]["picture"] == guide and "engine/" not in x["body_condition"]["help"] and os.path.getsize(os.path.join(ROOT, guide)) > 50000
     # active and past conditions
     t = text("rabbit", build("rabbit", with_("rabbit", "clover", conditions=["Arthritis"], past_conditions=["Gut slowdown (stasis)"])))
     assert "Active conditions on file: Arthritis." in t and "Past conditions, now resolved: Gut slowdown (stasis)." in t and "has had stasis before" in t
@@ -453,13 +453,13 @@ def test_no_conflicting_advice():
 
 
 # ---------------- horse did not change ----------------
-HORSE = {"biscuit": "0a2547be963e7665", "duke": "a840cd00806c2b66", "pip": "cffbae483d6038a4", "rusty": "920b6818b4946766", "storm": "591b41d36366c048", "willow": "fac1406a80c325e2"}
+HORSE = {"biscuit": "5f32d39b627ec73a", "duke": "f68da453562fb504", "pip": "64d4230fd165734e", "rusty": "49780faee8a8b83b", "storm": "19f00af72331c11f", "willow": "32673b396e57c0f4"}
 
 
 @pytest.mark.parametrize("name", HORSE)
-def test_horse_reports_are_byte_identical(name):
-    """Taken from horse v1.2 (26 Dec 2026, Dr. Anil's answers added); renewed on 30 Dec 2026 when the verdict left the first page. Dog and cat are checked in test_horse.py."""
+def test_horse_content_is_identical(name):
+    """A fingerprint of everything the horse report says, not of its look. Renewed on 31 Dec 2026, when internal wording left the reports. Dog and cat are checked in test_horse.py."""
     from engine.horse import report
     build("bird", load("bird", "kiwi"))
-    html = report.to_html(report.build(json.load(open(os.path.join(ROOT, "examples", "horse", name + "-answers.json"), encoding="utf-8")), now=NOW, allow_web=False))
-    assert hashlib.sha256(html.encode()).hexdigest()[:16] == HORSE[name]
+    r = report.build(json.load(open(os.path.join(ROOT, "examples", "horse", name + "-answers.json"), encoding="utf-8")), now=NOW, allow_web=False)
+    assert hashlib.sha256(json.dumps(r["content"], sort_keys=True, default=str).encode()).hexdigest()[:16] == HORSE[name]

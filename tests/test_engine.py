@@ -213,7 +213,7 @@ def test_reference_layout_details():
     r, page = variant("milo")
     page = h.unescape(page)
     assert "class='dot" not in page and "pending legal review" not in page          # dots and legend removed for now
-    assert "Before you read this report" in page and "Full report: about" in page   # disclaimer and reading time
+    assert "Before you read this report" in page                                    # disclaimer
     assert page.index("What you told us") < page.index("Why: Heartworm")            # what you told us, then our recommendation
     assert "Puppy series" not in page                                               # adult: no puppy column
     assert "Golden Retrievers specifically (UC Davis, 2020)" in page
@@ -229,9 +229,9 @@ def test_reference_layout_details():
 
 def test_alternate_scorecard_additions():
     # Items taken from the alternate sample scorecard (Dec 21): NASC seal line, pyometra figure for intact females,
-    # reminder tags, and claim-level references.
+    # reminder tags, and the study behind a claim in the source list.
     milo = report.to_html(report.build(load("milo-answers.json")))
-    assert "NASC quality seal" in milo and "Monthly preventive reminder tags" in milo and "Reference for a specific claim" in milo
+    assert "NASC quality seal" in milo and "Monthly preventive reminder tags" in milo and "Egenvall" not in milo and "Kealy et al. 2002, JAVMA" in milo
     coco = report.to_html(report.build(load("coco-answers.json")))
     assert "about 1 in 4 intact females" in coco
     rosie = report.to_html(report.build(load("rosie-answers.json")))  # pregnant: no pyometra line

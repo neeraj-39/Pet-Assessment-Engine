@@ -129,7 +129,7 @@ FIELDS = [
     # Body condition (Dr. Anil's guide): three plain checks, and the app works out the 1-9 score. Not asked while pregnant or nursing.
     dict(id="bcs_vet", step=3, section="Diet & Activity", label="Body condition score from your vet (1-9), if you have a recent one", type="number", required=False,
          source="Dr. Anil, overweight and BCS guide", min=1, max=9, show_if=_bcs_asked),
-    dict(id="bcs_ribs", step=3, section="Diet & Activity", label="Ribs: run your hands along the chest. What do you see and feel?", type="single", help="Show the picture guide with these three checks: engine/cat/data/cat-bcs-picture-guide.png",
+    dict(id="bcs_ribs", step=3, section="Diet & Activity", label="Ribs: run your hands along the chest. What do you see and feel?", type="single", help="Compare with the picture guide for these three checks.", picture="engine/cat/data/cat-bcs-picture-guide.png",
          options=list(mapping.BCS_RIBS) + ["Not sure"], required=True, source="Dr. Anil's guide; findings from the cat charts", show_if=_bcs_checks),
     dict(id="bcs_waist", step=3, section="Diet & Activity", label="Waist: look from above, behind the ribs", type="single",
          options=list(mapping.BCS_WAIST) + ["Not sure"], required=True, source="Dr. Anil's guide; findings from the cat charts", show_if=_bcs_checks),

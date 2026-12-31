@@ -4,7 +4,7 @@
 Usage: score.py answers.json   -> JSON with area scores, peer reference, overall, band, biggest gap,
                                   ideal weight, calories, water, treat budget, nutrient minimums.
 ALL numbers here are DRAFT, calibrated to reproduce the sample scorecard (Milo 73/100).
-The scorecard states "Score method and weights pending vet-panel approval"; keep that line until approved.
+The method and weights are still waiting for vet-panel approval. Owners see "a guide, not a diagnosis" instead (31 Dec 2026).
 Area = peer benchmark minus penalties (floor 0). Missing area (None) is dropped and weights renormalised.
 """
 import json, sys

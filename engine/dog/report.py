@@ -5,26 +5,25 @@ from . import careplan, food_lookup, mapping, rubric, rules, scorecard, urgency
 
 AREAS = ["medical", "nutritional", "activity", "behavioral", "hygiene"]
 # The five long sections start closed on screen and open on a tap; printing and PDFs always show everything (Dr. Anil, open question on report length)
-COLLAPSE_AREAS = True
 
 
 # Claim-level references for statements printed in every dog report (draft: Dr. Anil / Abhishek to confirm before launch).
 CLAIM_REFERENCES = [
-    "Reference for a specific claim: AAFCO Dog Food Nutrient Profiles (adult maintenance, per 1,000 kcal ME)",
-    "Reference for a specific claim: American Heartworm Society, year-round prevention and annual testing",
-    "Reference for a specific claim: FDA CVM fact sheet on isoxazoline flea and tick products (2018, updated 2019)",
-    "Reference for a specific claim: 2022 AAHA Canine Vaccination Guidelines (2024 update: leptospirosis core for all dogs)",
-    "Reference for a specific claim: AAHA 2019 Canine Life Stage Guidelines (spay and neuter timing)",
-    "Reference for a specific claim: Hart et al. 2020, Front Vet Sci 7:388 (age of neutering, 35 breeds, UC Davis)",
-    "Reference for a specific claim: Montoya et al. 2023, Front Vet Sci 10:1082102 (life expectancy by size group, used for the senior age)",
-    "Reference for a specific claim: 2021 AAHA Nutrition and Weight Management Guidelines (each body-condition point above 5 is about 10% over ideal weight)",
-    "Reference for a specific claim: Hoffman, Creevy & Promislow 2013, PLOS ONE (reproductive status, lifespan and cause of death in dogs; University of Georgia data)",
-    "Reference for a specific claim: Egenvall et al. 2001, J Vet Intern Med (pyometra incidence in insured Swedish dogs)",
-    "Reference for a specific claim: Barbeau-Gregoire et al. 2022, Int J Mol Sci (nutraceuticals in canine osteoarthritis)",
-    "Reference for a specific claim: Kealy et al. 2002, JAVMA (diet restriction, life span and age-related changes in dogs)",
-    "Reference for a specific claim: AVSAB position statement on humane dog training (2021); AVMA policy on canine devocalization",
-    "Reference for a specific claim: ASPCA Animal Poison Control and AKC lists of people foods to avoid or allow",
-    "Reference for a specific claim: Tufts Petfoodology / AAHA Trends on home-cooked diets; Texas A&M and Dog Aging Project 2025 study",
+    "AAFCO Dog Food Nutrient Profiles (adult maintenance, per 1,000 kcal ME)",
+    "American Heartworm Society, year-round prevention and annual testing",
+    "FDA CVM fact sheet on isoxazoline flea and tick products (2018, updated 2019)",
+    "2022 AAHA Canine Vaccination Guidelines (2024 update: leptospirosis core for all dogs)",
+    "AAHA 2019 Canine Life Stage Guidelines (spay and neuter timing)",
+    "Hart et al. 2020, Front Vet Sci 7:388 (age of neutering, 35 breeds, UC Davis)",
+    "Montoya et al. 2023, Front Vet Sci 10:1082102 (life expectancy by size group, used for the senior age)",
+    "2021 AAHA Nutrition and Weight Management Guidelines (each body-condition point above 5 is about 10% over ideal weight)",
+    "Hoffman, Creevy & Promislow 2013, PLOS ONE (reproductive status, lifespan and cause of death in dogs; University of Georgia data)",
+    "Egenvall et al. 2001, J Vet Intern Med (pyometra incidence in insured Swedish dogs)",
+    "Barbeau-Gregoire et al. 2022, Int J Mol Sci (nutraceuticals in canine osteoarthritis)",
+    "Kealy et al. 2002, JAVMA (diet restriction, life span and age-related changes in dogs)",
+    "AVSAB position statement on humane dog training (2021); AVMA policy on canine devocalization",
+    "ASPCA Animal Poison Control and AKC lists of people foods to avoid or allow",
+    "Tufts Petfoodology / AAHA Trends on home-cooked diets; Texas A&M and Dog Aging Project 2025 study",
 ]
 
 
@@ -182,10 +181,9 @@ def build(a, now=None, allow_web=True):
     for i in used_src:
         e = lib.get(i)
         if e:
-            label = f"{e['source']} ({e['abbreviation']})"
-            src.append((f"[{label}]({e['url']})" if e["url"] else label) + " {{red}}")
+            src.append(render.source_line(e))
     pyo = a.get("sex") == "Female" and a.get("spay_neuter") != "Spayed / Neutered" and not c.preg   # same test as the pyometra line in the spay / neuter section
-    src += [r + " {{red}}" for r in CLAIM_REFERENCES if pyo or "pyometra" not in r]
+    src = [x for x in src if x] + [r for r in CLAIM_REFERENCES if pyo or "pyometra" not in r]
     content = {
         "disclaimer": scorecard.DISCLAIMER,
         "pet": {"name": c.name, "subtitle": subtitle,
@@ -196,7 +194,6 @@ def build(a, now=None, allow_web=True):
                             if r.get("activity_unscored") else [])},
         "urgency": {"verdict": urgency.verdict(fs, gs), "findings": fs, "gaps": gs},
         "careplan": {"cards": plan, "note": getattr(c, "careplan_note", "")},
-        "collapsible": COLLAPSE_AREAS,
         "scores": s, "areas": areas, "sources": src, "data_as_of": f"{now:%b %d, %Y, %I:%M %p}",
     }
     return {"content": content, "profile": p, "rubric_answers": r, "scores": s,

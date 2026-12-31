@@ -4,6 +4,17 @@ Newest first. The second part holds the working notes for each animal. How to ru
 
 # Changes
 
+## 31 December 2026: new scorecard design, and no internal wording
+No score, rule or urgency level changed.
+- **Design:** every report now uses the "Assessment Scorecard Final" design, for all 14 animals. Each run writes a full report and a phone version. The code is in engine/design/; engine/render.py keeps the fixed text.
+- **Cover:** the owner's photo (`--photo`, `"photo"` in the answers, or `content["pet"]["photo"]`), or a drawing of the animal.
+- **Left out, as in the design:** the reading time, the "Milo scores 71 out of 100, 16 points below..." sentence, and sections that start closed. In the phone version the topics open and close, and High or Medium signs always start open.
+- **Sources:** our own review documents and Dr. Anil's reviews are no longer listed, nor are the notes about how each source was checked. Both stay in the reference libraries.
+- **Wording:** "Healthy peer" is now "Healthy dog" (or cat, horse, ...), "Main driver" is "Main reason", "Weight %" is "Share of score", "Bands" is "Score guide", and "Our draft target" is "A good target".
+- **Removed lines:** "Score method and weights pending vet-panel approval", "Naming brands needs a disclosure before launch" and "recipe content needs vet-panel and legal sign-off before launch". **All three are still open for us to do before launch.**
+- **Body condition question:** the file path left the help text; the app finds the picture in the field's `picture` key.
+- **Tests:** the dog, cat and horse fingerprints now cover what the report says, not how it looks.
+
 ## 30 December 2026: folders tidied
 Nothing in the rules, scores or wording changed: every example scorecard is identical before and after.
 - The dog files moved from engine/ to engine/dog/, like every other animal. engine/exotic/ is now engine/shared/.
@@ -47,7 +58,7 @@ Body condition: three checks (ribs, waist, belly) or a vet's score give BCS 1-9 
 Weight rules 1-9 (first match wins, one penalty): mapping.weight_estimate, urgency.findings, rubric.weight_penalty.
 Heat, pregnancy and nursing: urgency.REPRO_SIGNS (bands) and scorecard.REPRO_CARE (care steps and vet tables); the question takes more than one answer.
 Also: his emergency words, wider parvo rule, tiny-puppy low blood sugar, no antlers, no omega-3 amounts, spay ages by breed (scorecard.UCD_AGE), points for relevant
-concerns (urgency.concern_points: numbers PROPOSED), sections that start closed (report.COLLAPSE_AREAS). Tests: tests/test_vet_review_dog.py.
+concerns (urgency.concern_points: numbers PROPOSED), sections that start closed (until 31 Dec 2026). Tests: tests/test_vet_review_dog.py.
 
 # Notes for each animal
 
@@ -69,7 +80,7 @@ concerns (urgency.concern_points: numbers PROPOSED), sections that start closed 
 | engine/dog/data/brand-picks.csv | Brand table (Hill's, Royal Canin, Blue Buffalo, The Farmer's Dog): kcal per cup and kg, source, date checked | Yes |
 | engine/dog/data/reference-library.csv | Pet Parent App Reference Library (36 sources; R27 = Clinical Review v1.2) | Yes |
 
-Draft: not clinically validated. Red and blue review dots are switched off for now (SHOW_REVIEW_DOTS in render.py).
+Draft: not clinically validated. The {{red}} and {{blue}} review marks in the rules are never shown.
 
 ## Report layout
 The report follows "Dog sample health scorecard.docx" (Abhishek, Dec 2026): disclaimer, score summary, then Medical,
@@ -86,8 +97,7 @@ not found, the nutrition area is not scored and the report says why.
 ## Urgency and care plan (Clinical Review v1.2)
 Since 30 December 2026 no report shows a verdict on the first page, for any animal. The signs found are listed in the Medical section under
 "Signs to act on", marked High (U1, U2), Medium (U3) or Low (U4, U5), each with what to do. U1-U5 are internal: they stay in the code, the tests and the
-vet review documents, and never reach the owner (render.PRIORITY; checked by tests/test_owner_view.py). The Medical section opens by itself when a sign
-is High or Medium. "Add these for a fuller check" still lists missing answers on the first page.
+vet review documents, and never reach the owner (render.PRIORITY; checked by tests/test_owner_view.py). "Add these for a fuller check" still lists missing answers on the first page.
 Any U1 finding aborts the assessment: the owner sees "<name> needs an emergency vet now" and no score or care plan
 (internal status assessment_aborted_emergency). Typed answers ("he is not breathing properly") also abort.
 In the terminal, picking an emergency sign at "Anything worrying you today?" stops the questions at once.

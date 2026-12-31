@@ -252,12 +252,11 @@ def test_reported_concerns_cost_points_but_not_all_do():
     assert med(concerns=["Wound or bleeding", "Straining to pee", "A lump", "Hasn't eaten anything in 24 hours"]) == base - urgency.CONCERN_CAP
 
 
-def test_sections_fold_on_screen_and_open_for_print():
-    r = build(milo())
-    html = report.to_html(r)
-    assert html.count("<details class='sec'") == 5 and "beforeprint" in html
-    r["content"]["pet"]["sample"] = True
-    assert report.to_html(r).count("<details class='sec' open") == 5
+def test_phone_version_has_one_screen_for_each_area():
+    from engine import render
+    html = render.render(build(milo())["content"], "mobile")
+    assert re.findall(r"<div class='page' id='(\w+)'", html) == ["overview", "medical", "nutritional", "activity", "behavioral", "hygiene"]
+    assert "<script" not in html and html.count("What you told us") == 5
 
 
 def test_active_cancer_basic_version():

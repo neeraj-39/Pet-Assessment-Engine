@@ -41,7 +41,7 @@ FIELDS = [
     F("water", 3, D, "Fresh water", "single", ["Always available", "Sometimes runs out"], True),
     F("appetite", 3, D, "Appetite", "single", small.APPETITE, True),
     F("teeth", 3, D, "Teeth and mouth", "single", ["Normal", "Drooling or wet chin", "Eating slowly or dropping food", "Overgrown teeth", "Broken teeth", "Not sure"]),
-    F("body_condition", 3, D, "Which description fits best?", "single", list(BCS_LABELS), True, label_fn=lambda a: "Which description fits best?", labels_fn=lambda a: BCS_LABELS, help=small.picture_guide("rabbit", "rabbit")),
+    F("body_condition", 3, D, "Which description fits best?", "single", list(BCS_LABELS), True, label_fn=lambda a: "Which description fits best?", labels_fn=lambda a: BCS_LABELS, **small.picture_guide("rabbit", "rabbit")),
     F("housing", 3, D, "Where does your rabbit live most of the day?", "single", ["Free-roam room or rooms", "Large pen", "Cage with time out", "Cage most of the day", "Outdoor hutch"], True),
     F("floor", 3, D, "Floor under the feet", "single", ["Solid with soft cover", "Hard and smooth", "Wire", "Mixed flooring"]),
     F("run_space", 3, D, "Can your rabbit hop, run, stretch out and stand upright whenever it wants?", "single", ["Yes, all day", "Only part of the day", "Rarely or never"], True),

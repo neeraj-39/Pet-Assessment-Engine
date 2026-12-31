@@ -21,8 +21,8 @@ def test_kitty_matches_the_sample_scorecard():
     assert (n["water_floz"], n["water_upper_floz"], n["kcal_fed"], n["kcal_fed_diff_pct"]) == (8, 11, 330, 59)
     assert r["content"]["animal"] == "cat" and r["content"]["urgency"]["verdict"]["band"] == "U4"
     page = h.unescape(report.to_html(r))
-    assert "Kitty scores <b>70</b>" in page.replace("&lt;", "<") or "Kitty scores" in page
-    assert "healthy 4-year-old indoor Domestic Shorthair" in page
+    assert "<p class='n'>70<small> / 100</small></p>" in page
+    assert "Kitty vs. a healthy Domestic Shorthair of the same age" in page
 
 
 def test_cat_rule_ids_unique_and_every_rule_has_sources():
@@ -38,7 +38,7 @@ def test_cat_library_is_separate_from_dog_library():
     dog = [r["id"] for r in csv.DictReader(open(os.path.join(DATA, "..", "..", "dog", "data", "reference-library.csv"), encoding="utf-8"))]
     assert all(i.startswith("C") for i in cat) and not set(cat) & set(dog)
     r = build(load("kitty-answers.json"))
-    assert all(("read status" in s) for s in r["content"]["sources"])
+    assert len(r["content"]["sources"]) > 25 and not [s for s in r["content"]["sources"] if "read status" in s]
 
 
 def test_male_cat_straining_is_an_emergency_and_aborts():
